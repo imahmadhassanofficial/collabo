@@ -1,0 +1,33 @@
+{
+  "title": "Shoppable Pre-roll (3-tile)",
+  "summary": "Shoppable Celtra video ad, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [],
+  "features": [
+    "Shoppable"
+  ],
+  "technology": [
+    "Celtra"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/shoppable-pre-roll-3-tile/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/ib96e1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

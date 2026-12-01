@@ -1,0 +1,39 @@
+{
+  "title": "DSW – Fall Favorites Interstitial + Banners",
+  "summary": "Fall Favorites mobile interstitial and Best Boot Forward HTML5 banners.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "970x250",
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/dsw-fall-favorites-interstitial-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/dsw-fall-favorites-interstitial-banners/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2017-01-01",
+  "client": "DSW"
+}

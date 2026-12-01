@@ -1,0 +1,32 @@
+{
+  "title": "Lexus – CTV Enhanced (thumbnails)",
+  "client": "Lexus",
+  "summary": "Interactive ad for Lexus, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/lexus-ctv-enhanced-thumbnails/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Lexus/aug2018/ctv/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01"
+}

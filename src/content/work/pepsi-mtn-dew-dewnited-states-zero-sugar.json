@@ -1,0 +1,40 @@
+{
+  "title": "Pepsi / Mtn Dew – DewNited States + Zero Sugar",
+  "summary": "Regional DewNited States builds and Zero Sugar banners.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Animated"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "300x600",
+    "320x50",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/pepsi-mtn-dew-dewnited-states-zero-sugar/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/pepsi-mtn-dew-dewnited-states-zero-sugar/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2020-01-01",
+  "client": "PepsiCo (Mtn View)"
+}

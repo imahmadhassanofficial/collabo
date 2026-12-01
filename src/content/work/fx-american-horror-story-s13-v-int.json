@@ -1,0 +1,35 @@
+{
+  "title": "FX – American Horror Story S13: V-INT",
+  "client": "FX (Disney)",
+  "summary": "Interstitial VAST 4 video ad for FX (Disney), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/fx-american-horror-story-s13-v-int/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1518&auth=fe3e860781ebe9ad56bdfea45a6d9236",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

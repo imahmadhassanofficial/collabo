@@ -1,0 +1,36 @@
+{
+  "title": "Lawsuit Winnings – Step Form Lead Gen",
+  "summary": "Multi-step lead-gen form with mesh design mocks.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Legal"
+  ],
+  "features": [
+    "Lead Gen",
+    "Multi-Step Form"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/lawsuit-winnings-step-form-lead-gen/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/lawsuit-winnings-step-form-lead-gen/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2014-01-01",
+  "client": "LawsuitWinnings"
+}

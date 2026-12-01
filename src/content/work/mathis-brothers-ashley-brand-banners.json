@@ -1,0 +1,38 @@
+{
+  "title": "Mathis Brothers – Ashley & Brand Banners",
+  "summary": "Furniture banner sets (Ashley and other brands) Q1 2020.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "300x600",
+    "320x50",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/mathis-brothers-ashley-brand-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/mathis-brothers-ashley-brand-banners/demo.jpg"
+  },
+  "date": "2020-01-01",
+  "client": "Mathis Brothers"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Bissell – Shoppable Rich Media",
+  "client": "Bissell",
+  "summary": "Shoppable HTML5 ad for Bissell, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Shoppable"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/bissell-shoppable-rich-media/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Bissell/shoppable/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Garber Broadcasting – MYCAEA FY24 – Lock It Up",
+  "client": "Garber Broadcasting – MYCAEA FY24",
+  "summary": "Display HTML5 ad for Garber Broadcasting – MYCAEA FY24, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Government"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/garber-broadcasting-mycaea-fy24-lock-it-up/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MYCAEA/LockItUp/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Snowmass – High Impact Takeover",
+  "client": "Snowmass",
+  "summary": "High Impact Takeover HTML5 ad for Snowmass, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "High Impact Takeover"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/snowmass-high-impact-takeover/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/demo/Snowmass/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

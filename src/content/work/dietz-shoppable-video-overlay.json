@@ -1,0 +1,35 @@
+{
+  "title": "Dietz – Shoppable Video Overlay",
+  "summary": "Video overlays pointing to Amazon, GoPuff and in-store.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Overlay",
+    "Shoppable"
+  ],
+  "technology": [
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/dietz-shoppable-video-overlay/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/dietz-shoppable-video-overlay/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Dietz & Watson"
+}

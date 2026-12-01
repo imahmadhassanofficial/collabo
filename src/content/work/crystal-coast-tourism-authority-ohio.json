@@ -1,0 +1,32 @@
+{
+  "title": "Crystal Coast Tourism Authority – Ohio",
+  "client": "Crystal Coast Tourism Authority",
+  "summary": "Rich Media HTML5 ad for Crystal Coast Tourism Authority, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/crystal-coast-tourism-authority-ohio/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/nw5v61",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

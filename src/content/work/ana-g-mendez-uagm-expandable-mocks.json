@@ -1,0 +1,33 @@
+{
+  "title": "Ana G. Méndez (UAGM) – Expandable Mocks",
+  "summary": "Bilingual / dual-language expandable ad mocks for UAGM.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Education"
+  ],
+  "features": [
+    "Expandable"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "1208x615"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/ana-g-mendez-uagm-expandable-mocks/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/ana-g-mendez-uagm-expandable-mocks/demo.jpg"
+  },
+  "date": "2020-01-01",
+  "client": "Ana G. Méndez University"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Whirlpool / Roku / Visit Dallas – Takeover Mocks",
+  "summary": "Takeover with video expansion plus banner sets.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Takeover",
+    "Video Expansion"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "728x90",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/whirlpool-roku-visit-dallas-takeover-mocks/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/whirlpool-roku-visit-dallas-takeover-mocks/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Whirlpool, Roku, Visit Dallas"
+}

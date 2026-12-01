@@ -1,0 +1,32 @@
+{
+  "title": "Everwise Credit Union – 2 Celtra Demos",
+  "summary": "Rich Media ad for Everwise Credit Union, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/everwise-credit-union-2-celtra-demos-2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/preview/a53b5d1b#overrides.deviceInfo.deviceType=Phone&placementWidth=390&placementHeight=auto",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "Everwise Credit Union"
+}

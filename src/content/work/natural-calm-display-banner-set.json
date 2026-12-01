@@ -1,0 +1,38 @@
+{
+  "title": "Natural Calm – Display Banner Set",
+  "summary": "HTML5 banner family for Natural Calm magnesium.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Health & Wellness"
+  ],
+  "features": [
+    "Animated"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "728x90",
+    "300x250",
+    "320x50",
+    "160x600",
+    "300x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/natural-calm-display-banner-set/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/natural-calm-display-banner-set/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Natural Calm"
+}

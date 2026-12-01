@@ -1,0 +1,31 @@
+{
+  "title": "BPAA Campaign",
+  "summary": "Rich Media ad for BPAA Campaign, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/bpaa-campaign/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/TBUOMYQ4IW",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "BPAA Campaign"
+}

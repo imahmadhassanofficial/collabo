@@ -1,0 +1,34 @@
+{
+  "title": "Oaklawn – Blackjack Gamification",
+  "client": "Oaklawn",
+  "summary": "Interstitial HTML5 ad for Oaklawn, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/oaklawn-blackjack-gamification/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Oaklawn/mobile_gamification/",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

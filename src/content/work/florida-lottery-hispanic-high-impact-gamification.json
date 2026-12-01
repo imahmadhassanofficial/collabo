@@ -1,0 +1,40 @@
+{
+  "title": "Florida Lottery – Hispanic High Impact + Gamification",
+  "summary": "Hispanic-market high-impact web/mobile and gamification storyboards plus $5M Luck banners.",
+  "device": "Mobile",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Game",
+    "High Impact"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen",
+    "300x250",
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/florida-lottery-hispanic-high-impact-gamification/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/florida-lottery-hispanic-high-impact-gamification/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01",
+  "client": "Florida Lottery"
+}

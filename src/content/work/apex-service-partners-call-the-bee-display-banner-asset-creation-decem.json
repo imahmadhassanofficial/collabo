@@ -1,0 +1,31 @@
+{
+  "title": "APEX Service Partners – Call the Bee – Display Banner Asset Creation – December Promos",
+  "summary": "Rich Media ad for APEX Service Partners, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/apex-service-partners-call-the-bee-display-banner-asset-creation-decem/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/CallTheBee/Nov2026/Drains/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "APEX Service Partners"
+}

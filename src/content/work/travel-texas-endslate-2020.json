@@ -1,0 +1,33 @@
+{
+  "title": "Travel Texas – Endslate 2020",
+  "summary": "Endcard video ad for Travel Texas, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Endcard"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/travel-texas-endslate-2020/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4523&auth=7ecf2902549a48f0cbaf89ffcdd405b4",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Travel Texas"
+}

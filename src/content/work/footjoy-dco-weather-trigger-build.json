@@ -1,0 +1,33 @@
+{
+  "title": "FootJoy DCO – Weather Trigger Build",
+  "summary": "Weather Trigger ad for [FootJoy DCO, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Weather Trigger"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/footjoy-dco-weather-trigger-build/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4366&name=FootJoy+DCO++-+Weather+Trigger+-+Demo+-+300x250-A",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "[FootJoy DCO"
+}

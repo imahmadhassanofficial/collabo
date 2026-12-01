@@ -1,0 +1,33 @@
+{
+  "title": "SuperBeats – CustomSkin – Oculu",
+  "summary": "Takeover video ad for SuperBeats, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Takeover"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/superbeats-customskin-oculu/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=402&name=Oculu+-+Nancy+Drew+-+OverlayMidslate+-+Sep2019+-+Demo",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2022-01-01",
+  "client": "SuperBeats"
+}

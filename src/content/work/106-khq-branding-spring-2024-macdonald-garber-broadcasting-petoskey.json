@@ -1,0 +1,31 @@
+{
+  "title": "106 KHQ Branding Spring 2024 – MacDonald Garber Broadcasting – Petoskey",
+  "summary": "Rich Media ad for 106 KHQ Branding Spring 2024, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/106-khq-branding-spring-2024-macdonald-garber-broadcasting-petoskey/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/106KHQ/preview/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "106 KHQ Branding Spring 2024"
+}

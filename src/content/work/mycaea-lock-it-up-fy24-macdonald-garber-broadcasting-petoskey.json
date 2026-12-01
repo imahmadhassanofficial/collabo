@@ -1,0 +1,31 @@
+{
+  "title": "MYCAEA- Lock it up FY24 – MacDonald Garber Broadcasting – Petoskey",
+  "summary": "Rich Media ad for MYCAEA- Lock it up FY24, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mycaea-lock-it-up-fy24-macdonald-garber-broadcasting-petoskey/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MYCAEA/LockItUp/v2/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "MYCAEA- Lock it up FY24"
+}

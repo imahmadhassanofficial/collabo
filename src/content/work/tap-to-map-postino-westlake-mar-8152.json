@@ -1,0 +1,34 @@
+{
+  "title": "Tap to Map- Postino Westlake",
+  "summary": "Store Locator ad for Tap to Map- Postino Westlake, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/tap-to-map-postino-westlake-mar-8152/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/p2l6g",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "Tap to Map- Postino Westlake"
+}

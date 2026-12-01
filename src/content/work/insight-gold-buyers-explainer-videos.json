@@ -1,0 +1,34 @@
+{
+  "title": "Insight Gold Buyers – Explainer Videos",
+  "summary": "Bullion and jewelry-buying explainer videos.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Social"
+  ],
+  "industry": [
+    "Finance"
+  ],
+  "features": [
+    "Explainer"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/insight-gold-buyers-explainer-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/insight-gold-buyers-explainer-videos/demo.mp4",
+    "poster": "/work/insight-gold-buyers-explainer-videos/poster.jpg",
+    "audio": true
+  },
+  "date": "2019-01-01",
+  "client": "Insight Gold Buyers"
+}

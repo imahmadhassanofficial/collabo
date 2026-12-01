@@ -1,0 +1,33 @@
+{
+  "title": "Oculu – Gallery Update",
+  "summary": "Carousel video ad for Oculu, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Carousel"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/oculu-urgent-gallery-update/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/UPS/UPS_Overlay_800x450.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Oculu"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Dealer Program (FDS) – Regional Dealer Banners",
+  "summary": "Monthly regional dealer builds (Detroit, Cincinnati, Lexington, Louisville…).",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Dealer Locator",
+    "Video"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dealer-program-fds-regional-dealer-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/dealer-program-fds-regional-dealer-banners/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01",
+  "client": "FDS (Chrysler/Dodge/Jeep/Ram dealers)"
+}

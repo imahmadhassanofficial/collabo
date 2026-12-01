@@ -1,0 +1,34 @@
+{
+  "title": "iCann – Animated Explainer :30/:60",
+  "summary": "Year-round animated explainer spots.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Social"
+  ],
+  "industry": [
+    "Health & Wellness"
+  ],
+  "features": [
+    "Animation"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/icann-animated-explainer-30-60/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/icann-animated-explainer-30-60/demo.mp4",
+    "poster": "/work/icann-animated-explainer-30-60/poster.jpg",
+    "audio": true
+  },
+  "date": "2019-01-01",
+  "client": "iCann"
+}

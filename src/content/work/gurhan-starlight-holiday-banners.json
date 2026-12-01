@@ -1,0 +1,41 @@
+{
+  "title": "Gurhan – Starlight Holiday Banners",
+  "summary": "Jewelry holiday banners (Starlight collection). Wide skyscraper layouts in Gurham folder.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Animated"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "300x600",
+    "728x90",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/gurhan-starlight-holiday-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/gurhan-starlight-holiday-banners/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Gurhan"
+}

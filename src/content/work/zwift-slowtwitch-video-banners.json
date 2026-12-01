@@ -1,0 +1,36 @@
+{
+  "title": "Zwift × Slowtwitch – Video Banners",
+  "summary": "Video-in-banner units for Slowtwitch.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Sports & Recreation"
+  ],
+  "features": [
+    "Video Banner"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/zwift-slowtwitch-video-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/zwift-slowtwitch-video-banners/demo.mp4",
+    "poster": "/work/zwift-slowtwitch-video-banners/poster.jpg",
+    "audio": true
+  },
+  "date": "2019-01-01",
+  "client": "Zwift"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Compulse / DigiROI – HTML5 Asset Creation ()",
+  "summary": "Rich Media ad for Compulse / DigiROI, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/compulse-digiroi-html5-asset-creation-urgent-mar-7638/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/CellularPlus/English/300x250/v2/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "Compulse / DigiROI"
+}

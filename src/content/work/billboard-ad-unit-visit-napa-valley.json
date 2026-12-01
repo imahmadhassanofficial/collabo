@@ -1,0 +1,33 @@
+{
+  "title": "Billboard Ad Unit – Visit Napa Valley",
+  "summary": "Billboard ad for Billboard Ad Unit, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/billboard-ad-unit-visit-napa-valley/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/R6NZMMGSOZ",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Billboard Ad Unit"
+}

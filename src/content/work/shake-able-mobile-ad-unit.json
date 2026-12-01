@@ -1,0 +1,30 @@
+{
+  "title": "Shake-able Mobile Ad Unit",
+  "summary": "Rich Media ad for Shake-able Mobile Ad Unit, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/shake-able-mobile-ad-unit/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/sfmsf1",
+    "frame": "device"
+  },
+  "date": "2026-01-01",
+  "client": "Shake-able Mobile Ad Unit"
+}

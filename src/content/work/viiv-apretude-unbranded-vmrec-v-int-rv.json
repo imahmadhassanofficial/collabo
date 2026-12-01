@@ -1,0 +1,35 @@
+{
+  "title": "ViiV – Apretude Unbranded: VMREC + V-INT + RV",
+  "client": "ViiV Healthcare",
+  "summary": "Video MREC + Interstitial VAST 4 video ad for ViiV Healthcare, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Video MREC",
+    "Interstitial",
+    "Rewarded Video"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/viiv-apretude-unbranded-vmrec-v-int-rv/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1503&auth=a0a817e057891cccf6ff8601bbdbd6ef&size=360x640",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

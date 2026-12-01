@@ -1,0 +1,35 @@
+{
+  "title": "Call The Bee – April Promos (MAR-7809) – Plumbing v2",
+  "client": "Call The Bee (APEX Service Partners)",
+  "summary": "Display HTML5 ad for Call The Bee (APEX Service Partners), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/call-the-bee-april-promos-mar-7809-plumbing-v2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/CallTheBee/Feb2026/V2/Plumbing/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

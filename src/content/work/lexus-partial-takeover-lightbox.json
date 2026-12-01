@@ -1,0 +1,34 @@
+{
+  "title": "Lexus – Partial Takeover (lightbox)",
+  "client": "Lexus",
+  "summary": "High Impact Takeover HTML5 ad for Lexus, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "High Impact Takeover"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/lexus-partial-takeover-lightbox/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/INUCDE4TPH",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

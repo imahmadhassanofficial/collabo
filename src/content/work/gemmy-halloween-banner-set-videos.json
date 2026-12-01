@@ -1,0 +1,43 @@
+{
+  "title": "Gemmy – Halloween Banner Set + Videos",
+  "summary": "Halloween inflatables banner family with product videos.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Animated",
+    "Video"
+  ],
+  "technology": [
+    "HTML5",
+    "MP4"
+  ],
+  "adSize": [
+    "728x90",
+    "970x66",
+    "320x50",
+    "300x250",
+    "300x600",
+    "160x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/gemmy-halloween-banner-set-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/gemmy-halloween-banner-set-videos/demo/index.html",
+    "width": 970,
+    "height": 250
+  },
+  "date": "2017-01-01",
+  "client": "Gemmy Industries"
+}

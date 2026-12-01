@@ -1,0 +1,39 @@
+{
+  "title": "Target × Mars Wrigley – Hallow-Winning Banners",
+  "summary": "Halloween candy banner storyboards (sets A/B) for Target.",
+  "device": "Mobile",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Game",
+    "Storyboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "320x480",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/target-mars-wrigley-hallow-winning-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/target-mars-wrigley-hallow-winning-banners/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01",
+  "client": "Target / Mars Wrigley"
+}

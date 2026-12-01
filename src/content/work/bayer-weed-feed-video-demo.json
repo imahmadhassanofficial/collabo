@@ -1,0 +1,30 @@
+{
+  "title": "Bayer – Weed & Feed video demo",
+  "client": "Bayer",
+  "summary": "Video HTML5 video ad for Bayer, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [],
+  "industry": [
+    "Home & Garden"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/bayer-weed-feed-video-demo/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/WeedNFeed/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

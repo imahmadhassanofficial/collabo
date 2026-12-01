@@ -1,0 +1,34 @@
+{
+  "title": "Cenex – Gamification 300x250",
+  "client": "Cenex",
+  "summary": "Gamified HTML5 ad for Cenex, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/cenex-gamification-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=3597&name=Cenex+Gamification+300x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

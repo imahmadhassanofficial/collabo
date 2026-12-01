@@ -1,0 +1,34 @@
+{
+  "title": "Panama City Beach – End Slate - Hosted Video",
+  "client": "Panama City Beach",
+  "summary": "Endcard VPAID 2.0 video ad for Panama City Beach, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Endcard"
+  ],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/panama-city-beach-end-slate-hosted-video/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=278&name=Endslate+%7C+Hosted+Video+%7C+Training+Reference",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

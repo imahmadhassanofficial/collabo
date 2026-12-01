@@ -1,0 +1,30 @@
+{
+  "title": "Ace Hardware – Banner",
+  "client": "Ace Hardware",
+  "summary": "Rich Media HTML5 ad for Ace Hardware, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [],
+  "industry": [
+    "Retail"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/ace-hardware-banner/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Ace/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

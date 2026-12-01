@@ -1,0 +1,35 @@
+{
+  "title": "Acura (ADA) – End Card with Map (Chicago)",
+  "client": "Acura (ADA)",
+  "summary": "Endcard + Store Locator VPAID 2.0 video ad for Acura (ADA), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Endcard",
+    "Store Locator"
+  ],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/acura-ada-end-card-with-map-chicago/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=1184&name=CY18+ADA+Chicago+End+Card+with+Map+Feature",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

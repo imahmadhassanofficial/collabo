@@ -1,0 +1,42 @@
+{
+  "title": "Cinemark XD – Animated Banners + Poster Video",
+  "summary": "Cinemark XD banner builds plus animated poster / LCD video.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web",
+    "DOOH"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Animated Poster"
+  ],
+  "technology": [
+    "HTML5",
+    "MP4"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/cinemark-xd-animated-banners-poster-video/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/cinemark-xd-animated-banners-poster-video/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Cinemark"
+}

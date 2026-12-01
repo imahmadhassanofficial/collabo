@@ -1,0 +1,33 @@
+{
+  "title": "XUMO × TMZ – Rock Rants Banner",
+  "summary": "TMZ Rock Rants promo banner.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Banner"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "1600x615"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/xumo-tmz-rock-rants-banner/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/xumo-tmz-rock-rants-banner/demo.jpg"
+  },
+  "date": "2017-01-01",
+  "client": "XUMO"
+}

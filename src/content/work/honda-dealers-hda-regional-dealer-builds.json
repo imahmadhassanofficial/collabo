@@ -1,0 +1,36 @@
+{
+  "title": "Honda Dealers (HDA) – Regional Dealer Builds",
+  "summary": "Regional Honda dealer builds (Savannah, Cedar Rapids, Gateway, Summerbration).",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Dealer Locator",
+    "Endcard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/honda-dealers-hda-regional-dealer-builds/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/honda-dealers-hda-regional-dealer-builds/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Honda (HDA)"
+}

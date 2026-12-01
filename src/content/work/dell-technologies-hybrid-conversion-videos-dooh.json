@@ -1,0 +1,41 @@
+{
+  "title": "Dell Technologies – Hybrid & Conversion Videos + DOOH",
+  "summary": "Mid-market hybrid and conversion video edits plus DOOH sizes.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "DOOH",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Technology"
+  ],
+  "features": [
+    "DOOH",
+    "Endcard"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1920x1080",
+    "648x468",
+    "448x252",
+    "1080x1920"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/dell-technologies-hybrid-conversion-videos-dooh/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/dell-technologies-hybrid-conversion-videos-dooh/demo.mp4",
+    "poster": "/work/dell-technologies-hybrid-conversion-videos-dooh/poster.jpg",
+    "audio": true
+  },
+  "date": "2019-01-01",
+  "client": "Dell Technologies"
+}

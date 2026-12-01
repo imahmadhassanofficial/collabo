@@ -1,0 +1,29 @@
+{
+  "title": "2-click banner – Collabo Adserver",
+  "summary": "Rich Media ad for 2-click banner, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/2-click-banner-collabo-adserver/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1339&auth=9b85d61407448d1a1d8b93d89ce9243f",
+    "frame": "device"
+  },
+  "date": "2026-01-01",
+  "client": "2-click banner"
+}

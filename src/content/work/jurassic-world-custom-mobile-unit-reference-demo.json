@@ -1,0 +1,34 @@
+{
+  "title": "Jurassic World – Custom Mobile Unit (reference demo)",
+  "client": "Universal / Jurassic World",
+  "summary": "Interstitial HTML5 ad for Universal / Jurassic World, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/jurassic-world-custom-mobile-unit-reference-demo/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/demo/JurassicWorld/",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

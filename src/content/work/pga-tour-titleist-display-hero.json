@@ -1,0 +1,37 @@
+{
+  "title": "PGA TOUR × Titleist – Display & Hero",
+  "summary": "Display banners and site hero sizes.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Sports & Recreation"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "750x320",
+    "1920x739"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/pga-tour-titleist-display-hero/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/pga-tour-titleist-display-hero/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "PGA TOUR / Titleist"
+}

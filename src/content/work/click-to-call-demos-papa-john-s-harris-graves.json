@@ -1,0 +1,34 @@
+{
+  "title": "Click-to-Call Demos (Papa John's, Harris & Graves)",
+  "summary": "Click-to-call demo units.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Click to Call"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/click-to-call-demos-papa-john-s-harris-graves/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/click-to-call-demos-papa-john-s-harris-graves/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Oculu demo"
+}

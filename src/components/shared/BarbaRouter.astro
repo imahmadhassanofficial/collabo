@@ -10,7 +10,7 @@
 //     DOMContentLoaded / load listeners they add are fired right after they run
 //   - ScrollTriggers from the old page are killed; Webflow (IX2/IX3, maps, forms) is restarted for the new page
 // If anything in that fails, the page is reloaded behind the panel so the visitor never sees a broken page.
-// Opt a link out with data-no-barba.
+// Opt a link out with data-no-barba (normal page load, still with the transition) or data-no-pt (no transition).
 ---
 <script is:inline src="/vendor/barba/barba.umd.js"></script>
 <script is:inline>
@@ -206,7 +206,7 @@
     timeout: 8000,
     prevent: function (d) {
       var a = d.el;
-      if (!a || a.hasAttribute('data-no-barba') || a.target === '_blank' || a.hasAttribute('download')) return true;
+      if (!a || a.hasAttribute('data-no-barba') || a.hasAttribute('data-no-pt') || a.target === '_blank' || a.hasAttribute('download')) return true;
       var u = new URL(d.href, location.href);
       if (u.origin !== location.origin || /^\/api\//.test(u.pathname)) return true;
       // same page with a #section: let the browser/Lenis scroll there
@@ -215,7 +215,8 @@
     },
     transitions: [{
       name: 'collabo-dots',
-      async leave() { await T.cover(); cleanupPage(); },
+      // browser Back → the pixel wave runs from the top instead of the bottom
+      async leave(data) { await T.cover({ back: data.trigger === 'back' }); cleanupPage(); },
       async enter(data) {
         // take the old page out now so the new page's scripts only ever see the new DOM
         if (data.current.container && data.current.container.parentNode) data.current.container.parentNode.removeChild(data.current.container);
@@ -227,13 +228,14 @@
           await bootPage(data.next.container, doc);
         } catch (e) {
           console.error('Barba page boot failed, reloading', e);
+          if (T.storeForReload) T.storeForReload(data.trigger === 'back');
           location.reload();
           return new Promise(function () {});
         }
         var l = L(); if (l && l.resize) l.resize();
         try { window.ScrollTrigger && ScrollTrigger.refresh(); } catch (e) {}
         scrollToHash();
-        await T.reveal();
+        await T.reveal({ back: data.trigger === 'back' });
       }
     }]
   });

@@ -1,0 +1,34 @@
+{
+  "title": "T-Mobile – Mobile Interstitial (screens)",
+  "summary": "Interstitial with email capture success state.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Telecom"
+  ],
+  "features": [
+    "Interstitial",
+    "Email Capture"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/t-mobile-mobile-interstitial-screens/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/t-mobile-mobile-interstitial-screens/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "T-Mobile"
+}

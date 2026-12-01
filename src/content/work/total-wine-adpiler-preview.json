@@ -1,0 +1,26 @@
+{
+  "title": "Total Wine – Adpiler preview",
+  "client": "Total Wine",
+  "summary": "Interactive ad for Total Wine, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [
+    "Retail"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/total-wine-adpiler-preview/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/XQX2UFN9QK",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

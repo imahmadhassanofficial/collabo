@@ -1,0 +1,39 @@
+{
+  "title": "Mountain Dew – Sweet Lightning (Unison builds)",
+  "summary": "Sweet Lightning HTML5 banners built Unison-ready.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Animated"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/mountain-dew-sweet-lightning-unison-builds/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/mountain-dew-sweet-lightning-unison-builds/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2019-01-01",
+  "client": "Mountain Dew"
+}

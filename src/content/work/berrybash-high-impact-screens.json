@@ -1,0 +1,33 @@
+{
+  "title": "BerryBash – High Impact (screens)",
+  "summary": "Screenshots of the BerryBash high-impact unit.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "High Impact"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/berrybash-high-impact-screens/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/berrybash-high-impact-screens/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "BerryBash"
+}

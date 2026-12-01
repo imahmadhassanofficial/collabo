@@ -1,0 +1,32 @@
+{
+  "title": "MNI – Florida Keys & Key West Tourism | 2025 Campaign – DCo Event Variable",
+  "summary": "Interactive ad for MNI, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mni-florida-keys-key-west-tourism-2025-campaign-dco-event-variable/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/ldc3y",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "MNI"
+}

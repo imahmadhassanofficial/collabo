@@ -1,0 +1,31 @@
+{
+  "title": "2024 NM Camping & RV Show – Northern Michigan RV – MacDonald Garber Broadcasting – Petoskey",
+  "summary": "Rich Media ad for 2024 NM Camping & RV Show, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/2024-nm-camping-rv-show-northern-michigan-rv-macdonald-garber-broadcas/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/NMRVCampingShow/2024/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "2024 NM Camping & RV Show"
+}

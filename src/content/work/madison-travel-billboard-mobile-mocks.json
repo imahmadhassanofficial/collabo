@@ -1,0 +1,34 @@
+{
+  "title": "Madison – Travel Billboard + Mobile (mocks)",
+  "summary": "Travel + Leisure / Travel Channel placement mocks.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Expandable"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/madison-travel-billboard-mobile-mocks/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/madison-travel-billboard-mobile-mocks/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Madison (Travel)"
+}

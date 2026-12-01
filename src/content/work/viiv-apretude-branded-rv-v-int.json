@@ -1,0 +1,36 @@
+{
+  "title": "ViiV – Apretude Branded: RV + V-INT",
+  "client": "ViiV Healthcare",
+  "summary": "Rewarded Video + Interstitial VAST 4 video ad for ViiV Healthcare, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Rewarded Video",
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/viiv-apretude-branded-rv-v-int/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1489&auth=83bbcf73fdea277cbcc25e20ec5cfbe5",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

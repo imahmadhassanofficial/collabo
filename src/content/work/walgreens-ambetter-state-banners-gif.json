@@ -1,0 +1,34 @@
+{
+  "title": "Walgreens × Ambetter – State Banners (GIF)",
+  "summary": "State-versioned Ambetter HIX banners.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Animated GIF"
+  ],
+  "technology": [
+    "GIF"
+  ],
+  "adSize": [
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/walgreens-ambetter-state-banners-gif/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/walgreens-ambetter-state-banners-gif/demo.gif"
+  },
+  "date": "2019-01-01",
+  "client": "Walgreens"
+}

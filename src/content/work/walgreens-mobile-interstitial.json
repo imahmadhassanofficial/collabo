@@ -1,0 +1,31 @@
+{
+  "title": "Walgreens Mobile Interstitial",
+  "summary": "Interstitial ad for Walgreens Mobile Interstitial, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/walgreens-mobile-interstitial/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/JurassicWorld/mobile_fullscreen/demo/",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Walgreens Mobile Interstitial"
+}

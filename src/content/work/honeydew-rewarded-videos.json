@@ -1,0 +1,33 @@
+{
+  "title": "Honeydew – Rewarded Videos",
+  "client": "Honeydew",
+  "summary": "Rewarded Video VAST 4 video ad for Honeydew, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Rewarded Video"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/honeydew-rewarded-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1580&auth=48a8754486cc2e9a75c3355d2cd9e99f&size=360x640",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

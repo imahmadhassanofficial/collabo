@@ -1,0 +1,36 @@
+{
+  "title": "Wendy's – Offers / Delivery Banners",
+  "summary": "Delivery offer banners (Unison) and store-versioned statics.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Location Versioning"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/wendy-s-offers-delivery-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/wendy-s-offers-delivery-banners/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2018-01-01",
+  "client": "Wendy's"
+}

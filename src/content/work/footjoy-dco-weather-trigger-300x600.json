@@ -1,0 +1,37 @@
+{
+  "title": "FootJoy – DCO Weather Trigger 300x600",
+  "client": "FootJoy",
+  "summary": "Weather Targeting + Dynamic HTML5 ad for FootJoy, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Weather Targeting",
+    "Dynamic"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/footjoy-dco-weather-trigger-300x600/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?location=&condition=4&temperature=&humidity=&id=4372&name=FootJoy+DCO++-+Weather+Trigger+-+Demo+-+300x600-B",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

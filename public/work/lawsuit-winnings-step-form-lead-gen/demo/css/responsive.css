@@ -1,0 +1,159 @@
+@charset "utf-8";
+/*--------------media query css------------------*/	
+@media all and (max-width:1024px){
+	.side-bar .sbOptions {width: 102.2%;}	
+}
+@media all and (max-width:980px) {
+	.main{width:100%; padding:0 2%;}
+	.attention-area{font-size:28px;}
+	.midd-contianer .info-container{width:75%;}
+	h1{font-size:28px;}
+	h2{font-size:22px;}
+	.claim-info-area .claim-info-left p{font-size:15px; line-height:22px;}
+	.midd-contianer p{ font-size:15px; line-height:25px;}
+	.claim-info-area .claim-info-right ul li{font-size:14px;}
+	.birth-defects .bottom-title{font-size:33px; line-height:35px;}
+	.bottom-title,.innerpage .bottom-title{font-size:28px;}
+	.birth-defects .read-more{font-size:15px;}
+	.law-topic-title{font-size:19px;}
+	.wrapper .green-title{font-size:16px;}
+}
+@media all and (max-width:884px) {
+	.wrapper .law-select{width:42%;}
+	.side-bar .law-select {width: 100%;}
+	.wrapper .attention-area{font-size:25px;}
+	.wrapper .green-title{line-height:22px;}
+	.wrapper .select-law-topic{padding:24px 15px 25px}
+	.wrapper .slider-text .slide-title{font-size:32px;}
+	.midd-contianer .side-bar .sidebar-title{ font-size:13px;}
+	.wrapper .sidebar-links{ padding:10px 14px 10px 14px;}
+	.additional-lawsuits .grid-title{min-height:56px;}
+	.additional-lawsuits .grid-main p{min-height:135px;}
+} 
+@media all and (max-width:799px){
+	.wrapper .midd-contianer .info-container{width:100%;}
+	.wrapper .midd-contianer .side-bar{width:100%;}
+	.wrapper .law-select{width:50%;}
+	.select-law-topic .submit-btn{width:20%; text-align:center;}
+	.wrapper .law-topic-title{ margin:0; width:210px; float:none; margin-bottom:11px;}
+	.wrapper .innerpage .law-topic-title{margin:0;}
+	.wrapper .innerpage .select-law-topic{padding:15px 15px 10px 15px;}
+	.wrapper .law-select{width:78%;}
+	.side-bar .law-select {width: 100%;}
+	.attention-area span{float:left; width:100%; margin-bottom:5px; padding-bottom:6px;}
+	.wrapper .attention-area{padding:10px 25px 11px;}
+	.midd-contianer .inner-midd-container{ padding-top:20px;}
+	.wrapper .select-law-topic{ margin-bottom:10px;}
+	.midd-contianer h1{margin-bottom:10px;}
+	.wrapper .claim-info-area{padding-top:7px;}
+	.claim-info-area .claim-info-left{width:100%;}
+	.claim-info-area .claim-info-right{width:100%; padding-top:14px;}
+	.claim-info-area .claim-info-right ul li{font-size:16px;}
+	.side-bar .sbOptions{width:100.6%;}
+	.sidebar-links ul li{display:inline-block;vertical-align:top;padding:0 10px 10px 10px;width:24%;}
+	.slide2{background-position:top right !important;}
+}
+@media all and (max-width:640px){
+	.midd-contianer h1{font-size:22px; margin-bottom:0;}
+	h2{font-size:20px;}
+	.desis-information h3{font-size:18px;}
+	h4{font-size:16px;}
+	.claim-info-area .claim-info-right ul li{font-size:14px;}
+	.birth-defects .birth-defects-img{width:100%;}
+	.birth-defects .birth-defects-img img{width:100%;}
+	.birth-defects .birth-defects-info{width:100%; padding-top:15px;}
+	.two-column-info .two-column-info-left{width:100%; padding-bottom:40px;}
+	.two-column-info .two-column-info-right{width:100%; padding-bottom:40px;}
+	.review-link{margin-top:15px;}
+	.two-column-info{ padding:40px 0 0 0;}
+	.wrapper .list-container{padding-bottom:10px;}
+	.list-container .list-info .list-title{font-size:16px;}
+	.litigation-main .litigation-left-info{width:100%; padding-bottom:30px;}
+	.litigation-main .litigation-right-info{width:100%; padding-bottom:20px;}
+	.additional-lawsuits .grid-main ul li{ width:30%; margin-right:5%;}
+	.additional-lawsuits .grid-main ul li:nth-child(3n){margin-right:0;}
+	.additional-lawsuits .grid-main ul li:nth-child(4n){margin-right: 5% !important; clear: both;}
+	.additional-lawsuits .grid-main ul li:nth-child(5n){clear:none;}
+	.midd-contianer .side-bar .sidebar-title{font-size:16px;}
+	.wrapper .attention-area{font-size:22px;}
+	.wrapper .law-select{width:100%; margin-bottom:15px;}
+	.select-law-topic .submit-btn-area{ margin:0; width:150px !important; float:none;}
+	.select-law-topic .submit-btn{width:100%;}
+	.wrapper .sbOptions{width:100.6%;}
+	.header-inner .logo{width:100%; text-align:center; padding-left:0;}
+	.midd-contianer h1 span{float:none;}
+	.wrapper .slider-text{width:auto;}
+	.birth-defects .bottom-title{font-size:28px;}
+	.midd-contianer p{line-height:24px;}
+	.wrapper .litigation-main{padding-top:0;}
+	.additional-lawsuits{margin-top:25px;}
+	.midd-contianer h1 span{margin-right:4px;}
+	.desis-information{padding-top:10px;}
+	.text-center{text-align:left;}
+	.sidebar-links ul li{width:32%;}
+	.wrapper{overflow-x:hidden;}
+	.additional-lawsuits .grid-main p{min-height:120px;}
+}
+@media all and (max-width:639px){
+	.inner-banner{background:#000000;padding:30px;min-height:1px;}	
+	.caption{padding:0;width:100%;}
+}
+
+@media all and (max-width:570px){
+	.wrapper .sbOptions{width:100.8%;}
+	.sidebar-links ul li{width:100%;}
+}
+@media all and (max-width:480px){
+	.wrapper .additional-lawsuits .grid-main ul li:nth-child(2n){margin-right:0 !important; clear:none !important;}
+	.additional-lawsuits .grid-main ul li:nth-child(3n){margin-right: 5% !important; clear: both;}
+	.additional-lawsuits .grid-main ul li:nth-child(4n){clear:none;}
+	.additional-lawsuits .grid-main ul li{ width:47.5%; margin-right:5%;}
+	
+}
+@media all and (max-width:460px){
+	.wrapper .sbOptions{width:101.5% !important;}
+	.inner-banner{min-height:280px;}
+}
+
+/*ie10 styles*/
+.cf{*zoom:1;}
+.list-container .list-info .list-title{*display:inline;zoom:1;}
+.ie1 h1{font-size:34px;}
+.ie1 .sbOptions{ width:101.5%;}
+.ie1 .desis-information h3 span,.ie1 .desis-information p span,.ie1 .read-more,.ie1 .litigation-info .more-link{margin-left:2px;}
+.ie1 .additional-lawsuits .grid-main p{word-wrap:break-word;}
+.ie1 .desis-information p span,.ie1 .desis-information h3 span,.ie1 .claim-banner a{display:inline;}
+.ie1 .additional-lawsuits .grid-title{font-size:17.5px;}
+/*ie9 styles*/
+.ie .desis-information p span{display:inline;}
+.ie9 .desis-information h3 span,.ie9 .desis-information p span,.ie9 .read-more,.ie9 .litigation-info .more-link{margin-left:2px;}
+.ie9 h1{font-size:34px;}
+.ie9 .sbOptions{ width:101.5%;}
+.ie9 .side-bar .law-select .sbOptions{width:101.9%;}
+.ie9 .claim-banner a{display:inline;}
+.ie9 .additional-lawsuits .grid-main ul li{width:21.1%;margin-right:5.2%;}
+.additional-lawsuits .grid-main ul li:nth-child(4){margin-right:0;}
+/*ie8 styles*/
+.ie8 h1{font-size:34px;}
+.ie8 .sbOptions{ width:101.3%;}
+.ie8 .law-select{width:46%;}
+.ie8 .attention-area{font-size:31px;}
+.ie8 .side-bar .law-select{width:100%;}
+.ie8 .side-bar .law-select .sbOptions{width:102%;}
+
+/*ie7 styles*/
+.ie7 h1{font-size:34px;}
+.ie7 .sbOptions{ width:100%;}
+.ie7 .attention-area{font-size:31px;}
+.ie7 .law-select{width:45%;}
+.ie7 .select-law-topic{width:93%;}
+.ie7 .bx-wrapper .bx-pager{bottom:-16px;}
+.ie7 .bx-wrapper .bx-pager .bx-pager-item{top:7px;}
+.ie7 .slider-text{min-height:inherit;}
+.ie7 .additional-lawsuits .grid-main ul li{width:20.9%;min-height:290px;}
+.ie7 .claim-banner{width:95.5%;}
+.ie7 .additional-lawsuits-title{width:97.2% !important;}
+.ie7 .sbHolder{height:25px !important;}
+.ie7 .additional-lawsuits .grid-title{display:inline;zoom:1;}
+.ie7 .side-bar .law-select{width:100%;}
+.ie7 .review-link{line-height:35px;}

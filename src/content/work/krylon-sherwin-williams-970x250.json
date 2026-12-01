@@ -1,0 +1,36 @@
+{
+  "title": "Krylon / Sherwin-Williams – 970x250",
+  "client": "Krylon / Sherwin-Williams",
+  "summary": "Billboard HTML5 ad for Krylon / Sherwin-Williams, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/krylon-sherwin-williams-970x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Krylon/970x250/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

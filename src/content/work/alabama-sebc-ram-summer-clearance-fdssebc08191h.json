@@ -1,0 +1,31 @@
+{
+  "title": "Alabama – SEBC RAM SUMMER CLEARANCE – FDSSEBC08191H",
+  "summary": "Video ad for Alabama, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/alabama-sebc-ram-summer-clearance-fdssebc08191h/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4367&name=Alabama+-+SEBC+RAM+SUMMER+CLEARANCE+-+FDSSEBC08191H+-+Demo",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Alabama"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Lexus – Overlay + Endslate (Sep 2016)",
+  "client": "Lexus",
+  "summary": "Overlay + Endcard VPAID 2.0 video ad for Lexus, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Overlay",
+    "Endcard"
+  ],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/lexus-overlay-endslate-sep-2016/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "http://creative-preview.vindicotech.com/Lexus/Sep2016/overlay+endslate/build/v1b/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2016-01-01"
+}

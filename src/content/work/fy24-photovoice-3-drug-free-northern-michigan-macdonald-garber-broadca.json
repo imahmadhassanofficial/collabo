@@ -1,0 +1,31 @@
+{
+  "title": "FY24 Photovoice (3) – Drug Free Northern Michigan – MacDonald Garber Broadcasting – Petoskey",
+  "summary": "Rich Media ad for FY24 Photovoice (3), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/fy24-photovoice-3-drug-free-northern-michigan-macdonald-garber-broadca/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/DrugFreeNorthernMichigan/Photovoice3/v1/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "FY24 Photovoice (3)"
+}

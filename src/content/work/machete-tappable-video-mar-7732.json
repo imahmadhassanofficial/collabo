@@ -1,0 +1,38 @@
+{
+  "title": "Machete – Tappable Video (MAR-7732)",
+  "client": "Machete",
+  "summary": "Tappable Video HTML5 video ad for Machete, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Tappable Video"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/machete-tappable-video-mar-7732/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/sqb851",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

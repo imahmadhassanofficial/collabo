@@ -1,0 +1,35 @@
+{
+  "title": "Superior Comfort – Display Banners – initial – Electric v1",
+  "client": "Superior Comfort (APEX Service Partners)",
+  "summary": "Display HTML5 ad for Superior Comfort (APEX Service Partners), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/superior-comfort-display-banners-initial-electric-v1/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/SuperiorComfort/Jan26/v1/Electric/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

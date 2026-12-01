@@ -1,0 +1,31 @@
+{
+  "title": "Close Captioning Demos – Oculu",
+  "summary": "Video ad for Close Captioning Demos, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/close-captioning-demos-oculu/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Medicare%20Fraud/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Close Captioning Demos"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Postino WineCafe – Tap to Map – Winter Campaign (MAR-7578)",
+  "client": "Postino WineCafe",
+  "summary": "Tap to Map + Store Locator HTML5 ad for Postino WineCafe, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Tap to Map",
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/postino-winecafe-tap-to-map-winter-campaign-mar-7578/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/explorer/d05417fd,e5fe7d27,5848bac9,306d0d09,28dc6565",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

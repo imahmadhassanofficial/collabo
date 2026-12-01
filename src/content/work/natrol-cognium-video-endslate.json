@@ -1,0 +1,38 @@
+{
+  "title": "Natrol Cognium – Video Endslate",
+  "summary": "Interactive endslate for Cognium video (Melatonin/Cognium mocks in Natrol folder).",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Health & Wellness"
+  ],
+  "features": [
+    "Endcard"
+  ],
+  "technology": [
+    "HTML5",
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/natrol-cognium-video-endslate/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/natrol-cognium-video-endslate/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01",
+  "client": "Natrol"
+}

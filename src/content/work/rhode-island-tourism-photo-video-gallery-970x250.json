@@ -1,0 +1,37 @@
+{
+  "title": "Rhode Island Tourism – Photo/Video Gallery 970x250",
+  "client": "Rhode Island Tourism",
+  "summary": "Photo/Video Gallery + Billboard HTML5 ad for Rhode Island Tourism, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Photo/Video Gallery",
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/rhode-island-tourism-photo-video-gallery-970x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=22&name=Rhode+Island+Tourism+970x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

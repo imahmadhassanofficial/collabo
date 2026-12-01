@@ -1,0 +1,42 @@
+{
+  "title": "UT Southwestern – Banners, WebMD Demo + Video",
+  "summary": "Banner set, WebMD custom takeover demo and Best Award video.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Desktop Takeover"
+  ],
+  "technology": [
+    "HTML5",
+    "MP4"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "300x600",
+    "728x90",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/ut-southwestern-banners-webmd-demo-video/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/ut-southwestern-banners-webmd-demo-video/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "UT Southwestern"
+}

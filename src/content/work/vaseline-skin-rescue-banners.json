@@ -1,0 +1,36 @@
+{
+  "title": "Vaseline – Skin Rescue Banners",
+  "summary": "Aging / Extreme Dry Skin Rescue banners.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "160x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/vaseline-skin-rescue-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/vaseline-skin-rescue-banners/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Vaseline"
+}

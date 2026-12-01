@@ -1,0 +1,32 @@
+{
+  "title": "California Avocados| 2019 Campaign| Video w. Overlay",
+  "summary": "Overlay video ad, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/california-avocados-2019-campaign-video-w-overlay-ticket-37858/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/CaliforniaAvocados/overlay_endslate_ss/all_v1b/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01"
+}

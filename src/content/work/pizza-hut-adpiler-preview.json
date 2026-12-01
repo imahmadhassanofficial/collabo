@@ -1,0 +1,26 @@
+{
+  "title": "Pizza Hut – Adpiler preview",
+  "client": "Pizza Hut",
+  "summary": "Interactive ad for Pizza Hut, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/pizza-hut-adpiler-preview/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/7IXW9LQKMR",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Tabasco – Animated Flag Element",
+  "summary": "Animated Flag Element – original Flash unit, restored to play in modern browsers.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Animation"
+  ],
+  "technology": [
+    "Flash (Ruffle)",
+    "MP4"
+  ],
+  "adSize": [
+    "137x108"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/tabasco-animated-flag-element/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/tabasco-animated-flag-element/demo.mp4",
+    "poster": "/work/tabasco-animated-flag-element/poster.jpg",
+    "audio": false
+  },
+  "date": "2013-01-01",
+  "client": "Tabasco"
+}

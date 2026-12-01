@@ -1,0 +1,34 @@
+{
+  "title": "Disney – Toy Story 4 360 Gamification (frames)",
+  "summary": "Frame-by-frame mocks of the Toy Story 4 360° game interstitial.",
+  "device": "Mobile",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "360 Degree",
+    "Game"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/disney-toy-story-4-360-gamification-frames/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/disney-toy-story-4-360-gamification-frames/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Disney"
+}

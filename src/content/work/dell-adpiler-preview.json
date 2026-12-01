@@ -1,0 +1,26 @@
+{
+  "title": "Dell – Adpiler preview",
+  "client": "Dell",
+  "summary": "Interactive ad for Dell, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [
+    "Technology"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dell-adpiler-preview/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/D3DSZVBFQP",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

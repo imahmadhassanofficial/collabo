@@ -1,0 +1,36 @@
+{
+  "title": "Acura Dealers (ADA) – Regional Dealer Builds",
+  "summary": "Regional Acura dealer-association builds (Myers, Chicago/Albuquerque/St Louis, Cincinnati).",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Dealer Locator",
+    "Endcard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/acura-dealers-ada-regional-dealer-builds/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/acura-dealers-ada-regional-dealer-builds/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Acura (ADA)"
+}

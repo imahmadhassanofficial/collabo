@@ -1,0 +1,35 @@
+{
+  "title": "SYF (VI Marketing) – Eat Better Canvas",
+  "summary": "Canvas video ad for SYF (VI Marketing), built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [
+    "Government"
+  ],
+  "features": [
+    "Canvas"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/syf-vi-marketing-eat-better-canvas/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/syf-vi-marketing-eat-better-canvas/demo.mp4",
+    "poster": "/work/syf-vi-marketing-eat-better-canvas/poster.jpg",
+    "audio": true
+  },
+  "date": "2026-01-01",
+  "client": "SYF (VI Marketing)"
+}

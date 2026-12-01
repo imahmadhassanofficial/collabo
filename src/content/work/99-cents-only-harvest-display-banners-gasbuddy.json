@@ -1,0 +1,36 @@
+{
+  "title": "99 Cents Only – Harvest Display Banners (GasBuddy)",
+  "summary": "Seasonal harvest banners (pumpkin/turkey) built for GasBuddy placements.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Animated Frames"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/99-cents-only-harvest-display-banners-gasbuddy/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/99-cents-only-harvest-display-banners-gasbuddy/demo.jpg"
+  },
+  "date": "2017-01-01",
+  "client": "99 Cents Only Stores"
+}

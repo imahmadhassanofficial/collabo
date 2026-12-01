@@ -1,0 +1,35 @@
+{
+  "title": "Incyte – Zynyz: Rewarded Videos",
+  "client": "Incyte",
+  "summary": "Rewarded Video VAST 4 video ad for Incyte, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Rewarded Video"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/incyte-zynyz-rewarded-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1455&auth=ba2e698a7ad58b73e7473e1521280c16&size=360x640",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

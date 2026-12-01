@@ -1,0 +1,33 @@
+{
+  "title": "Cleo (test brand) – Expandable Cube",
+  "client": "Cleo (test brand)",
+  "summary": "Expandable + 3D Cube HTML5 ad for Cleo (test brand), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [],
+  "features": [
+    "Expandable",
+    "3D Cube"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/cleo-test-brand-expandable-cube/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/63dl01",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

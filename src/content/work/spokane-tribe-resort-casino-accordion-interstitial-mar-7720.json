@@ -1,0 +1,37 @@
+{
+  "title": "Spokane Tribe Resort & Casino – Accordion Interstitial (MAR-7720)",
+  "client": "Spokane Tribe Resort & Casino",
+  "summary": "Accordion + Interstitial HTML5 ad for Spokane Tribe Resort & Casino, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Accordion",
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/spokane-tribe-resort-casino-accordion-interstitial-mar-7720/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/8nu981",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

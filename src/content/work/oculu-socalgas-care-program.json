@@ -1,0 +1,31 @@
+{
+  "title": "Oculu – SoCalGas – CARE program",
+  "summary": "Rich Media ad for Oculu, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/oculu-socalgas-care-program/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=292&name=SoCalGas+-+CARE+program+-+Mobile+Interstitial+-+Demo",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01",
+  "client": "Oculu"
+}

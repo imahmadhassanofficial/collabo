@@ -1,0 +1,36 @@
+{
+  "title": "Hollister – Weather Target 300x250",
+  "client": "Hollister",
+  "summary": "Weather Targeting HTML5 ad for Hollister, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Weather Targeting"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/hollister-weather-target-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=3161&name=Hollister+Americas+-+Weather+Target+-+Male+-+300x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

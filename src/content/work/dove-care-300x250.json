@@ -1,0 +1,34 @@
+{
+  "title": "Dove Care – 300x250",
+  "summary": "Dove Care 300x250 frames.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Banner"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/dove-care-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/dove-care-300x250/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Dove"
+}

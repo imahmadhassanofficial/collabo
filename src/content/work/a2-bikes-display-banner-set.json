@@ -1,0 +1,37 @@
+{
+  "title": "A2 Bikes – Display Banner Set",
+  "summary": "Standard display banner set for A2 Bikes.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "728x90",
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/a2-bikes-display-banner-set/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/a2-bikes-display-banner-set/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "A2 Bikes"
+}

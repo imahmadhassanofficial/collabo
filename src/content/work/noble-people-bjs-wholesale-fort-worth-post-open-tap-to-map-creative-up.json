@@ -1,0 +1,34 @@
+{
+  "title": "Noble People – BJ’s Wholesale – Fort Worth Post-Open – Tap to Map Creative Update",
+  "summary": "Store Locator ad for Noble People, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/noble-people-bjs-wholesale-fort-worth-post-open-tap-to-map-creative-up/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/ungta1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "Noble People"
+}

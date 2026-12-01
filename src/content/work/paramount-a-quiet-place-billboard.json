@@ -1,0 +1,36 @@
+{
+  "title": "Paramount – 'A Quiet Place' Billboard",
+  "client": "Paramount Pictures",
+  "summary": "Billboard HTML5 ad for Paramount Pictures, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/paramount-a-quiet-place-billboard/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/AQuitePlace/billboard/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Accutemp – Weather Conditions (all states)",
+  "client": "Accutemp",
+  "summary": "Weather Targeting HTML5 ad for Accutemp, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Products & Services"
+  ],
+  "features": [
+    "Weather Targeting"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/accutemp-weather-conditions-all-states/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Accutemp-Demos/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

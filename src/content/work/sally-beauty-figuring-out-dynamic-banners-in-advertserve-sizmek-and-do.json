@@ -1,0 +1,31 @@
+{
+  "title": "Sally Beauty – Figuring out Dynamic Banners in Advertserve, Sizmek and DoubleClick",
+  "summary": "Video ad for Sally Beauty, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/sally-beauty-figuring-out-dynamic-banners-in-advertserve-sizmek-and-do/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/store/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Sally Beauty"
+}

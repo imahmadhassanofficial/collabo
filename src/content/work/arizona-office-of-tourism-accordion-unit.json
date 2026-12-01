@@ -1,0 +1,35 @@
+{
+  "title": "Arizona Office of Tourism – Accordion Unit",
+  "client": "Arizona Office of Tourism",
+  "summary": "Accordion + Multi-Panel HTML5 ad for Arizona Office of Tourism, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Accordion",
+    "Multi-Panel"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/arizona-office-of-tourism-accordion-unit/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/b6io9",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Irwin – Irwin Clamps 2019 – Overlay Build",
+  "summary": "Overlay video ad for [Irwin, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/irwin-irwin-clamps-2019-overlay-build/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4427&name=%5BIrwin+-+Irwin+Clamps+2019+-+Overlay%5D+-+Demo",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "[Irwin"
+}

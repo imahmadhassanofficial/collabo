@@ -1,0 +1,35 @@
+{
+  "title": "Cleo (test brand) – Peekaboo Window",
+  "client": "Cleo (test brand)",
+  "summary": "Peekaboo Window + Scroll Reveal HTML5 ad for Cleo (test brand), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [],
+  "features": [
+    "Peekaboo Window",
+    "Scroll Reveal"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/cleo-test-brand-peekaboo-window/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "http://digital-remedy.celtra.com/preview/b973d584",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

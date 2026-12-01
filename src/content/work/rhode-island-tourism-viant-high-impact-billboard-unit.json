@@ -1,0 +1,33 @@
+{
+  "title": "Rhode Island Tourism & Viant – high impact billboard unit",
+  "summary": "Billboard ad for Rhode Island Tourism & Viant, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/rhode-island-tourism-viant-high-impact-billboard-unit/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/RhodeIslandTourism/billboard/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Rhode Island Tourism & Viant"
+}

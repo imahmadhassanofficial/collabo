@@ -1,0 +1,32 @@
+{
+  "title": "Stop and Shop – Billboard and Mobile Interstitials with Vertical Video3",
+  "summary": "Interstitial + Billboard video ad for Stop and Shop, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial",
+    "Billboard"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/stop-and-shop-billboard-and-mobile-interstitials-with-vertical-video3/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=195&name=Oculu+%5BVideo+-+Antelope+Valley%5D+BT+with+medical+condition%2FPPO+insurance+in+Custom+Zips++%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Stop and Shop"
+}

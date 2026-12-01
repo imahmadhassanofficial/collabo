@@ -1,0 +1,34 @@
+{
+  "title": "FX – Adults S2: VMREC + V-INT",
+  "client": "FX (Disney)",
+  "summary": "Video MREC + Interstitial VAST 4 video ad for FX (Disney), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Video MREC",
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/fx-adults-s2-vmrec-v-int/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1499&auth=e3a5d98c3973b64d71e36c4b9ba7678a",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

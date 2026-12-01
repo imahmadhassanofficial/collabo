@@ -26,7 +26,7 @@ const CARDS = [
   (function () {
     try {
       var seen = sessionStorage.getItem('cl-loaded') === '1';
-      var viaShutter = sessionStorage.getItem('shutter') === '1';
+      var viaShutter = sessionStorage.getItem('shutter') === '1' || !!sessionStorage.getItem('collabo-pt');
       var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!seen && !viaShutter && !reduced) document.documentElement.classList.add('cl-loading');
       sessionStorage.setItem('cl-loaded', '1');

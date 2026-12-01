@@ -1,0 +1,36 @@
+{
+  "title": "Grindr Ads – Format Demo Videos",
+  "summary": "Screen-recorded demos of Collabo formats (AZ Lottery, Target Hallow-Winning…) for Grindr.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Technology"
+  ],
+  "features": [
+    "Demo Reel"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/grindr-ads-format-demo-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/grindr-ads-format-demo-videos/demo.mp4",
+    "poster": "/work/grindr-ads-format-demo-videos/poster.jpg",
+    "audio": true,
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Grindr"
+}

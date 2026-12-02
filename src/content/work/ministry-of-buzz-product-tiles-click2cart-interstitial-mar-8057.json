@@ -1,0 +1,38 @@
+{
+  "title": "Ministry of Buzz – Product Tiles – Click2Cart Interstitial (MAR-8057)",
+  "client": "Ministry of Buzz",
+  "summary": "Product Tiles + Shoppable HTML5 ad for Ministry of Buzz, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Product Tiles",
+    "Shoppable",
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "320x460"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/ministry-of-buzz-product-tiles-click2cart-interstitial-mar-8057/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/wcd6l",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

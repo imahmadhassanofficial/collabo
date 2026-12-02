@@ -1,0 +1,32 @@
+{
+  "title": "New Engen – Altra – RTG",
+  "summary": "Rich Media ad for New Engen, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/new-engen-altra-rtg-urgent/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/ny9uh",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "New Engen"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Hulu – All's Fair S2: Rewarded Video + V-INT",
+  "client": "Hulu",
+  "summary": "Rewarded Video + Interstitial VAST 4 video ad for Hulu, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Rewarded Video",
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/hulu-all-s-fair-s2-rewarded-video-v-int/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1541&auth=f6b265301eecc3c3cf78dea2cbcc9bd0&size=360x640",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

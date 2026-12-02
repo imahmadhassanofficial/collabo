@@ -1,0 +1,31 @@
+{
+  "title": "Vaseline Clinical Care",
+  "summary": "Rich Media ad for Vaseline Clinical Care, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/vaseline-clinical-care/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/3FSFZZWUGQ",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Vaseline Clinical Care"
+}

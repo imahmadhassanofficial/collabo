@@ -1,0 +1,35 @@
+{
+  "title": "Superior Comfort – August Promos (MAR-8077) – HVAC",
+  "client": "Superior Comfort (APEX Service Partners)",
+  "summary": "Display HTML5 ad for Superior Comfort (APEX Service Partners), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/superior-comfort-august-promos-mar-8077-hvac/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/SuperiorComfort/July2026/HVAC/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Snowmass – Summer Tourism 15s",
+  "client": "Snowmass",
+  "summary": "Video VPAID 2.0 video ad for Snowmass, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/snowmass-summer-tourism-15s/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=2221&name=2018+Snowmass+Tourism+Summer+PID+217358440+15s",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2018-01-01"
+}

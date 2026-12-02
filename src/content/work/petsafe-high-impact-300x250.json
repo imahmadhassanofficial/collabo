@@ -1,0 +1,36 @@
+{
+  "title": "PetSafe – High Impact 300x250",
+  "client": "PetSafe",
+  "summary": "High Impact Takeover HTML5 ad for PetSafe, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "High Impact Takeover"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/petsafe-high-impact-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=1192&name=Petsafe+High+Impact+300x250+Man",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

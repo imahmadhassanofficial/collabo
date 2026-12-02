@@ -1,0 +1,35 @@
+{
+  "title": "Citizens National Bank – Construction Loans",
+  "client": "Citizens National Bank",
+  "summary": "Display HTML5 ad for Citizens National Bank, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Financial Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/citizens-national-bank-construction-loans/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/CitizensNationalBank/ConstructionLoans/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

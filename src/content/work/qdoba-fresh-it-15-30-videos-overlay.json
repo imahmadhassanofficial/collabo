@@ -1,0 +1,37 @@
+{
+  "title": "Qdoba – Fresh It :15/:30 Videos + Overlay",
+  "summary": "Fresh It spots and overlay template.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1024x576",
+    "640x360"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/qdoba-fresh-it-15-30-videos-overlay/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/qdoba-fresh-it-15-30-videos-overlay/demo.mp4",
+    "poster": "/work/qdoba-fresh-it-15-30-videos-overlay/poster.jpg",
+    "audio": true
+  },
+  "date": "2018-01-01",
+  "client": "Qdoba"
+}

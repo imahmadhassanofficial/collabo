@@ -1,0 +1,36 @@
+{
+  "title": "Daikin – Webcapture 160x600",
+  "client": "Daikin",
+  "summary": "Lead Capture HTML5 ad for Daikin, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Products & Services"
+  ],
+  "features": [
+    "Lead Capture"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "160x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/daikin-webcapture-160x600/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=213&name=Daikin+Webcapture+160x600+Top",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "High Impact Takeover Build",
+  "summary": "Takeover ad for [High Impact Takeover] Build, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Takeover"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/high-impact-takeover-build/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4474&name=FLOT+-+Holiday+-+Demo+300x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "[High Impact Takeover] Build"
+}

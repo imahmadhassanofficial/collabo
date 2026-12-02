@@ -1,0 +1,34 @@
+{
+  "title": "KBS Trading – Einstein Energy – Shoppable OLV Revision – Promo",
+  "summary": "Shoppable ad for KBS Trading, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Shoppable"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/kbs-trading-einstein-energy-shoppable-olv-revision-promo-mar-7791/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/qmd6l1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "KBS Trading"
+}

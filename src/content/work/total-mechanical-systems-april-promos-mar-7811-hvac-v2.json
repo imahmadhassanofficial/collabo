@@ -1,0 +1,35 @@
+{
+  "title": "Total Mechanical Systems – April Promos (MAR-7811) – HVAC v2",
+  "client": "Total Mechanical Systems (APEX Service Partners)",
+  "summary": "Display HTML5 ad for Total Mechanical Systems (APEX Service Partners), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/total-mechanical-systems-april-promos-mar-7811-hvac-v2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/TotalMechanicalSystems/Feb2026/v2/HVAC/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

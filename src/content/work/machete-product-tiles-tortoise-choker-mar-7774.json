@@ -1,0 +1,35 @@
+{
+  "title": "Machete – Product Tiles – Tortoise Choker (MAR-7774)",
+  "client": "Machete",
+  "summary": "Product Tiles + Shoppable HTML5 ad for Machete, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Product Tiles",
+    "Shoppable"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/machete-product-tiles-tortoise-choker-mar-7774/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/wlqo6",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

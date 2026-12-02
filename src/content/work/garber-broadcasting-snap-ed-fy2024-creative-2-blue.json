@@ -1,0 +1,35 @@
+{
+  "title": "Garber Broadcasting – Snap-Ed FY2024 – Creative 2 (Blue)",
+  "client": "Garber Broadcasting – Snap-Ed FY2024",
+  "summary": "Display HTML5 ad for Garber Broadcasting – Snap-Ed FY2024, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Government"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/garber-broadcasting-snap-ed-fy2024-creative-2-blue/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/Snap/creative2/preview/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01"
+}

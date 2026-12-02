@@ -1,0 +1,25 @@
+{
+  "title": "Adpiler sample mock",
+  "summary": "Interactive ad, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "Static"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/adpiler-sample-mock/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/DGCILV5O5M",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

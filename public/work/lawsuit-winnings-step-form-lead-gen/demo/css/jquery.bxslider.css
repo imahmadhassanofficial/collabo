@@ -1,0 +1,163 @@
+/**
+ * BxSlider v4.1.2 - Fully loaded, responsive content slider
+ * http://bxslider.com
+ *
+ * Written by: Steven Wanderski, 2014
+ * http://stevenwanderski.com
+ * (while drinking Belgian ales and listening to jazz)
+ *
+ * CEO and founder of bxCreative, LTD
+ * http://bxcreative.com
+ */
+
+
+/** RESET AND LAYOUT
+===================================*/
+
+.bx-wrapper {
+	position: relative;
+	margin: 0 auto;
+	padding: 0;
+	*zoom: 1;
+}
+
+.bx-wrapper img {
+	max-width: 100%;
+	display: block;
+}
+
+/** THEME
+===================================*/
+
+.bx-wrapper .bx-viewport {
+	left: 0;
+	background: #053160;
+	
+	/*fix other elements on the page moving (on Chrome)*/
+	-webkit-transform: translatez(0);
+	-moz-transform: translatez(0);
+    	-ms-transform: translatez(0);
+    	-o-transform: translatez(0);
+    	transform: translatez(0);
+		height:368px !important;
+}
+
+.bx-wrapper .bx-viewport ul li{ height:368px !important; background-size:cover !important;}
+
+.bx-wrapper .bx-pager,
+.bx-wrapper .bx-controls-auto {
+	position: absolute;
+	bottom: 0px;
+	width: 100%;
+	background:#393939;
+	height:28px;
+}
+
+/* LOADER */
+
+.bx-wrapper .bx-loading {
+	min-height: 50px;
+	/*background: url(../images/bx_loader.gif) center center no-repeat #fff;*/
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 2000;
+}
+
+/* PAGER */
+
+.bx-wrapper .bx-pager {
+	text-align: center;
+	font-size: .85em;
+	font-family: Arial;
+	font-weight: bold;
+	color: #666;
+	padding-top: 0px;
+	text-align:right;
+}
+
+.bx-wrapper .bx-pager .bx-pager-item,
+.bx-wrapper .bx-controls-auto .bx-controls-auto-item {
+	display: inline-block;
+	*zoom: 1;
+	*display: inline;
+	position:relative;
+	top:-3px;
+	right:14px;
+}
+
+.bx-wrapper .bx-pager.bx-default-pager a {
+	text-indent: -9999px;
+	display: block;
+	margin: 0 5px;
+	outline: 0;
+	background-repeat:no-repeat !important;
+	background:url(../images/slider-bullet.png) left top no-repeat; 
+	width:11px;
+	height:11px;
+	color:#616161;
+	font-size:0;
+}
+.bx-pager-item .active{ background-position:0 -11px !important;}
+
+/* DIRECTION CONTROLS (NEXT / PREV) */
+
+.bx-wrapper .bx-controls-direction a {
+	position: absolute;
+	top: 50%;
+	margin-top: -16px;
+	outline: 0;
+	width: 21px;
+	height: 50px;
+	text-indent: -9999px;
+	z-index: 9999;
+}
+
+.bx-wrapper .bx-controls-direction a.disabled {
+	display: none;
+}
+
+/* AUTO CONTROLS (START / STOP) */
+
+.bx-wrapper .bx-controls-auto {
+	text-align: center;
+}
+
+.bx-wrapper .bx-controls-auto .bx-start {
+	display: block;
+	text-indent: -9999px;
+	width: 10px;
+	height: 11px;
+	outline: 0;
+	margin: 0 3px;
+}
+
+.bx-wrapper .bx-controls-auto .bx-start:hover,
+.bx-wrapper .bx-controls-auto .bx-start.active {
+	background-position: -86px 0;
+}
+
+.bx-wrapper .bx-controls-auto .bx-stop {
+	display: block;
+	text-indent: -9999px;
+	width: 9px;
+	height: 11px;
+	outline: 0;
+	margin: 0 3px;
+}
+
+.bx-wrapper .bx-controls-auto .bx-stop:hover,
+.bx-wrapper .bx-controls-auto .bx-stop.active {
+	background-position: -86px -33px;
+}
+
+.slide1{ background:url(../images/slide-1-bg.png) left top no-repeat;}
+.slide2{ background:url(../images/slide-2-bg.png) left top no-repeat;}
+.slider-text{ background:url(../images/trans-bg.png) left top repeat; width:46.5%; min-height:200px; float:right; margin:50px 24px 0 0; padding:20px 22px 28px;}
+.slider-text .slide-title{ font-size:36px; font-weight:700; color:#fff; line-height:35px;}
+.slider-text p{ font-size:21px; color:#fff; font-weight:300; padding-bottom:15px; padding-top:2px; padding-bottom:16px;}
+.slider-text .slide-btn{ font-size:16px; float:left; background:#820707; border:2px solid #954343; border-radius:5px; height:35px; line-height:30px; color:#fff; padding:0 12px; font-weight:600;  transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.slider-text .slide-btn:hover{ background:#0f65c4; border:2px solid #0f65c4;}
+.slide2 .slider-text{float:left;  margin:50px 0px 0 24px;}

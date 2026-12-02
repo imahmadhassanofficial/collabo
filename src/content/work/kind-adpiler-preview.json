@@ -1,0 +1,26 @@
+{
+  "title": "Kind – Adpiler preview",
+  "client": "Kind",
+  "summary": "Interactive ad for Kind, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/kind-adpiler-preview/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/BHWTNXLNDT",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

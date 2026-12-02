@@ -1,0 +1,36 @@
+{
+  "title": "Mattel × Amazon – Shoppable Overlay + Endslate",
+  "summary": "Shoppable Amazon overlay and endslate mocks.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Shoppable",
+    "Overlay",
+    "Endcard"
+  ],
+  "technology": [
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/mattel-amazon-shoppable-overlay-endslate/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/mattel-amazon-shoppable-overlay-endslate/demo.jpg"
+  },
+  "date": "2020-01-01",
+  "client": "Mattel"
+}

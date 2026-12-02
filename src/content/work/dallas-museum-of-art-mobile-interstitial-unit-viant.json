@@ -1,0 +1,31 @@
+{
+  "title": "Dallas Museum of Art – Mobile Interstitial Unit – VIANT",
+  "summary": "Interstitial ad for Dallas Museum of Art, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dallas-museum-of-art-mobile-interstitial-unit-viant/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=3922&name=Dallas+Museum+of+Art+-+Mobile+Interstitial+Unit+-+Demo",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Dallas Museum of Art"
+}

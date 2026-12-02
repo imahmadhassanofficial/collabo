@@ -1,0 +1,34 @@
+{
+  "title": "Sacramento County DHS – Kids Vaccine – Overlay + Custom Skin",
+  "summary": "Overlay + Takeover video ad for Sacramento County DHS, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Overlay",
+    "Takeover"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/sacramento-county-dhs-kids-vaccine-overlay-custom-skin/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=901&auth=6cc16c0f85c5c6c71b4c1283231d76f0",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2022-01-01",
+  "client": "Sacramento County DHS"
+}

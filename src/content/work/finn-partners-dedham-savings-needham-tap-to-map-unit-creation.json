@@ -1,0 +1,34 @@
+{
+  "title": "FINN Partners – Dedham Savings – Needham Tap to Map Unit Creation",
+  "summary": "Store Locator ad for FINN Partners, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/finn-partners-dedham-savings-needham-tap-to-map-unit-creation/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/93k38",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "FINN Partners"
+}

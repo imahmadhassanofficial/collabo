@@ -1,0 +1,51 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>300x250</title>
+<style type="text/css">
+   body {margin: 0;border: 0;}
+	#bg-exit {cursor: pointer; position: relative;overflow: hidden;width: 298px;height: 248px; border:1px solid #7f8c8d;}
+</style>
+<script src="js/Enabler.js"></script>
+<script src="js/createjs-2015.11.26.min.js"></script>
+<script type="text/javascript" src="js/EBLoader.js"></script>
+<script src="300x250.js"></script>
+<script type="text/javascript">
+function checkInit() {if (!EB.isInitialized()) {EB.addEventListener(EBG.EventName.EB_INITIALIZED, onInit);} else {onInit();}       
+function onInit() {}}
+window.addEventListener('load', checkInit);
+function handleClickthrough() {EB.clickthrough();console.log("clicked");}
+function bgExitHandler(e) {Enabler.exit('Background Exit');console.log("Exit_Click")}
+</script>
+<script type="text/javascript">
+    var clickTag = bgExitHandler();
+</script>
+<script>
+var canvas, stage, exportRoot;
+function init() {
+	canvas = document.getElementById("canvas");
+	images = images||{};
+	var loader = new createjs.LoadQueue(false);
+	loader.addEventListener("fileload", handleFileLoad);
+	loader.addEventListener("complete", handleComplete);
+	loader.loadManifest(lib.properties.manifest);
+}
+function handleFileLoad(evt) {
+	if (evt.item.type == "image") { images[evt.item.id] = evt.result; }
+}
+function handleComplete(evt) {
+	exportRoot = new lib._300x250();
+	stage = new createjs.Stage(canvas);
+	stage.addChild(exportRoot);
+	stage.update();
+	createjs.Ticker.setFPS(lib.properties.fps);
+	createjs.Ticker.addEventListener("tick", stage);
+}
+</script>
+</head>
+<body onload="init();" style="background-color:#FFFFFF;margin:0px;">
+	<div id="bg-exit" onclick="bgExitHandler();">
+	<canvas id="canvas" width="300" height="250" style="background-color:#FFFFFF"></canvas>
+    </div>
+</body>
+</html>

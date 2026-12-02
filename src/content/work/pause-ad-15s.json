@@ -1,0 +1,33 @@
+{
+  "title": "Pause Ad 15s",
+  "summary": "Pause Ad Celtra video ad, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [],
+  "features": [
+    "Pause Ad"
+  ],
+  "technology": [
+    "Celtra"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/pause-ad-15s/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/preview/16ecfd75",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

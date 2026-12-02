@@ -1,0 +1,31 @@
+{
+  "title": "DigiROI Direct – 4 iPhone 17s Promo – HTML5",
+  "summary": "Rich Media ad for DigiROI Direct, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/digiroi-direct-4-iphone-17s-promo-html5/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigiROI/CellularPlus/Q1-2026/4iPhone17sPromo/English/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "DigiROI Direct"
+}

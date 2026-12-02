@@ -1,0 +1,33 @@
+{
+  "title": "Tap to Map Unit- Postino Winter Campaign",
+  "summary": "Store Locator ad, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/tap-to-map-unit-postino-winter-campaign-mar-7578/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/zltbb1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01"
+}

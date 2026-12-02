@@ -1,0 +1,34 @@
+{
+  "title": "Caliber Car Wash – Tap2Map tag",
+  "summary": "Store Locator ad for Caliber Car Wash, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/caliber-car-wash-tap2map-tag/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/xufr71",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "Caliber Car Wash"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "2019 Madison CVB High Impact Unit",
+  "summary": "Rich Media ad for 2019 Madison CVB High Impact Unit, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/2019-madison-cvb-high-impact-unit/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=2929&name=Madison+-+Cross-Device_Display_Leisure+Travelers+%28BlueKai%29+-+PID+226297946",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "2019 Madison CVB High Impact Unit"
+}

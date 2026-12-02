@@ -1,0 +1,34 @@
+{
+  "title": "Braun (P&G) – Humboldt Promo Banners + Video",
+  "summary": "Shaving/styling promo banners with video loops (MGK).",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Video Banner"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/braun-p-g-humboldt-promo-banners-video/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/braun-p-g-humboldt-promo-banners-video/demo.mp4",
+    "poster": "/work/braun-p-g-humboldt-promo-banners-video/poster.jpg",
+    "audio": false
+  },
+  "date": "2018-01-01",
+  "client": "Braun"
+}

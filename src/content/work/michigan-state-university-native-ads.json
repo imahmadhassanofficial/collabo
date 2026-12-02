@@ -1,0 +1,35 @@
+{
+  "title": "Michigan State University – Native Ads",
+  "summary": "Admissions and research native ad creatives (also see FY19-MSU folder).",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Social"
+  ],
+  "industry": [
+    "Education"
+  ],
+  "features": [
+    "Native"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "1200x627",
+    "1050x1050"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/michigan-state-university-native-ads/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/michigan-state-university-native-ads/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Michigan State University"
+}

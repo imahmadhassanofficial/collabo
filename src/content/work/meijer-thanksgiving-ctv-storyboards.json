@@ -1,0 +1,35 @@
+{
+  "title": "Meijer – Thanksgiving CTV Storyboards",
+  "summary": "Thanksgiving CTV storyboards (Eyeview).",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Storyboard"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1920x1080",
+    "720x1280"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/meijer-thanksgiving-ctv-storyboards/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/meijer-thanksgiving-ctv-storyboards/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Meijer"
+}

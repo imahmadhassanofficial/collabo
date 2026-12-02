@@ -1,0 +1,35 @@
+{
+  "title": "Florida Lottery – Monopoly Spin-the-Wheel",
+  "client": "Florida Lottery",
+  "summary": "Spin to Win + Interstitial HTML5 ad for Florida Lottery, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Spin to Win",
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/florida-lottery-monopoly-spin-the-wheel/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/FloridaLottery/MonopolyWheel/",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

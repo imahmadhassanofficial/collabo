@@ -1,0 +1,36 @@
+{
+  "title": "Accutemp – Weather Targeting 300x250",
+  "client": "Accutemp",
+  "summary": "Weather Targeting HTML5 ad for Accutemp, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Products & Services"
+  ],
+  "features": [
+    "Weather Targeting"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/accutemp-weather-targeting-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=1945&name=Accutemp+-+Weather+Targeting+-+300x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

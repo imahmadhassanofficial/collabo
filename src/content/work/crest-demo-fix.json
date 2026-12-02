@@ -1,0 +1,31 @@
+{
+  "title": "Crest Demo Fix",
+  "summary": "Rich Media ad for Crest Demo Fix, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/crest-demo-fix/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=1&name=Crest+HTML5",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Crest Demo Fix"
+}

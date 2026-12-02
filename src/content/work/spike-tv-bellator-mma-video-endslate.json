@@ -1,0 +1,37 @@
+{
+  "title": "Spike TV / Bellator MMA – Video Endslate",
+  "summary": "Video Endslate – original Flash unit, restored to play in modern browsers.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Endcard",
+    "Carousel"
+  ],
+  "technology": [
+    "Flash (Ruffle)",
+    "MP4"
+  ],
+  "adSize": [
+    "640x360"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/spike-tv-bellator-mma-video-endslate/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/spike-tv-bellator-mma-video-endslate/demo.mp4",
+    "poster": "/work/spike-tv-bellator-mma-video-endslate/poster.jpg",
+    "audio": false
+  },
+  "date": "2013-01-01",
+  "client": "Spike TV"
+}

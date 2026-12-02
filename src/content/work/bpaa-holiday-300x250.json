@@ -1,0 +1,34 @@
+{
+  "title": "BPAA – Holiday 300x250",
+  "summary": "Holiday-themed bowling promo banner.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Sports & Recreation"
+  ],
+  "features": [
+    "Animated Frames"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/bpaa-holiday-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/bpaa-holiday-300x250/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "BPAA"
+}

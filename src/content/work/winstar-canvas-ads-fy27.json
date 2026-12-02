@@ -1,0 +1,35 @@
+{
+  "title": "Winstar – Canvas Ads FY27",
+  "summary": "Canvas video ad for Winstar, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Canvas"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/winstar-canvas-ads-fy27/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/winstar-canvas-ads-fy27/demo.mp4",
+    "poster": "/work/winstar-canvas-ads-fy27/poster.jpg",
+    "audio": true
+  },
+  "date": "2026-01-01",
+  "client": "Winstar"
+}

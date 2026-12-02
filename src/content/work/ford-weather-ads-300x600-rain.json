@@ -1,0 +1,37 @@
+{
+  "title": "Ford – Weather Ads 300x600 (Rain)",
+  "client": "Ford",
+  "summary": "Weather Targeting + Dynamic HTML5 ad for Ford, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Weather Targeting",
+    "Dynamic"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/ford-weather-ads-300x600-rain/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?location=&condition=4&temperature=&humidity=&id=29&name=Ford+Weather+Ads+300x600+Dynamic",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

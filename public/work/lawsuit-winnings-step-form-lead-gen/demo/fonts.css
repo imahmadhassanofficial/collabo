@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'plume_damaregular';
+    src: url('fonts/ufonts.com_plume-dama-webfont.eot');
+    src: url('fonts/ufonts.com_plume-dama-webfont.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ufonts.com_plume-dama-webfont.woff') format('woff'),
+         url('fonts/ufonts.com_plume-dama-webfont.ttf') format('truetype'),
+         url('fonts/ufonts.com_plume-dama-webfont.svg#plume_damaregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'bree_serifregular';
+    src: url('fonts/breeserif-regular-webfont.eot');
+    src: url('fonts/breeserif-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('fonts/breeserif-regular-webfont.woff') format('woff'),
+         url('fonts/breeserif-regular-webfont.ttf') format('truetype'),
+         url('fonts/breeserif-regular-webfont.svg#bree_serifregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}

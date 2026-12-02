@@ -1,0 +1,31 @@
+{
+  "title": "ADA Accessibility Features in Ad Creatives",
+  "summary": "Video ad, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/ada-accessibility-features-in-ad-creatives/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/qefhg1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Mobile Unit – Walgreens – *Top Priority",
+  "summary": "Rich Media ad for Mobile Unit, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mobile-unit-walgreens-top-priority/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=20&name=California+Avocados",
+    "frame": "device"
+  },
+  "date": "2025-01-01",
+  "client": "Mobile Unit"
+}

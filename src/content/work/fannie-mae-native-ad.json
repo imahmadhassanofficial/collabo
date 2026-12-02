@@ -1,0 +1,34 @@
+{
+  "title": "Fannie Mae – Native Ad",
+  "summary": "Native ad build for Fannie Mae.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Finance"
+  ],
+  "features": [
+    "Native"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/fannie-mae-native-ad/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/fannie-mae-native-ad/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Fannie Mae"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Adserver demo id=939",
+  "summary": "Interactive ad, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/adserver-demo-id-939/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=939&auth=45ad5212bb4c4d1c6a41300aacf37d20",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

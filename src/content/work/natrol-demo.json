@@ -1,0 +1,31 @@
+{
+  "title": "Natrol Demo",
+  "summary": "Rich Media ad for Natrol Demo, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/natrol-demo/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=24&name=Natrol+Billboard+970x250",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Natrol Demo"
+}

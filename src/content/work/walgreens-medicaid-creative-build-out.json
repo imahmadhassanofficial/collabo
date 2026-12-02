@@ -1,0 +1,31 @@
+{
+  "title": "Walgreens Medicaid Creative Build Out",
+  "summary": "Rich Media ad for Walgreens Medicaid Creative Build Out, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/walgreens-medicaid-creative-build-out/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Walgreens/Medicaid/728x90/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Walgreens Medicaid Creative Build Out"
+}

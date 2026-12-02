@@ -1,0 +1,37 @@
+{
+  "title": "OWN – Welcome to Sweetie Pie's Ad-In",
+  "summary": "Welcome to Sweetie Pie's Ad-In – original Flash unit, restored to play in modern browsers.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Ad-In",
+    "Tune-In"
+  ],
+  "technology": [
+    "Flash (Ruffle)",
+    "MP4"
+  ],
+  "adSize": [
+    "640x360"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/own-welcome-to-sweetie-pie-s-ad-in/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/own-welcome-to-sweetie-pie-s-ad-in/demo.mp4",
+    "poster": "/work/own-welcome-to-sweetie-pie-s-ad-in/poster.jpg",
+    "audio": false
+  },
+  "date": "2013-01-01",
+  "client": "OWN"
+}

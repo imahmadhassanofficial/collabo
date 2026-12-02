@@ -1,0 +1,32 @@
+{
+  "title": "Celtra – DCO CTV (VAST Video Plus)",
+  "summary": "Video ad for Celtra, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/celtra-dco-ctv-vast-video-plus/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/qbhzf",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "Celtra"
+}

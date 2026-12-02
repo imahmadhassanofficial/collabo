@@ -1,0 +1,35 @@
+{
+  "title": "SMU – 300x600",
+  "summary": "SMU 300x600 build.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Education"
+  ],
+  "features": [
+    "Animated"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/smu-300x600/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/smu-300x600/demo/index.html",
+    "width": 300,
+    "height": 600
+  },
+  "date": "2017-01-01",
+  "client": "Southern Methodist University"
+}

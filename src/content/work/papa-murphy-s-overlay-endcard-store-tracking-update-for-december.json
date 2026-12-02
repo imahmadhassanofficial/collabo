@@ -1,0 +1,34 @@
+{
+  "title": "Papa Murphy's Overlay & Endcard – Store Tracking Update for December",
+  "summary": "Overlay + Endcard video ad for Papa Murphy's Overlay & Endcard, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Overlay",
+    "Endcard"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/papa-murphy-s-overlay-endcard-store-tracking-update-for-december/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=861&auth=e1a2772c390779451a8a65feda21b237",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Papa Murphy's Overlay & Endcard"
+}

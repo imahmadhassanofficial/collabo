@@ -1,0 +1,33 @@
+{
+  "title": "Oculu – ADT – 320x480 mobile interstitial – Collabo SDK",
+  "summary": "Interstitial ad for Oculu, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/oculu-adt-320x480-mobile-interstitial-collabo-sdk/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/adt/320x480/",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Oculu"
+}

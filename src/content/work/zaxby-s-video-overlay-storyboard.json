@@ -1,0 +1,38 @@
+{
+  "title": "Zaxby's – Video Overlay Storyboard",
+  "summary": "Overlay storyboard build.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Overlay",
+    "Storyboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/zaxby-s-video-overlay-storyboard/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/zaxby-s-video-overlay-storyboard/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01",
+  "client": "Zaxby's"
+}

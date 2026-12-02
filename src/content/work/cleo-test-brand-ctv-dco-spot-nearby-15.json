@@ -1,0 +1,37 @@
+{
+  "title": "Cleo (test brand) – CTV DCO – Spot Nearby :15",
+  "client": "Cleo (test brand)",
+  "summary": "Store Locator + Dynamic VAST 4 video ad for Cleo (test brand), built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [
+    "Store Locator",
+    "Dynamic"
+  ],
+  "technology": [
+    "VAST 4",
+    "Celtra"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/cleo-test-brand-ctv-dco-spot-nearby-15/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/6jq7l",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

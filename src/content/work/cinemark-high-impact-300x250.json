@@ -1,0 +1,36 @@
+{
+  "title": "Cinemark – High Impact 300x250",
+  "client": "Cinemark",
+  "summary": "High Impact Takeover HTML5 ad for Cinemark, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "High Impact Takeover"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/cinemark-high-impact-300x250/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Cinemark/test-300x250.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

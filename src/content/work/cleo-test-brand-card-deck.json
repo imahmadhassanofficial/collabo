@@ -1,0 +1,33 @@
+{
+  "title": "Cleo (test brand) – Card Deck",
+  "client": "Cleo (test brand)",
+  "summary": "Card Deck + Multi-Panel HTML5 ad for Cleo (test brand), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [],
+  "features": [
+    "Card Deck",
+    "Multi-Panel"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/cleo-test-brand-card-deck/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "http://digital-remedy.celtra.com/preview/a186888d",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Spokane Tribe Resort & Casino – Accordion (MAR-7720)",
+  "client": "Spokane Tribe Resort & Casino",
+  "summary": "Accordion HTML5 ad for Spokane Tribe Resort & Casino, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Lottery & Gaming"
+  ],
+  "features": [
+    "Accordion"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/spokane-tribe-resort-casino-accordion-mar-7720/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/wdmf61",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

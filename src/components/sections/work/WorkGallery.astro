@@ -140,6 +140,7 @@ const sorts = [
       </article>
     ))}
   </div>
+  <div class="wk-more-wrap"><button type="button" class="wk-more" hidden><i class="wk-more__dot" aria-hidden="true"></i><span class="wk-more__label">Show more work</span><span class="wk-more__count"></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
   <div class="wk-empty" hidden>
     <p>No work matches these filters.</p>
     <button type="button" class="wk-empty__clear">Clear All Filters</button>
@@ -235,6 +236,16 @@ const sorts = [
 
   .wk-card { border: 0.929px solid rgba(0, 0, 0, 0.21); border-radius: 22.285px; padding: 6.5px; background: #fff; cursor: pointer; transition: transform .25s ease, box-shadow .25s ease; }
   .wk-card[hidden] { display: none; }
+  .wk-grid:not(.wk-paged) > .wk-card:nth-child(n+25) { display: none; }
+  .wk-gallery .wk-more-wrap { display: flex; justify-content: center; width: 100%; margin: 56px auto 0; }
+  .wk-gallery .wk-more { display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 26px 0 22px; border: 0; border-radius: 999px; background: #ed6673; color: #04091a; font-family: inherit; font-size: 16px; font-weight: 500; line-height: 1; cursor: pointer; box-shadow: 0 10px 30px -12px rgba(237, 102, 115, .8); transition: background .25s ease, transform .25s ease, box-shadow .25s ease; }
+  .wk-gallery .wk-more:hover { background: #f98670; transform: translateY(-2px); box-shadow: 0 16px 34px -12px rgba(237, 102, 115, .9); }
+  .wk-gallery .wk-more:focus-visible { outline: 2px solid #5a4fe0; outline-offset: 3px; }
+  .wk-gallery .wk-more__dot { width: 7px; height: 7px; border-radius: 50%; background: #04091a; }
+  .wk-gallery .wk-more__count { padding: 5px 10px; border-radius: 999px; background: rgba(4, 9, 26, .12); font-size: 13px; font-weight: 600; }
+  .wk-gallery .wk-more svg { transition: translate .2s ease; }
+  .wk-gallery .wk-more:hover svg { translate: 0 3px; }
+  .wk-gallery .wk-more[hidden] { display: none; }
   .wk-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -24px rgba(28, 58, 96, 0.45); }
   .wk-card__inner { background: #fff; border-radius: 14.856px; overflow: hidden; display: flex; flex-direction: column; height: 100%; }
   .wk-card__media { position: relative; aspect-ratio: 337.982 / 232.307; border-radius: 18.57px; overflow: hidden; background: #e9ebf0; }
@@ -328,7 +339,8 @@ const sorts = [
   const cards = [...grid.querySelectorAll('.wk-card')];
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const state = { q: '', sort: 'newest', sel: {} };
+  const PAGE = 24; // cards shown at once; "Show more" adds another page (keeps the page fast with hundreds of demos)
+  const state = { q: '', sort: 'newest', sel: {}, limit: PAGE };
   const keys = ['adType', 'platform', 'industry', 'features', 'technology', 'device', 'adSize'];
   keys.forEach((k) => (state.sel[k] = new Set()));
   const parsed = new Map(cards.map((c) => [c, Object.fromEntries(keys.map((k) => [k, JSON.parse(c.dataset[k] || c.getAttribute('data-' + k.toLowerCase()) || '[]')]))]));
@@ -358,7 +370,8 @@ const sorts = [
     box.innerHTML = chips.map((c) => `<button type="button" class="wk-chip" data-k="${c.k}" data-v="${c.v.replace(/"/g, '&quot;')}" title="Remove ${LABELS[c.k] || 'search'} filter">${c.t.replace(/</g, '&lt;')}<b aria-hidden="true">×</b></button>`).join('');
   }
 
-  function apply() {
+  function apply(opts = {}) {
+    if (!opts.more) state.limit = PAGE;
     const q = state.q.trim().toLowerCase();
     const next = new Map();
     let shown = 0;
@@ -376,13 +389,20 @@ const sorts = [
       return b.dataset.date.localeCompare(a.dataset.date);
     });
 
+    // only the first `limit` matches are shown; the rest wait behind "Show more"
+    let k = 0;
+    sorted.forEach((c) => { if (next.get(c)) next.set(c, k++ < state.limit); });
+    const more = $('.wk-more');
+    if (more) { const left = shown - state.limit; more.hidden = left <= 0; const mc = more.querySelector('.wk-more__count'); if (mc) mc.textContent = left > 0 ? `+${left}` : ''; more.setAttribute('aria-label', `Show more work, ${Math.max(left, 0)} more`); }
+    const quiet = reduceMotion || opts.init;
+
     const id = ++runId;
     const commit = () => {
       // FLIP: remember where the staying cards are, change the layout, then glide them from old to new spots
-      const first = new Map(); cards.forEach((c) => { if (!c.hidden) first.set(c, c.getBoundingClientRect()); });
+      const first = new Map(); if (!quiet) cards.forEach((c) => { if (!c.hidden) first.set(c, c.getBoundingClientRect()); });
       cards.forEach((c) => { c.getAnimations().forEach((a) => a.cancel()); c.hidden = !next.get(c); });
       sorted.forEach((c) => grid.appendChild(c));
-      if (!reduceMotion) {
+      if (!quiet) {
         let enter = 0;
         sorted.forEach((c) => {
           if (c.hidden) return;
@@ -398,11 +418,11 @@ const sorts = [
         });
       }
       $('.wk-empty').hidden = shown > 0 || cards.length === 0;
-      window.dispatchEvent(new CustomEvent('work:filtered', { detail: { visible: sorted.filter((c) => !c.hidden).map((c) => c.dataset.slug), animated: !reduceMotion } }));
+      window.dispatchEvent(new CustomEvent('work:filtered', { detail: { visible: sorted.filter((c) => !c.hidden).map((c) => c.dataset.slug), animated: !quiet } }));
     };
     // cards on their way out shrink and fade first, then the grid closes up
     const leaving = cards.filter((c) => !c.hidden && !next.get(c));
-    if (leaving.length && !reduceMotion) {
+    if (leaving.length && !quiet) {
       leaving.forEach((c) => c.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'scale(.92)', filter: 'blur(4px)' }], { duration: 220, easing: 'ease-in', fill: 'forwards' }));
       setTimeout(() => { if (id === runId) commit(); }, 210);
     } else commit();
@@ -510,7 +530,10 @@ const sorts = [
     window.dispatchEvent(new CustomEvent('work:open', { detail: { slug: card.dataset.slug } }));
   });
 
-  apply();
+  $('.wk-more')?.addEventListener('click', () => { state.limit += PAGE; apply({ more: true }); });
+
+  apply({ init: true });
+  grid.classList.add('wk-paged');
 })();
 </script>
 
@@ -609,6 +632,14 @@ const sorts = [
     // ---- Cursor tilt, glare and "View demo" pill (mouse / trackpad only) ----
     if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
       const MAX = 5; // degrees
+      // the pointer doesn't move while the page scrolls under it, so re-place the pill on scroll too
+      const last = { x: 0, y: 0, t: null as Element | null };
+      let hovered: HTMLElement | null = null, sraf = 0;
+      addEventListener('scroll', () => {
+        if (!hovered) return;
+        cancelAnimationFrame(sraf);
+        sraf = requestAnimationFrame(() => { const h = hovered as any; if (h && h.__wkUpdate) h.__wkUpdate(last.x, last.y, document.elementFromPoint(last.x, last.y)); });
+      }, { passive: true });
       cards.forEach((card) => {
         const media = card.querySelector<HTMLElement>('.wk-card__media');
         if (media) {
@@ -619,30 +650,38 @@ const sorts = [
           media.appendChild(pill);
         }
         let raf = 0;
-        card.addEventListener('pointermove', (e) => {
-          cancelAnimationFrame(raf);
-          raf = requestAnimationFrame(() => {
-            const r = card.getBoundingClientRect();
-            const px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
-            card.classList.add('is-tilting');
-            card.style.setProperty('--ry', (px * 2 * MAX).toFixed(2) + 'deg');
-            card.style.setProperty('--rx', (-py * 2 * MAX).toFixed(2) + 'deg');
-            if (media) {
-              const m = media.getBoundingClientRect();
-              const inside = e.clientX >= m.left && e.clientX <= m.right && e.clientY >= m.top && e.clientY <= m.bottom;
-              const onControl = !!(e.target as HTMLElement).closest('.wk-card__nav');
-              media.classList.toggle('is-over', inside && !onControl);
-              media.style.setProperty('--mx', (e.clientX - m.left) + 'px');
-              media.style.setProperty('--my', (e.clientY - m.top) + 'px');
-            }
-          });
-        });
-        card.addEventListener('pointerleave', () => {
+        // place the tilt + "View demo" pill for a pointer at (x, y) in viewport coordinates
+        const update = (x: number, y: number, target: Element | null) => {
+          const r = card.getBoundingClientRect();
+          if (x < r.left || x > r.right || y < r.top || y > r.bottom) { leave(); return; }
+          const px = (x - r.left) / r.width - 0.5, py = (y - r.top) / r.height - 0.5;
+          card.classList.add('is-tilting');
+          card.style.setProperty('--ry', (px * 2 * MAX).toFixed(2) + 'deg');
+          card.style.setProperty('--rx', (-py * 2 * MAX).toFixed(2) + 'deg');
+          if (media) {
+            const m = media.getBoundingClientRect();
+            const inside = x >= m.left && x <= m.right && y >= m.top && y <= m.bottom;
+            const onControl = !!(target && (target as HTMLElement).closest?.('.wk-card__nav'));
+            media.classList.toggle('is-over', inside && !onControl);
+            // the media box is tilted in 3D, so scale viewport offsets back to its own (untransformed) size
+            media.style.setProperty('--mx', ((x - m.left) * media.offsetWidth / m.width) + 'px');
+            media.style.setProperty('--my', ((y - m.top) * media.offsetHeight / m.height) + 'px');
+          }
+        };
+        const leave = () => {
           cancelAnimationFrame(raf);
           card.classList.remove('is-tilting');
           card.style.setProperty('--rx', '0deg'); card.style.setProperty('--ry', '0deg');
           media?.classList.remove('is-over');
+          if (hovered === card) hovered = null;
+        };
+        card.addEventListener('pointermove', (e) => {
+          last.x = e.clientX; last.y = e.clientY; last.t = e.target as Element; hovered = card;
+          cancelAnimationFrame(raf);
+          raf = requestAnimationFrame(() => update(e.clientX, e.clientY, e.target as Element));
         });
+        card.addEventListener('pointerleave', leave);
+        (card as any).__wkUpdate = update;
       });
     }
   }

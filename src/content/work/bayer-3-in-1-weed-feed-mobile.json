@@ -1,0 +1,30 @@
+{
+  "title": "Bayer – 3-in-1 Weed & Feed Mobile",
+  "client": "Bayer",
+  "summary": "Rich Media HTML5 ad for Bayer, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home & Garden"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/bayer-3-in-1-weed-feed-mobile/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=28&name=3-In-1+Weed+%26+Feed+Mobile",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

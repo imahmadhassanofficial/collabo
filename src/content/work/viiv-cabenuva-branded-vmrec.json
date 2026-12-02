@@ -1,0 +1,35 @@
+{
+  "title": "ViiV – Cabenuva Branded: VMREC",
+  "client": "ViiV Healthcare",
+  "summary": "Video MREC VAST 4 video ad for ViiV Healthcare, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Video MREC"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/viiv-cabenuva-branded-vmrec/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1463&auth=8dbdd2e7318894d02e0d9d8544fb7255",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

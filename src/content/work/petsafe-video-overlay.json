@@ -1,0 +1,38 @@
+{
+  "title": "PetSafe – Video Overlay",
+  "summary": "In-stream overlay build (v2).",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Pets"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "HTML5",
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/petsafe-video-overlay/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/petsafe-video-overlay/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "PetSafe"
+}

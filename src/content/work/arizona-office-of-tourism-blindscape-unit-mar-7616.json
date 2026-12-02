@@ -1,0 +1,38 @@
+{
+  "title": "Arizona Office of Tourism – Blindscape Unit (MAR-7616)",
+  "client": "Arizona Office of Tourism",
+  "summary": "Blindscape HTML5 ad for Arizona Office of Tourism, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Blindscape"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/arizona-office-of-tourism-blindscape-unit-mar-7616/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/e16fc1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

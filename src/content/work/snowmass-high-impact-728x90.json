@@ -1,0 +1,36 @@
+{
+  "title": "Snowmass – High Impact 728x90",
+  "client": "Snowmass",
+  "summary": "High Impact Takeover HTML5 ad for Snowmass, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "High Impact Takeover"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/snowmass-high-impact-728x90/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "http://creative-preview.vindicotech.com/Snowmass/Build/Snowmass%20728x90/v1k/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

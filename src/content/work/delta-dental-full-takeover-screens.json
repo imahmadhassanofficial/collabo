@@ -1,0 +1,34 @@
+{
+  "title": "Delta Dental – Full Takeover (screens)",
+  "summary": "Full-page takeover that collapses to a banner.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Takeover",
+    "Collapse"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Full Screen"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/delta-dental-full-takeover-screens/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/delta-dental-full-takeover-screens/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Delta Dental"
+}

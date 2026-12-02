@@ -1,0 +1,31 @@
+{
+  "title": "Toy Story 4 Demo Error",
+  "summary": "Rich Media ad for Toy Story 4 Demo Error, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/toy-story-4-demo-error/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Disney_Toystory4_Interstitial/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Toy Story 4 Demo Error"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Canvas Unit Request for Gold Star Chili (Agency: Synergistic) – V2",
+  "summary": "Video ad, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/canvas-unit-request-for-gold-star-chili-agency-synergistic-v2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/preview/e238803b",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01"
+}

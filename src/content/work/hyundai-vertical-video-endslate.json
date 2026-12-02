@@ -1,0 +1,34 @@
+{
+  "title": "Hyundai – Vertical Video Endslate",
+  "summary": "Vertical video placed in a 16:9 player with branded endslate.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Vertical Video",
+    "Endcard"
+  ],
+  "technology": [
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/hyundai-vertical-video-endslate/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/hyundai-vertical-video-endslate/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Hyundai"
+}

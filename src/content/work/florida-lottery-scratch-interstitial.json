@@ -35,7 +35,7 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/FloridaLottery/oct_2018/build/MobileInterstitialDemo/index.html",
+    "src": "/work/florida-lottery-scratch-interstitial/demo/index.html",
     "frame": "browser",
     "width": 1280,
     "height": 808

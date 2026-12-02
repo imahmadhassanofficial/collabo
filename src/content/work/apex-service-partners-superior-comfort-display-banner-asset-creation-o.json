@@ -1,0 +1,31 @@
+{
+  "title": "APEX Service Partners – Superior Comfort – Display Banner Asset Creation – October Promos",
+  "summary": "Rich Media ad for APEX Service Partners, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/apex-service-partners-superior-comfort-display-banner-asset-creation-o/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/SuperiorComfort/Sep26/HVAC/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "APEX Service Partners"
+}

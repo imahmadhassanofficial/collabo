@@ -1,0 +1,33 @@
+{
+  "title": "Florida Lottery – High Impact – Week For Life Scratcher Build",
+  "summary": "Game ad for [Florida Lottery, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Game"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/florida-lottery-high-impact-week-for-life-scratcher-build/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=302&name=FloridaLottery_WeekForLife_Scratcher_ENG",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "[Florida Lottery"
+}

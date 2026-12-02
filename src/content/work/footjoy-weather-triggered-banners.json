@@ -1,0 +1,41 @@
+{
+  "title": "FootJoy – Weather-Triggered Banners",
+  "summary": "Rain/sun weather-variable programmatic banners.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Sports & Recreation"
+  ],
+  "features": [
+    "Weather Trigger",
+    "DCO"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "520x867",
+    "664x1030",
+    "300x250",
+    "300x600",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/footjoy-weather-triggered-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/footjoy-weather-triggered-banners/demo.mp4",
+    "poster": "/work/footjoy-weather-triggered-banners/poster.jpg",
+    "audio": false
+  },
+  "date": "2019-01-01",
+  "client": "FootJoy"
+}

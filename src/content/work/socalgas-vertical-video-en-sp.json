@@ -1,0 +1,33 @@
+{
+  "title": "SoCalGas – Vertical Video (EN/SP)",
+  "summary": "English/Spanish vertical video frames.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Utilities & Energy"
+  ],
+  "features": [
+    "Vertical Video"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "720x1280"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/socalgas-vertical-video-en-sp/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/socalgas-vertical-video-en-sp/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "SoCalGas"
+}

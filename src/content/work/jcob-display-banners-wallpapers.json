@@ -1,0 +1,38 @@
+{
+  "title": "JCOB – Display Banners + Wallpapers",
+  "summary": "December 2019 banner set plus desktop wallpaper sizes.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "JPG",
+    "PNG"
+  ],
+  "adSize": [
+    "970x250",
+    "300x250",
+    "300x600",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/jcob-display-banners-wallpapers/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/jcob-display-banners-wallpapers/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "JCOB"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Garber Broadcasting – MSU 'Move Your Way' – Version 4",
+  "client": "Garber Broadcasting – MSU 'Move Your Way'",
+  "summary": "Display HTML5 ad for Garber Broadcasting – MSU 'Move Your Way', built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/garber-broadcasting-msu-move-your-way-version-4/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MoveYourWay/update_3_11/preview_04/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

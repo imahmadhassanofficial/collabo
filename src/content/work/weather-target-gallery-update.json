@@ -1,0 +1,34 @@
+{
+  "title": "Weather Target – Gallery Update",
+  "summary": "Weather Trigger + Carousel ad for Weather Target, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Weather Trigger",
+    "Carousel"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/weather-target-gallery-update/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?location=&condition=1&temperature=&humidity=&id=29&name=Ford+Weather+Ads+300x600+Dynamic",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Weather Target"
+}

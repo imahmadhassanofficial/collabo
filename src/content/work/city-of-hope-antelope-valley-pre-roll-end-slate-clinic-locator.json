@@ -1,0 +1,35 @@
+{
+  "title": "City of Hope (Antelope Valley) – Pre-roll + End Slate + Clinic Locator",
+  "client": "City of Hope (Antelope Valley)",
+  "summary": "Endcard + Store Locator VPAID 2.0 video ad for City of Hope (Antelope Valley), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Endcard",
+    "Store Locator"
+  ],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/city-of-hope-antelope-valley-pre-roll-end-slate-clinic-locator/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=257&name=Oculu+%5BVideo+-+Antelope+Valley%5D+CT+Health+%26+Wellness%2FFamilly+Custom+Zips+%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29+6%2F21",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Collabo Exclusive – 970x250 – Local Auto Billboards",
+  "summary": "Billboard ad for Collabo Exclusive, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/collabo-exclusive-970x250-local-auto-billboards/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/RM/AutoLocal/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Collabo Exclusive"
+}

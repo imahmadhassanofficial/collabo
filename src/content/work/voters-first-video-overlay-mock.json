@@ -1,0 +1,34 @@
+{
+  "title": "Voters FIRST – Video Overlay (mock)",
+  "summary": "Overlay mock for the Voters FIRST campaign.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Government"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/voters-first-video-overlay-mock/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/voters-first-video-overlay-mock/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "California Secretary of State"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Walgreen – Overlay (Tier 1)",
+  "summary": "Overlay video ad for Walgreen, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/walgreen-overlay-tier-1/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://admin.viantsuite.com/servlet/testing?id=4184&name=P114TZH_WAL_WE_001_Content_VIANT+INC_NAT%7CDIS%7CCTN%7CMOB%7CBAN%7CMWAP%7CSTD%7CBAN%7CGM%7CEN1%7CCPM%7CPLCM%7CDCM%7C320X50%7CVPMD_Run+of+Network_Demo_F25-49_1+x+1_Standard_NV_NA",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Walgreen"
+}

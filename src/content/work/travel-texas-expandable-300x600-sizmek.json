@@ -1,0 +1,36 @@
+{
+  "title": "Travel Texas – Expandable 300x600 (Sizmek)",
+  "client": "Travel Texas",
+  "summary": "Expandable HTML5 ad for Travel Texas, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Expandable"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/travel-texas-expandable-300x600-sizmek/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=310&name=Sizmek+-+300x600+-+Expandable",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

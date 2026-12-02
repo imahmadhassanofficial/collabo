@@ -1,0 +1,43 @@
+{
+  "title": "Pantene Gold Series – Videos + Banners",
+  "summary": "Magic of Gold :15, YouTube bumpers and banner set.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "YouTube"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Bumper",
+    "Banner Set"
+  ],
+  "technology": [
+    "MP4",
+    "PNG"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "728x90",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/pantene-gold-series-videos-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/pantene-gold-series-videos-banners/demo.mp4",
+    "poster": "/work/pantene-gold-series-videos-banners/poster.jpg",
+    "audio": true,
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Pantene"
+}

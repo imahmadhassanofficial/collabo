@@ -1,0 +1,37 @@
+{
+  "title": "Unilever – NCAA Football Banners",
+  "summary": "NCAA Football HTML5 banner frames.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/unilever-ncaa-football-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/unilever-ncaa-football-banners/demo/300x250/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2019-01-01",
+  "client": "Unilever"
+}

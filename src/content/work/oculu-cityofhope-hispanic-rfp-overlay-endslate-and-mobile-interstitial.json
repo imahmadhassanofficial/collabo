@@ -1,0 +1,33 @@
+{
+  "title": "Oculu – CityOfHope – Hispanic RFP – Overlay+Endslate and Mobile Interstitial",
+  "summary": "Interstitial + Overlay video ad for Oculu, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial",
+    "Overlay",
+    "Endcard"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/oculu-cityofhope-hispanic-rfp-overlay-endslate-and-mobile-interstitial/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=260&name=Oculu+%5BVideo+-+West+Covina%5D+BT+with+medical+condition%2FPPO+insurance+in+Custom+Zips+%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29+6%2F21",
+    "frame": "device"
+  },
+  "date": "2021-01-01",
+  "client": "Oculu"
+}

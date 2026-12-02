@@ -1,0 +1,32 @@
+{
+  "title": "Cleo (test brand) – Swell Showcase",
+  "client": "Cleo (test brand)",
+  "summary": "Swell HTML5 ad for Cleo (test brand), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [],
+  "features": [
+    "Swell"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/cleo-test-brand-swell-showcase/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/preview/6aa91ab5",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

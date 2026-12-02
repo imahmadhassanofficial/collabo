@@ -1,0 +1,32 @@
+{
+  "title": "MAM – WRAP Campaign – Conversational and Interactive Quiz Units",
+  "summary": "Gamified ad for MAM, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mam-wrap-campaign-conversational-and-interactive-quiz-units-mar-8104/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/vrca71",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "MAM"
+}

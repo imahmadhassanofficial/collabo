@@ -1,0 +1,38 @@
+{
+  "title": "Unilever (Degree / Target) – Display Banners",
+  "summary": "48H Dry Spray banners for Target.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "970x250",
+    "160x600",
+    "300x250",
+    "300x600",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/unilever-degree-target-display-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/unilever-degree-target-display-banners/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Unilever"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Swanson – 70 Years Videos + Banner Set",
+  "summary": "70 Years social videos plus animated banner frames.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Social"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Animated Frames"
+  ],
+  "technology": [
+    "MP4",
+    "PNG"
+  ],
+  "adSize": [
+    "1x1",
+    "300x250",
+    "160x600",
+    "320x50"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/swanson-70-years-videos-banner-set/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/swanson-70-years-videos-banner-set/demo.mp4",
+    "poster": "/work/swanson-70-years-videos-banner-set/poster.jpg",
+    "audio": true
+  },
+  "date": "2018-01-01",
+  "client": "Swanson"
+}

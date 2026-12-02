@@ -1,0 +1,35 @@
+{
+  "title": "Good Foods Group – Accordion Expansion Unit",
+  "client": "Good Foods Group",
+  "summary": "Accordion + Expandable HTML5 ad for Good Foods Group, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Accordion",
+    "Expandable"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/good-foods-group-accordion-expansion-unit/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/rvg8l",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "MNI – Florida Keys & Key West Tourism – KERV Style Interactive Preroll Mocks Needed",
+  "summary": "Video ad for MNI, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mni-florida-keys-key-west-tourism-kerv-style-interactive-preroll-mocks/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/tdjqf1",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01",
+  "client": "MNI"
+}

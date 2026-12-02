@@ -1,0 +1,35 @@
+{
+  "title": "Krylon / Sherwin-Williams – 970x250 Billboard",
+  "summary": "970x250 billboard builds (v2 / v2c final).",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Home & Garden"
+  ],
+  "features": [
+    "Billboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/krylon-sherwin-williams-970x250-billboard/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/krylon-sherwin-williams-970x250-billboard/demo/index.html",
+    "width": 970,
+    "height": 250
+  },
+  "date": "2017-01-01",
+  "client": "Krylon"
+}

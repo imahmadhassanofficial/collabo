@@ -1,0 +1,26 @@
+{
+  "title": "Ford / FDS – Spring Sales (dealer)",
+  "client": "Ford / FDS",
+  "summary": "Interactive ad for Ford / FDS, built by Collabo.",
+  "device": "Desktop",
+  "adType": [],
+  "platform": [],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [],
+  "technology": [],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/ford-fds-spring-sales-dealer/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=17&name=FDS+-+SpringSales+-+Cedar+Rapids+-+Wayne+Hall+C-J-D%2C+Inc.+-+DLR+CODE+63507",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

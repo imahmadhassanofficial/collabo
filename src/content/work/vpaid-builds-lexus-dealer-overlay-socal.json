@@ -1,0 +1,40 @@
+{
+  "title": "VPAID Builds – Lexus Dealer Overlay, SoCal",
+  "summary": "VPAID overlay builds (Lexus dealer, SoCal).",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VPAID",
+    "HTML5"
+  ],
+  "adSize": [
+    "800x450",
+    "300x250",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/vpaid-builds-lexus-dealer-overlay-socal/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/vpaid-builds-lexus-dealer-overlay-socal/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "Various"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "HTML5 – WISE FY2024 – Allen County Drug and Alcohol Consortium – MacDonald Garber Broadcasting – Petoskey",
+  "summary": "Rich Media ad for HTML5, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/html5-wise-fy2024-allen-county-drug-and-alcohol-consortium-macdonald-g/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/MythorTruth/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "HTML5"
+}

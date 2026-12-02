@@ -1,0 +1,31 @@
+{
+  "title": "Dove Mother's Day @ Target – Mobile Interstitial",
+  "summary": "Interstitial ad for Dove Mother's Day @ Target, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dove-mother-s-day-target-mobile-interstitial/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DoveChocolate/mobile_interstitial_v2b/",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Dove Mother's Day @ Target"
+}

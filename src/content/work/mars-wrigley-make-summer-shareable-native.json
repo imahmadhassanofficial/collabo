@@ -1,0 +1,36 @@
+{
+  "title": "Mars Wrigley – Make Summer Shareable Native",
+  "summary": "Recipe-led native ads (cookie, grilled cone).",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Social"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Native",
+    "Recipes"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "1200x627",
+    "300x300"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/mars-wrigley-make-summer-shareable-native/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/mars-wrigley-make-summer-shareable-native/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Mars Wrigley"
+}

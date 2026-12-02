@@ -1,0 +1,33 @@
+{
+  "title": "University of Louisville – Native Ads",
+  "summary": "Native ads (Salary, Sports Illustrated).",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Education"
+  ],
+  "features": [
+    "Native"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "1168x1112"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/university-of-louisville-native-ads/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/university-of-louisville-native-ads/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "University of Louisville"
+}

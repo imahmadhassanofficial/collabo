@@ -1,0 +1,37 @@
+{
+  "title": "Stop & Shop – Summer Grill Videos + Interstitial",
+  "summary": "Summer grill videos for mobile interstitial with video.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Video Interstitial"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "9x16",
+    "16x9"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/stop-shop-summer-grill-videos-interstitial/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/stop-shop-summer-grill-videos-interstitial/demo.mp4",
+    "poster": "/work/stop-shop-summer-grill-videos-interstitial/poster.jpg",
+    "audio": true,
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Stop & Shop"
+}

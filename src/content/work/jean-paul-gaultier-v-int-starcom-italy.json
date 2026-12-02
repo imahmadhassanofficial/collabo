@@ -1,0 +1,35 @@
+{
+  "title": "Jean Paul Gaultier – V-INT (Starcom Italy)",
+  "client": "Jean Paul Gaultier",
+  "summary": "Interstitial VAST 4 video ad for Jean Paul Gaultier, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Health & Beauty"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/jean-paul-gaultier-v-int-starcom-italy/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1582&auth=b9323508a6d2bc0f133039b8d1edf9e8",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

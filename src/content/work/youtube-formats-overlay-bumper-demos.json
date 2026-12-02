@@ -1,0 +1,34 @@
+{
+  "title": "YouTube Formats – Overlay & Bumper Demos",
+  "summary": "Demo videos of YouTube overlay and bumper formats.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "YouTube"
+  ],
+  "industry": [
+    "Technology"
+  ],
+  "features": [
+    "Bumper",
+    "Overlay"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/youtube-formats-overlay-bumper-demos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/youtube-formats-overlay-bumper-demos/demo.mp4",
+    "poster": "/work/youtube-formats-overlay-bumper-demos/poster.jpg",
+    "audio": false
+  },
+  "date": "2019-01-01",
+  "client": "Collabo demo"
+}

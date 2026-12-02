@@ -1,0 +1,37 @@
+{
+  "title": "Constellation – Native Ads (static + GIF)",
+  "summary": "Native prospecting creatives in static and animated GIF versions.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Social"
+  ],
+  "industry": [
+    "Finance"
+  ],
+  "features": [
+    "Native",
+    "Animated GIF"
+  ],
+  "technology": [
+    "GIF",
+    "JPG"
+  ],
+  "adSize": [
+    "1200x627",
+    "1050x1050"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/constellation-native-ads-static-gif/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/constellation-native-ads-static-gif/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Constellation"
+}

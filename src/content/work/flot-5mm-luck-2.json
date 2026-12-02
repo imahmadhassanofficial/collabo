@@ -1,0 +1,31 @@
+{
+  "title": "FLOT $5MM Luck",
+  "summary": "Rich Media ad for FLOT $5MM Luck, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/flot-5mm-luck-2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/CenexGame/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "FLOT $5MM Luck"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Coffee Bean and Tea Leaf – Mobile Vertical Video – MRAID and Mobile Web",
+  "summary": "Video ad for Coffee Bean and Tea Leaf, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/coffee-bean-and-tea-leaf-mobile-vertical-video-mraid-and-mobile-web/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=848&auth=ab36cc6d4365e07b58a0a6f95f5fae35",
+    "frame": "device"
+  },
+  "date": "2022-01-01",
+  "client": "Coffee Bean and Tea Leaf"
+}

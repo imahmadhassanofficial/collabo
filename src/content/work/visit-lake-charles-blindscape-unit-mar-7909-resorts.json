@@ -1,0 +1,37 @@
+{
+  "title": "Visit Lake Charles – Blindscape Unit (MAR-7909) – Resorts",
+  "client": "Visit Lake Charles",
+  "summary": "Blindscape + Interstitial HTML5 ad for Visit Lake Charles, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Blindscape",
+    "Interstitial"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/visit-lake-charles-blindscape-unit-mar-7909-resorts/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/ayuqd1",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

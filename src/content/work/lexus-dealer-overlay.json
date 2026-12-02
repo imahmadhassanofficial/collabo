@@ -1,0 +1,36 @@
+{
+  "title": "Lexus – Dealer Overlay",
+  "client": "Lexus",
+  "summary": "Overlay VPAID 2.0 video ad for Lexus, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "OTT"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VPAID 2.0"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/lexus-dealer-overlay/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/LexusDealer/overlay/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

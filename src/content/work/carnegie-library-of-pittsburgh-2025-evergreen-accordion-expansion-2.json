@@ -1,0 +1,39 @@
+{
+  "title": "Carnegie Library of Pittsburgh – 2025 Evergreen – Accordion Expansion",
+  "client": "Carnegie Library of Pittsburgh",
+  "summary": "Accordion + Expandable HTML5 ad for Carnegie Library of Pittsburgh, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Education"
+  ],
+  "features": [
+    "Accordion",
+    "Expandable"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [
+    "300x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/carnegie-library-of-pittsburgh-2025-evergreen-accordion-expansion-2/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/v5cc8",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01"
+}

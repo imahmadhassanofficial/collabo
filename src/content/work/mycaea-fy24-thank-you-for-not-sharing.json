@@ -1,0 +1,31 @@
+{
+  "title": "MYCAEA- FY24 – Thank You For Not Sharing",
+  "summary": "Rich Media ad for MYCAEA- FY24, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/mycaea-fy24-thank-you-for-not-sharing/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MYCAEA/ThankYouForNotSharing/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "MYCAEA- FY24"
+}

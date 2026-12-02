@@ -1,0 +1,32 @@
+{
+  "title": "Emen8 – Sponsored Profiles + V-INTs",
+  "client": "Emen8",
+  "summary": "Sponsored Profile + Interstitial VAST 4 video ad for Emen8, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [],
+  "features": [
+    "Sponsored Profile",
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/emen8-sponsored-profiles-v-ints/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1514&auth=86dff751d562f4ce8ac4e95d87ca47d2",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

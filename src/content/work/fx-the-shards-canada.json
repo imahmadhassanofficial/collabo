@@ -1,0 +1,35 @@
+{
+  "title": "FX – The Shards (Canada)",
+  "client": "FX (Disney)",
+  "summary": "Interstitial VAST 4 video ad for FX (Disney), built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/fx-the-shards-canada/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1470&auth=0a01c27d6ab3167a73202d407f87664e",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

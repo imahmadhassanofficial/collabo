@@ -1,0 +1,207 @@
+@charset "utf-8";
+/*----------intial declartaion of css----------*/
+* {padding:0; margin:0; list-style:none;}
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite,
+code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, dl, dt, dd, ol, ul, li, fieldset,
+form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td ,select,input,option{margin: 0; padding: 0; border: 0;	outline: 0; font-size: 100%;}
+
+html {-webkit-text-size-adjust: none;}
+article,aside,details,figcaption,figure,footer,header,hgroup,nav,section,summary{display:block;}
+audio,canvas,video{display:inline-block;}
+audio:not([controls]){display:none; height:0;}
+pre{white-space:pre; white-space:pre-wrap; word-wrap:break-word}
+q{quotes:none}
+q:before,q:after{content:''; content:none}
+small{font-size:80%}
+sub,sup{font-size:75%; line-height:0; position:relative; vertical-align:baseline}
+sup{top:-0.5em;}
+sub{bottom:-0.25em}
+nav ul,nav ol{list-style:none; list-style-image:none;}
+button,input,select,textarea{font-size:100%; margin:0; vertical-align:baseline;}
+textarea{overflow:auto;vertical-align:top}
+table{border-collapse:collapse;border-spacing:0}
+input{-webkit-appearance:none !important; font-family: 'plume_damaregular';}
+/* remember to define focus styles! */
+:focus {outline: 0;}
+ol, ul {list-style: none;}
+/* tables still need 'cellspacing="0"' in the markup */
+table {border-collapse: separate; border-spacing: 0; }
+caption, th, td { text-align: left; font-weight: normal;}
+a{text-decoration:none;}
+blockquote:before, blockquote:after,
+q:before, q:after {content: "";}
+blockquote, q {quotes: "" "";}
+table {	border:0 none; border-collapse:collapse; border-spacing:0;}
+td { vertical-align:top; }
+img	{ border:0 none; max-width:100%; vertical-align:top;}
+a	{ outline:none; cursor:pointer; }
+a:hover{text-decoration: none;}
+a:focus{text-decoration: none !important; outline: none !important;}
+/* End hide from IE Mac */ .none { display: none; } /* End Clearfix */
+article, aside, details, figcaption, figure, footer, header, hgroup, nav, section {display:block}
+.clear{ clear:both;}  
+img{ max-width:100%;}
+/* For modern browsers */ 
+.cf:before, .cf:after {content: "";display: table}
+.cf:after {clear: both;}
+
+/* For IE 6/7 (trigger hasLayout) */
+
+p{ font-size:14px; line-height:22px;}
+h1{ color:#074869; font-size:34.8px;}
+h2{ color:#000000; font-size:27px; font-weight:normal;}
+h3{}
+h4{}
+h5{}
+.pad-bot-0{padding-bottom:0 !important;}
+.pad-top-10{padding-top:10px;}
+.border-0{border:none !important;}
+.padding-0{padding:0 !important;}
+.flt-left{float:left;}
+.flt-right{float:right;}
+.transition-hover{ transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.break{float:left; width:100%;}
+.preloader{display:none;}
+body {margin: 0; padding: 0; font-size:14px; color:#34281c; font-family: "Source Sans Pro", sans-serif; background:#fff;}
+
+/*--------sticky footer or vertical footer------------*/
+.wrapper {min-height: 100%; height: auto !important; height: 100%; margin: 0 auto -392px;}
+footer, .push {height: 392px;}
+body, html {height: 100%;}
+/*--------sticky footer or vertical footer------------*/
+
+/*-----------------------main styles starts here-----------------------------------------------*/
+.main{margin:0 auto; width:960px;}
+
+/*-----------header section styles goes here---------------*/
+#header-main {width: 100%; background:url(../images/head-bg.png) center top no-repeat; height:125px;}
+.header-inner{ float:left; width:100%;}
+.header-inner .logo{float:left; padding:8px 0 0 3px;}
+
+/*-----------midd section styles goes here---------------*/
+.midd-contianer{float:left; width:100%; margin-top:10px;}
+.attention-area{ background:#fffb85; padding:10px 25px 18px; color:#073f7c; font-size:32px; font-weight:600;}
+.attention-area span{ font-weight:900; color:#a91414; border-bottom:2px solid #a91414;}
+.midd-contianer .inner-midd-container{float:left; width:100%; padding-top:37px; padding-bottom:17px;}
+.midd-contianer .side-bar{ float:left; width:20.7%;}
+.midd-contianer .info-container{ float:right; width:73.6%;}
+.midd-contianer .side-bar .sidebar-title{ background:#393939; padding:10px; color:#fff; text-transform:uppercase; font-size:16px; padding:7px 14px;}
+.sidebar-links{ background:#F0F0F0; border-top:3px solid #B4B4B4; padding:10px 18px 10px 18px;}
+.sidebar-links ul li{padding-bottom:4px;}
+.sidebar-links ul li a{ color:#34281c; font-weight:600;  transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.sidebar-links ul li a:hover{ color:#074283;}
+.select-law-topic{ background:#074283; padding:24px 24px 25px; float:left; width:100%;}
+.law-topic-title{ float:left; color:#fff; font-size:21px; font-weight:600; background:url(../images/law-icon.png) center left no-repeat; padding-left:43px; text-shadow:0 0 5px #04284F; line-height:21px; min-height:25px; margin-top:4px; padding-right:12px;}
+.law-select{float:left; width:48%;}
+.select-law-topic .submit-btn{ color:#fff; font-size:18px; border:1px solid #f43f56; border-radius:4px; background:#d22431; padding:0 21px; height:30px; line-height:26px; float:right; font-weight:600;  transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.select-law-topic .submit-btn:hover{ background:#0f65c4; border:1px solid #0f65c4;}
+.midd-contianer h1{padding:12px 0 7px; line-height:38px;}
+.midd-contianer h1 span{ border-bottom:2px solid #074869; float:left; margin-right:8px;}
+.claim-info-area{float:left; width:100%; padding-top:14px;}
+.claim-info-area .claim-info-left{float:left; width:54%;}
+.claim-info-area .claim-info-left p{ color:#333333; font-size:20px; line-height:29px;}
+.claim-info-area .claim-info-right{float:right; width:41.8%;}
+.claim-info-area .claim-info-right ul li{ color:#074869; font-weight:700; background:url(../images/marker.png) left top no-repeat; padding-left:35px; margin-bottom:10px;  font-size:18px; background-position:0 5px; line-height:22px; min-height:24px;}
+.slider-container{float:left; width:100%; padding-top:12px;}
+.birth-defects{float:left; width:100%; padding-top:18px;}
+.birth-defects .birth-defects-info{float:left; width:63%;}
+.birth-defects .birth-defects-img{float:right; width:33.7%;}
+.birth-defects .bottom-title{ font-size:43px; line-height:54px;  margin-bottom:15px; }
+.birth-defects .green-title{ font-size:19px; line-height:16px; padding-bottom:13px;}
+.birth-defects .read-more{ font-size:18px;}
+.bottom-title{ color:#333333; font-size:30px; border-bottom:2px solid #e5e5e5; padding-bottom:4px;font-weight:700; line-height:29px; margin-bottom:3px;}
+.green-title{ color:#72a94b; font-size:15px; font-weight:bold; text-transform:uppercase; padding-bottom:8px;}
+.green-title a{color:#72a94b;transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.green-title a:hover{color:#990000;}
+.read-more{ color:#153e7c; font-weight:bold; border-bottom:1px solid #153e7c;  transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s; display:inline-block; line-height:17px;margin-left:2px;}
+.read-more:hover{ color:#954343; border-bottom:1px solid #954343;}
+.review-link{font-size:16px; float:left; background:#820707; border:2px solid #954343; border-radius:5px; height:35px; line-height:30px; color:#fff; padding:0 14px; font-weight:600;  transition:0.5s; -webkit-transition:all 0.5s ease 0s; -moz-transition:0.5s; -o-transition:0.5s; margin-top:21px;}
+.review-link:hover{background:#0f65c4; border:2px solid #0f65c4;}
+.two-column-info{float:left; width:100%; padding:36px 0;}
+.two-column-info .two-column-info-left{float:left; width:49%;}
+.two-column-info .two-column-info-right{float:right; width:49%;}
+.midd-contianer p{ color:#666666; font-size:17px; line-height:21px;}
+.list-container{float:left; width:100%;}
+.birth-defects p{ font-size:18px;}
+.list-container ul li{position:relative; width:100%; padding-bottom:30px;}
+.list-container .list-bg{position:absolute; left:0; top:5px;}
+.list-container .list-info{ padding-left:107px;}
+.list-container .list-info .list-title{ color:#72a94b; font-size:18px; text-transform:uppercase; font-weight:800; padding-bottom:4px; transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;display:inline-block;}
+.list-container .list-info .list-title:hover{color:#990000;}
+.list-container .list-info .list-title span{color:#000; transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.list-container .list-info .list-title:hover span{color:#990000;}
+.list-container .list-info p{float:left; width:100%;}
+.list-container .list-info .read-more{ font-size:17px; margin-top:8px;}
+.litigation-main{float:left; width:100%; padding-top:14px;}
+.litigation-main .litigation-left-info{float:left; width:49%;}
+.litigation-main .litigation-right-info{float:right; width:49%;}
+.litigation-main .litiation-title{ background:#393939; color:#fff; padding:5px 12px 7px; font-size:19px; font-weight:300;}
+.litigation-main .litigation-bg{position:absolute; left:0; top:4px;height:64px;width:64px;}
+.litigation-main .litigation-bg img{border:2px solid #fff; box-shadow:0 0 2px #222222;}
+.litigation-main ul li{float:left; width:100%; position:relative; margin-top:15px; padding-bottom:5px;}
+.litigation-info{ padding-left:80px;}
+.litigation-info .litigation-title-1{ color:#074869; font-size:18px; font-weight:700; line-height:19px; transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.litigation-info .litigation-title-1:hover{ color:#990000;}
+.litigation-info .litigation-title-2{ color:#569920; font-size:15px; font-style:italic; font-weight:700;}
+.litigation-info p{ color:#666666; font-size:14px; line-height:17px; padding-top:2px;}
+.litigation-info .more-link{color:#990000; text-transform:uppercase; font-weight:700;transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s; display:inline-block;}
+.litigation-info .more-link:hover{ color:#074869;}
+.claim-banner{background:url(../images/claim-bg.png) right top no-repeat #555555; height:71px; width:100%; float:left; padding:10px 0 0 15px; margin-top:18px;}
+.claim-banner .claim-title{ font-size:19px; font-weight:bold; color:#fff;  line-height:23px;}
+.claim-banner a{ color:#ffd513; font-size:15px; transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s; border-bottom:1px solid #ffd513; line-height:16px; display:inline;}
+.claim-banner a:hover{ color:#fff; border-bottom:1px solid #fff;}
+.additional-lawsuits{ float:left; width:100%; margin-top:35px;}
+.additional-lawsuits-title{ color:#ffffff; font-size:19px; padding:4px 10px 7px; background:#999999; margin-bottom:18px;}
+.additional-lawsuits .grid-main{float:left; width:100%;}
+.additional-lawsuits .grid-main ul li{ float:left; width:21%; margin-right:5.3%; padding-bottom:46px;}
+.additional-lawsuits .grid-main .grid-img{ width:100%;}
+.additional-lawsuits .grid-main ul li:nth-child(4){margin-right:0;}
+.additional-lawsuits .grid-main ul li:nth-child(5n){ clear:both;}
+.additional-lawsuits .grid-main .grid-img img{box-shadow:0 1px 2px #222222; width:100%;}
+.additional-lawsuits .grid-title{ color:#074869; font-size:16px; font-weight:bold; padding:10px 0; display:block; line-height:18px; transition:0.5s; -webkit-transition:0.5; -moz-transition:0.5s; -o-transition:0.5s;}
+.additional-lawsuits .grid-title:hover{color:#cc3131;}
+.additional-lawsuits .grid-main p{ color:#333333; font-size:13px; line-height:17px;}
+.additional-lawsuits .grid-main .read-more{ color:#cc3131; border-bottom:1px solid #cc3131; margin-top:7px; font-size:13px; line-height:14px;} 
+.additional-lawsuits .grid-main .read-more:hover{color:#074869; border-bottom:1px solid #074869;}
+
+/*---------------footer section  styles goes here-----------*/
+#footer-main{width: 100%; float:left; padding:30px 0 48px 0; background:#575650;}
+#footer-main p{ color:#ffffff; font-size:12px; line-height:16px; padding-bottom:15px;}
+#footer-main a{ color:#ffffff; font-size:12px;}
+#footer-main a:hover{color:#ccc;}
+
+/*---------------inner page style---------------------------*/
+h3{color:#074283;font-size:25px;line-height:28px;font-weight:bold;}
+h4{color:#074283;font-size:19px;line-height:23px;font-weight:bold;text-transform:uppercase;padding-bottom:10px;}
+.text-center{text-align:center;}
+.caps-letter{text-transform:uppercase;}
+.innerpage h1{color:#72a94b;}
+.innerpage .midd-contianer h1 span{border-color:#72a94b;}
+.inner-banner{background:url(../images/inner-banner.jpg) no-repeat;background-size:cover;min-height:300px;}
+.side-bar .select-law-topic{padding:10px;float:none;margin-bottom:15px;}
+.side-bar .law-topic-title{background:none;padding:0 0 0 0;font-size:20px;margin:0;line-height:18px;}
+.side-bar .law-select{width:100%;}
+.side-bar .sbOptions{width:102%;}
+.innerpage .bottom-title{font-size:43px;line-height:31px;padding-bottom:8px;}
+.banner-wrapper{padding-bottom:15px;}
+.banner-wrapper .green-title{font-size:19px;padding-bottom:15px;}
+.caption{width:277px;padding:40px 0 0 30px;}
+.caption p{font-size:18px;line-height:24px;color:#fff;letter-spacing: -0.5px;font-weight:400;}
+.caption p strong{text-transform:uppercase;font-weight:600;font-size:19px;}
+.innerpage .claim-info-area {padding-bottom:10px;}
+.innerpage .claim-info-area .claim-info-left p{font-size:17px;line-height:24px;}
+.innerpage .claim-info-area .claim-info-left p a{color:#820707;font-weight:bold;display:inline-block;border-bottom:1px solid #820707;line-height:20px;}
+.innerpage .claim-info-area .claim-info-left p a:hover{border-color:#333;color:#333;}
+.desis-information{border-top:10px solid #e5e5e5;clear:both;padding-top:20px;}
+.desis-information h3{padding-bottom:10px;}
+.desis-information h3 span{border-bottom:1px solid #074283;color:#074283;display:inline-block;line-height:27px;}
+.desis-information p{font-size:19px;line-height:normal;padding-bottom:15px;letter-spacing:-0.5px;}
+.desis-information p span{border-bottom:1px solid #666666;line-height:20px;}

@@ -1,0 +1,34 @@
+{
+  "title": "Dentek – VMREC + V-INT",
+  "client": "Dentek",
+  "summary": "Video MREC + Interstitial VAST 4 video ad for Dentek, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Health & Beauty"
+  ],
+  "features": [
+    "Video MREC",
+    "Interstitial"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dentek-vmrec-v-int/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1510&auth=2ad7fa90dfcc02735283eebc2f09fc9c",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

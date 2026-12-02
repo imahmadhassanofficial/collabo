@@ -1,0 +1,29 @@
+{
+  "title": "Rich Media – T-mobile – Email Collect",
+  "summary": "Rich Media ad for Rich Media, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "In-App"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/rich-media-t-mobile-email-collect/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Ad360/Tmobile/",
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Rich Media"
+}

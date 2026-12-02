@@ -1,0 +1,38 @@
+{
+  "title": "Merci Chocolates – Display Banners",
+  "summary": "Merci holiday chocolate banners.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/merci-chocolates-display-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/merci-chocolates-display-banners/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2019-01-01",
+  "client": "Merci"
+}

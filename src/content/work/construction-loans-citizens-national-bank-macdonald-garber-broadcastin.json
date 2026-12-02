@@ -1,0 +1,31 @@
+{
+  "title": "Construction Loans – Citizens National Bank – MacDonald Garber Broadcasting – Petoskey/Traverse City",
+  "summary": "Rich Media ad for Construction Loans, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/construction-loans-citizens-national-bank-macdonald-garber-broadcastin/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/CitizensNationalBank/preview/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2024-01-01",
+  "client": "Construction Loans"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "IRWIN Tools – Clamp Ramp Video + Banners",
+  "summary": "15s Clamp Ramp video with Vise-Grip animated banners.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home & Garden"
+  ],
+  "features": [
+    "Video",
+    "Animated Frames"
+  ],
+  "technology": [
+    "MP4",
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/irwin-tools-clamp-ramp-video-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/irwin-tools-clamp-ramp-video-banners/demo.mp4",
+    "poster": "/work/irwin-tools-clamp-ramp-video-banners/poster.jpg",
+    "audio": true
+  },
+  "date": "2019-01-01",
+  "client": "IRWIN Tools"
+}

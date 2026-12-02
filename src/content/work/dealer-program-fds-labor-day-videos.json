@@ -1,0 +1,34 @@
+{
+  "title": "Dealer Program (FDS) – Labor Day Videos",
+  "summary": "Labor Day dealer video spots.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Automotive"
+  ],
+  "features": [
+    "Video"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/dealer-program-fds-labor-day-videos/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/dealer-program-fds-labor-day-videos/demo.mp4",
+    "poster": "/work/dealer-program-fds-labor-day-videos/poster.jpg",
+    "audio": true
+  },
+  "date": "2017-01-01",
+  "client": "FDS (Chrysler/Dodge/Jeep/Ram dealers)"
+}

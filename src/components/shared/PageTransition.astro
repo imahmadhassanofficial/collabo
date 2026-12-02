@@ -1,86 +1,194 @@
 ---
-// Page transition panel used by Barba (see BarbaRouter.astro).
-// Same dark night-sky look as the hero: dark base, brand colour glows and a dot field.
-// Leave: the panel draws down over the page from the top. Enter: it carries on down and off the bottom,
-// uncovering the new page. window.collaboTransition.cover() / .reveal() return promises.
+// Pixel-dot page transition, in Collabo's colours, drawn on one full-screen <canvas>.
+// The viewport is a grid of square cells (26 px, 18 px on phones). A wave runs from just below the bottom centre:
+//   leaving a page  → the dark night-sky cover builds up from the top corners down to the bottom centre while
+//                     brand-coloured pixels stream in (0.75 s)
+//   arriving        → the cover opens from the bottom centre out to the top corners, each cell fading into a pixel
+//                     that streams away (1.15 s, easeInOutSine); page blocks rise into place as the wave reaches them
+//   browser Back    → the same, mirrored, from the top centre
+// Used by Barba (BarbaRouter.astro) through window.collaboTransition.cover({ back }) / .reveal({ back }).
+// Links Barba doesn't handle (data-no-barba) still get it with a normal page load: the state is kept in
+// sessionStorage and <html> gets a cover class before the first paint. data-no-pt on a link = no transition at all.
+// Off with prefers-reduced-motion.
 ---
-<div class="pt" aria-hidden="true">
-  <div class="pt__glow"></div>
-  <div class="pt__dots"></div>
-  <div class="pt__edge"></div>
-  <img class="pt__logo" src="/webflow/images/6a6a7fc1cb3e6ea1b27a98f4_logo-icon.svg" alt="" width="56" height="56" />
-</div>
+<script is:inline>
+  // As early as possible: arriving through a transition → start covered (no flash of the new page)
+  try {
+    if (sessionStorage.getItem('collabo-pt') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('pt-cover');
+  } catch (e) {}
+</script>
+
+<canvas class="pt-canvas" aria-hidden="true"></canvas>
 
 <style is:global>
-  .pt {
-    position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; overflow: hidden;
-    background: #07070d; clip-path: inset(0 0 100% 0); visibility: hidden;
-  }
-  html.pt-busy .pt { pointer-events: auto; }
-  .pt__glow {
-    position: absolute; inset: 0;
-    background:
-      radial-gradient(circle at 12% 30%, rgba(48, 107, 231, .42), rgba(90, 79, 224, .14) 26%, rgba(48, 107, 231, 0) 50%),
-      radial-gradient(circle at 88% 70%, rgba(155, 46, 194, .42), rgba(237, 102, 115, .14) 26%, rgba(155, 46, 194, 0) 50%);
-  }
-  .pt__dots {
-    position: absolute; inset: 0;
-    background-image: radial-gradient(rgba(255, 255, 255, .5) 1px, transparent 1.4px); background-size: 22px 22px;
-    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 var(--pt-d, 0%), transparent calc(var(--pt-d, 0%) + 18%));
-            mask-image: linear-gradient(180deg, #000 0%, #000 var(--pt-d, 0%), transparent calc(var(--pt-d, 0%) + 18%));
-    opacity: .55;
-  }
-  /* soft brand-coloured leading edge at the bottom of the panel */
-  .pt__edge {
-    position: absolute; left: 0; right: 0; bottom: 0; height: 2px;
-    background: linear-gradient(90deg, #26aeee, #5a4fe0, #9b2ec2, #ed6673);
-    box-shadow: 0 0 24px 6px rgba(90, 79, 224, .55);
-  }
-  .pt__logo { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; translate: -50% -50%; opacity: 0; }
+  .pt-canvas { position: fixed; inset: 0; z-index: 2147483000; width: 100vw; height: 100vh; pointer-events: none; display: block; visibility: hidden; }
+  html.pt-busy .pt-canvas { visibility: visible; pointer-events: auto; }
+  /* solid cover until the canvas takes over */
+  html.pt-cover::after { content: ''; position: fixed; inset: 0; z-index: 2147482999; background: #07070d; }
+  html.pt-cover .cl-loader { display: none !important; }
 </style>
 
 <script is:inline>
-  (function () {
-    if (window.collaboTransition) return;
-    var el = document.querySelector('.pt');
-    if (!el) return;
-    var dots = el.querySelector('.pt__dots'), logo = el.querySelector('.pt__logo'), edge = el.querySelector('.pt__edge');
-    var root = document.documentElement;
-    var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var EASE = 'cubic-bezier(0.76, 0, 0.24, 1)';
-    var D = reduced ? 1 : 750;
+(function () {
+  if (window.collaboTransition && window.collaboTransition.pixel) return;
+  var cvs = document.querySelector('.pt-canvas');
+  if (!cvs) return;
+  var ctx = cvs.getContext('2d');
+  var root = document.documentElement;
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // resolve when the animation ends, or after its duration anyway (background tabs don't run animations)
-    function done(a) {
-      return Promise.race([a.finished.catch(function () {}), new Promise(function (r) { setTimeout(r, D + 400); })])
-        .then(function () { try { a.finish(); } catch (e) {} });
+  // Brand: dark night-sky cover; pixels in the logo blues/violets, ~12% coral accent
+  var COVER = '#07070d';
+  var DOTS = ['#26aeee', '#306be7', '#5a4fe0', '#864ee3', '#9b2ec2'];
+  var ACCENT = ['#ed6673', '#f98670'];
+  var BAND = 0.2;
+
+  var W = 0, H = 0, dpr = 1, cell = 26, cells = [], originTop = false;
+
+  var smooth = function (k) { return k * k * (3 - 2 * k); };
+  var easeOutCubic = function (k) { return 1 - Math.pow(1 - k, 3); };
+  var easeInOutSine = function (t) { return -(Math.cos(Math.PI * t) - 1) / 2; };
+
+  function grid(fromTop) {
+    W = innerWidth; H = innerHeight; dpr = Math.min(2, devicePixelRatio || 1);
+    cvs.width = Math.round(W * dpr); cvs.height = Math.round(H * dpr);
+    cell = W < 760 ? 18 : 26;
+    var cols = Math.ceil(W / cell), rows = Math.ceil(H / cell);
+    var ox = (W - cols * cell) / 2, oy = (H - rows * cell) / 2; // centre the grid
+    var px = W / 2, py = fromTop ? -cell : H + cell;            // the wave's origin, just outside the screen
+    var far = 0, list = [];
+    for (var r = 0; r < rows; r++) {
+      for (var c = 0; c < cols; c++) {
+        var x = ox + c * cell, y = oy + r * cell, cx = x + cell / 2, cy = y + cell / 2;
+        var dx = cx - px, dy = cy - py, dist = Math.hypot(dx, dy) || 1;
+        if (dist > far) far = dist;
+        var accent = Math.random() < 0.12;
+        list.push({
+          x: x, y: y, cx: cx, cy: cy, dist: dist, ux: dx / dist, uy: dy / dist,
+          run: cell * 3.2 * (0.6 + Math.random() * 0.8),
+          jit: (Math.random() * 2 - 1) * 0.035,
+          col: accent ? ACCENT[(Math.random() * ACCENT.length) | 0] : DOTS[(Math.random() * DOTS.length) | 0]
+        });
+      }
     }
+    for (var i = 0; i < list.length; i++) list[i].d = list[i].dist / far + list[i].jit;
+    cells = list; originTop = fromTop;
+  }
 
-    function cover() {
-      root.classList.add('pt-busy');
-      el.style.visibility = 'visible';
-      edge.style.opacity = '1';
-      var a = el.animate([{ clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)' }], { duration: D, easing: EASE, fill: 'forwards' });
-      // dots sweep in from the top, just behind the panel's leading edge
-      dots.animate([{ '--pt-d': '-20%' }, { '--pt-d': '100%' }], { duration: D * 1.15, easing: 'ease-out', fill: 'forwards' });
-      logo.animate([{ opacity: 0, transform: 'scale(.85)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 400, delay: D * .55, easing: 'ease-out', fill: 'forwards' });
-      return done(a).then(function () { edge.style.opacity = '0'; });
+  function draw(front) {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    // 1) cover cells: solid (not reached yet) or shrinking + fading (dissolving)
+    ctx.fillStyle = COVER;
+    for (var i = 0; i < cells.length; i++) {
+      var c = cells[i], k = (front - c.d) / BAND;
+      if (k >= 1) continue;
+      if (k <= 0) { ctx.globalAlpha = 1; ctx.fillRect(c.x - 0.5, c.y - 0.5, cell + 1, cell + 1); continue; }
+      var s = smooth(k), size = cell * (1 - 0.3 * s);
+      ctx.globalAlpha = 1 - s;
+      ctx.fillRect(c.cx - size / 2, c.cy - size / 2, size, size);
     }
-
-    function reveal() {
-      edge.style.opacity = '0';
-      logo.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 250, easing: 'ease-in', fill: 'forwards' });
-      var a = el.animate([{ clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(100% 0 0 0)' }], { duration: D, delay: reduced ? 0 : 120, easing: EASE, fill: 'forwards' });
-      return done(a).then(function () {
-        el.getAnimations({ subtree: true }).forEach(function (x) { x.cancel(); });
-        el.style.visibility = 'hidden';
-        root.classList.remove('pt-busy');
-      });
+    // 2) one hard-edged pixel per dissolving cell, streaming away from the origin
+    for (var j = 0; j < cells.length; j++) {
+      var q = cells[j], kk = (front - q.d) / BAND;
+      if (kk <= 0 || kk >= 1) continue;
+      var t = easeOutCubic(kk), sz = 2.4 - 1.2 * kk + 0.6;
+      ctx.globalAlpha = Math.sin(Math.PI * kk) * 0.9;
+      ctx.fillStyle = q.col;
+      ctx.fillRect(Math.round(q.cx + q.ux * q.run * t - sz / 2), Math.round(q.cy + q.uy * q.run * t - sz / 2), sz, sz);
     }
+    ctx.globalAlpha = 1;
+  }
 
-    // the dot mask animates a custom property, so register it as a length-percentage
-    try { CSS.registerProperty({ name: '--pt-d', syntax: '<length-percentage>', inherits: false, initialValue: '0%' }); } catch (e) {}
+  var FROM = -0.2, TO = 1 + BAND + 0.05; // front travels -0.2 → 1.25
+  var running = 0;
+  function play(fromFront, toFront, ms, ease) {
+    var id = ++running;
+    return new Promise(function (res) {
+      var t0 = performance.now(), timer;
+      var step = function (now) {
+        if (id !== running) return res();
+        var p = Math.min(1, (now - t0) / ms);
+        draw(fromFront + (toFront - fromFront) * ease(p));
+        if (p < 1) requestAnimationFrame(step); else { clearTimeout(timer); res(); }
+      };
+      requestAnimationFrame(step);
+      timer = setTimeout(function () { if (id === running) { draw(toFront); res(); } }, ms + 500); // background tabs
+    });
+  }
 
-    window.collaboTransition = { cover: cover, reveal: reveal };
-  })();
+  // Page blocks rise into place, staggered as the wave reaches them
+  var BLOCKS = 'h1,h2,h3,img,video,button,.wk-card,.wd-stage,.wd-card,.wd-next,.ch-cta,.button-004,.hero_description_container,.form_containers,.card_block_container';
+  function riseBlocks(fromTop, ms) {
+    var scope = document.querySelector('[data-barba="container"]') || document.body;
+    var seen = [], picked = [];
+    scope.querySelectorAll(BLOCKS).forEach(function (el) {
+      if (picked.length >= 28) return;
+      if (el.closest('header, .header-2, .m-menu, .pt-canvas, .cd, .wk-modal')) return;
+      var r = el.getBoundingClientRect();
+      if (r.width < 8 || r.height < 8 || r.bottom < 0 || r.top > H || r.right < 0 || r.left > W) return;
+      for (var i = 0; i < seen.length; i++) if (seen[i].contains(el)) return; // only the outer block
+      seen.push(el); picked.push({ el: el, r: r });
+    });
+    var px = W / 2, py = fromTop ? -cell : H + cell, far = Math.hypot(W / 2, H + cell);
+    picked.forEach(function (b) {
+      var cx = b.r.left + b.r.width / 2, cy = b.r.top + b.r.height / 2;
+      var d = Math.min(1, Math.hypot(cx - px, cy - py) / far);
+      // when does the wave's front reach d? (inverse of easeInOutSine over the front's range)
+      var p = Math.max(0, Math.min(1, (d - FROM) / (TO - FROM)));
+      var delay = Math.acos(1 - 2 * p) / Math.PI * ms * 0.85;
+      b.el.animate([{ transform: 'translateY(46px)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 950, delay: delay, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'backwards' });
+    });
+  }
+
+  function cover(opts) {
+    if (reduced) return Promise.resolve();
+    var back = !!(opts && opts.back);
+    grid(back);
+    root.classList.add('pt-busy');
+    // the wave backwards: cover builds from the far corners down to the origin while pixels stream in
+    return play(TO, FROM, 750, function (t) { return t; });
+  }
+
+  function reveal(opts) {
+    if (reduced) { root.classList.remove('pt-busy', 'pt-cover'); return Promise.resolve(); }
+    var back = !!(opts && opts.back);
+    if (!cells.length || originTop !== back || W !== innerWidth || H !== innerHeight) grid(back);
+    root.classList.add('pt-busy');
+    draw(FROM);
+    root.classList.remove('pt-cover');
+    if (opts && opts.rise !== false) riseBlocks(back, 1150);
+    return play(FROM, TO, 1150, easeInOutSine).then(function () {
+      ctx.clearRect(0, 0, W, H);
+      root.classList.remove('pt-busy');
+    });
+  }
+
+  window.collaboTransition = { cover: cover, reveal: reveal, pixel: true };
+
+  // ---- normal page loads (links Barba doesn't handle, or a reload) ----
+  function store(v) { try { v ? sessionStorage.setItem('collabo-pt', v) : sessionStorage.removeItem('collabo-pt'); } catch (e) {} }
+  var arriving = root.classList.contains('pt-cover');
+  if (arriving) {
+    var state = ''; try { state = sessionStorage.getItem('collabo-pt') || ''; } catch (e) {}
+    store('');
+    var go = function () { reveal({ back: state === 'back' }); };
+    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+    setTimeout(function () { if (root.classList.contains('pt-cover')) go(); }, 2500);
+  }
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { running++; root.classList.remove('pt-busy', 'pt-cover'); ctx.clearRect(0, 0, W, H); } });
+
+  document.addEventListener('click', function (e) {
+    if (reduced || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || !a.hasAttribute('data-no-barba') || a.hasAttribute('data-no-pt') || a.target === '_blank' || a.hasAttribute('download')) return;
+    var url = new URL(a.href, location.href);
+    if (url.origin !== location.origin || (url.pathname === location.pathname && url.hash)) return;
+    e.preventDefault();
+    cover().then(function () { store('forward'); location.href = url.href; });
+  });
+  // remembered for full-page fallbacks (e.g. Barba reloading a page)
+  window.collaboTransition.storeForReload = function (back) { store(back ? 'back' : 'forward'); };
+})();
 </script>

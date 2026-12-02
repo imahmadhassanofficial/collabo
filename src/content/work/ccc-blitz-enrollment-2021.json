@@ -1,0 +1,31 @@
+{
+  "title": "CCC Blitz Enrollment 2021",
+  "summary": "Video ad for CCC Blitz Enrollment 2021, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/ccc-blitz-enrollment-2021/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=812&auth=df66b3d0e067cd52a7b3c0d8b5c3c0ec",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2022-01-01",
+  "client": "CCC Blitz Enrollment 2021"
+}

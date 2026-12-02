@@ -1,0 +1,36 @@
+{
+  "title": "Relax The Back – QR Code + Canvas (addresses)",
+  "summary": "QR Code + Canvas video ad for Relax The Back, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "QR Code",
+    "Canvas"
+  ],
+  "technology": [
+    "MP4"
+  ],
+  "adSize": [
+    "1920x1080"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/relax-the-back-qr-code-canvas-addresses/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/relax-the-back-qr-code-canvas-addresses/demo.mp4",
+    "poster": "/work/relax-the-back-qr-code-canvas-addresses/poster.jpg",
+    "audio": true
+  },
+  "date": "2026-01-01",
+  "client": "Relax The Back"
+}

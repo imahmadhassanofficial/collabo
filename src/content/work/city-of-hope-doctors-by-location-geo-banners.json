@@ -1,0 +1,40 @@
+{
+  "title": "City of Hope – Doctors by Location (geo banners)",
+  "summary": "Location-specific doctor banners (West Covina, Glendora, Santa Clarita…).",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Healthcare"
+  ],
+  "features": [
+    "Geotarget",
+    "Dynamic Location"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "728x90",
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/city-of-hope-doctors-by-location-geo-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/city-of-hope-doctors-by-location-geo-banners/demo/index.html",
+    "width": 300,
+    "height": 250
+  },
+  "date": "2019-01-01",
+  "client": "City of Hope"
+}

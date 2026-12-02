@@ -1,0 +1,37 @@
+{
+  "title": "COVERGIRL Clean Fresh – Banner Set",
+  "summary": "Clean Fresh launch banner set.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "300x600",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/covergirl-clean-fresh-banner-set/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/covergirl-clean-fresh-banner-set/demo.jpg"
+  },
+  "date": "2020-01-01",
+  "client": "COVERGIRL"
+}

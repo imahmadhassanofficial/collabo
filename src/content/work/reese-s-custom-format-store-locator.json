@@ -1,0 +1,32 @@
+{
+  "title": "Reese's – Custom Format - Store Locator",
+  "client": "Reese's",
+  "summary": "Store Locator HTML5 ad for Reese's, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Store Locator"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/reese-s-custom-format-store-locator/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.viantsuite.com/servlet/testing?id=338&name=Reeses+Custom+Format+-+Newark",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

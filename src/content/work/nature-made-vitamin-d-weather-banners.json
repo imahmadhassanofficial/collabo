@@ -1,0 +1,39 @@
+{
+  "title": "Nature Made – Vitamin D Weather Banners",
+  "summary": "Weather-triggered Vitamin D creative.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [
+    "Health & Wellness"
+  ],
+  "features": [
+    "Weather Trigger"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "728x90",
+    "160x600",
+    "320x50",
+    "720x1280"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/nature-made-vitamin-d-weather-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/nature-made-vitamin-d-weather-banners/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Nature Made"
+}

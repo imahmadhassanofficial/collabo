@@ -1,0 +1,35 @@
+{
+  "title": "Total Mechanical Systems – Display Banners – initial – Electrical",
+  "client": "Total Mechanical Systems (APEX Service Partners)",
+  "summary": "Display HTML5 ad for Total Mechanical Systems (APEX Service Partners), built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Display Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Home Services"
+  ],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "Multiple sizes"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/total-mechanical-systems-display-banners-initial-electrical/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/TotalMechanicalSystems/Electrical/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2026-01-01"
+}

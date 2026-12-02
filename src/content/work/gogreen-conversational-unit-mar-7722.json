@@ -1,0 +1,32 @@
+{
+  "title": "GoGreen – Conversational Unit (MAR-7722)",
+  "client": "GoGreen",
+  "summary": "Conversational HTML5 ad for GoGreen, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Desktop"
+  ],
+  "industry": [],
+  "features": [
+    "Conversational"
+  ],
+  "technology": [
+    "HTML5",
+    "Celtra"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/gogreen-conversational-unit-mar-7722/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://digital-remedy.celtra.com/shareablePreview/w2qoj1",
+    "frame": "device"
+  },
+  "date": "2020-01-01"
+}

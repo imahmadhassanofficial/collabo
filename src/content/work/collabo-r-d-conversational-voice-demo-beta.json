@@ -1,0 +1,30 @@
+{
+  "title": "Collabo R&D – Conversational / voice demo (beta)",
+  "client": "Collabo R&D",
+  "summary": "Voice HTML5 ad for Collabo R&D, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Interactive Ads"
+  ],
+  "platform": [],
+  "industry": [],
+  "features": [
+    "Voice"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/collabo-r-d-conversational-voice-demo-beta/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://conversational-marketing-demo.web.app/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

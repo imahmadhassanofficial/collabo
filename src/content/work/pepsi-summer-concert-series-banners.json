@@ -1,0 +1,37 @@
+{
+  "title": "Pepsi – Summer Concert Series Banners",
+  "summary": "Summer concert series display banners.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Food & Beverage"
+  ],
+  "features": [
+    "Banner Set"
+  ],
+  "technology": [
+    "PNG"
+  ],
+  "adSize": [
+    "160x600",
+    "300x250",
+    "320x50",
+    "728x90"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/pepsi-summer-concert-series-banners/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/pepsi-summer-concert-series-banners/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Pepsi"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Floor & Decor – High Impact Overlay + Endslate (shoppable template)",
+  "client": "Floor & Decor",
+  "summary": "Overlay + Endcard HTML5 video ad for Floor & Decor, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop"
+  ],
+  "industry": [
+    "Retail"
+  ],
+  "features": [
+    "Overlay",
+    "Endcard",
+    "Shoppable"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/floor-decor-high-impact-overlay-endslate-shoppable-template/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://clients.collabollc.com/FloorDecor/HighImpact_OverlayEndslate/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2020-01-01"
+}

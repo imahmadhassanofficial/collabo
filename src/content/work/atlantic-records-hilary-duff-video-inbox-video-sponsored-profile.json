@@ -1,0 +1,33 @@
+{
+  "title": "Atlantic Records – Hilary Duff: Video Inbox + Video Sponsored Profile",
+  "client": "Atlantic Records",
+  "summary": "Sponsored Profile VAST 4 video ad for Atlantic Records, built by Collabo.",
+  "device": "Mobile",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "In-App"
+  ],
+  "industry": [
+    "Entertainment"
+  ],
+  "features": [
+    "Sponsored Profile"
+  ],
+  "technology": [
+    "VAST 4",
+    "MP4"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/atlantic-records-hilary-duff-video-inbox-video-sponsored-profile/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1395&auth=6408ec5b259ba720df0a8ae183b47951",
+    "frame": "device"
+  },
+  "date": "2026-01-01"
+}

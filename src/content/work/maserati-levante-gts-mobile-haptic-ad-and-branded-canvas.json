@@ -1,0 +1,31 @@
+{
+  "title": "Maserati – Levante GTS – Mobile Haptic Ad and Branded Canvas",
+  "summary": "Video ad for Maserati, built by Collabo.",
+  "device": "CTV",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "CTV",
+    "OTT"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/maserati-levante-gts-mobile-haptic-ad-and-branded-canvas/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://demo.collabollc.com/Lexus/Update/",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2025-01-01",
+  "client": "Maserati"
+}

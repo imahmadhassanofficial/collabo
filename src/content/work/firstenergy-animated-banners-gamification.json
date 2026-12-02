@@ -1,0 +1,42 @@
+{
+  "title": "FirstEnergy – Animated Banners + Gamification",
+  "summary": "Animated banner set and mini-gamification overlay.",
+  "device": "Desktop",
+  "adType": [
+    "Gamified Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Utilities & Energy"
+  ],
+  "features": [
+    "Game",
+    "Animated"
+  ],
+  "technology": [
+    "HTML5",
+    "VPAID"
+  ],
+  "adSize": [
+    "300x250",
+    "728x90",
+    "160x600",
+    "300x600",
+    "320x480"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/firstenergy-animated-banners-gamification/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "html5",
+    "src": "/work/firstenergy-animated-banners-gamification/demo/jaco_feoh17_300x600.html",
+    "width": 300,
+    "height": 600
+  },
+  "date": "2018-01-01",
+  "client": "FirstEnergy"
+}

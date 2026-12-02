@@ -1,0 +1,34 @@
+{
+  "title": "Marriage Enrichment Ministry – Video Overlay",
+  "summary": "Overlay mocks (A/B) for an in-stream video campaign.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "CTV"
+  ],
+  "industry": [
+    "Non-profit"
+  ],
+  "features": [
+    "Overlay"
+  ],
+  "technology": [
+    "VPAID"
+  ],
+  "adSize": [
+    "800x450"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/marriage-enrichment-ministry-video-overlay/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/marriage-enrichment-ministry-video-overlay/demo.jpg"
+  },
+  "date": "2018-01-01",
+  "client": "Marriage Enrichment Ministry"
+}

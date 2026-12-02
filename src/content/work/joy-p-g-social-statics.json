@@ -1,0 +1,34 @@
+{
+  "title": "Joy (P&G) – Social Statics",
+  "summary": "Facebook 1080x1080 statics for Joy razors.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Social"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Social"
+  ],
+  "technology": [
+    "JPG"
+  ],
+  "adSize": [
+    "1080x1080",
+    "300x600"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/joy-p-g-social-statics/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "image",
+    "src": "/work/joy-p-g-social-statics/demo.jpg"
+  },
+  "date": "2019-01-01",
+  "client": "Joy (P&G)"
+}

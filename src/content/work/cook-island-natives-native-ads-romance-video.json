@@ -1,0 +1,39 @@
+{
+  "title": "Cook Island Natives – Native Ads + Romance Video",
+  "summary": "Native banners and a 15s romance video for Cook Islands tourism.",
+  "device": "Mobile",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Mobile Web",
+    "Social"
+  ],
+  "industry": [
+    "Travel & Tourism"
+  ],
+  "features": [
+    "Native"
+  ],
+  "technology": [
+    "JPG",
+    "MP4"
+  ],
+  "adSize": [
+    "1200x627",
+    "1050x1050"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/cook-island-natives-native-ads-romance-video/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "video",
+    "src": "/work/cook-island-natives-native-ads-romance-video/demo.mp4",
+    "poster": "/work/cook-island-natives-native-ads-romance-video/poster.jpg",
+    "audio": true,
+    "frame": "device"
+  },
+  "date": "2019-01-01",
+  "client": "Cook Islands Tourism"
+}

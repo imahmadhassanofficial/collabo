@@ -1,0 +1,33 @@
+{
+  "title": "Collabo – Exclusive – Vertical Video Enhanced – for Hyundai for Oculu Gallery Demo",
+  "summary": "Carousel video ad for Collabo, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [
+    "Carousel"
+  ],
+  "technology": [
+    "VAST/VPAID"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/collabo-exclusive-vertical-video-enhanced-for-hyundai-for-oculu-galler/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://sdk.collabollc.com/servlet/testing?id=295&name=Vertical+Video+Enhanced+-+Hyundai",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2021-01-01",
+  "client": "Collabo"
+}

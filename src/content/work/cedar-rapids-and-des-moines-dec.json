@@ -1,0 +1,31 @@
+{
+  "title": "Cedar Rapids and Des Moines DEC",
+  "summary": "Video ad for Cedar Rapids and Des Moines DEC, built by Collabo.",
+  "device": "Desktop",
+  "adType": [
+    "Video Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [],
+  "features": [],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [],
+  "tags": [],
+  "thumbnails": [
+    "/work/cedar-rapids-and-des-moines-dec/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "https://preview.adpiler.com/MPGYIJNJJW",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2019-01-01",
+  "client": "Cedar Rapids and Des Moines DEC"
+}

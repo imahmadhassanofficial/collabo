@@ -1,0 +1,42 @@
+{
+  "title": "COVERGIRL – Total Tease Banner Set",
+  "summary": "Total Tease mascara banners with versioned storyboards.",
+  "device": "Desktop",
+  "adType": [
+    "Rich Media Ads"
+  ],
+  "platform": [
+    "Desktop",
+    "Mobile Web"
+  ],
+  "industry": [
+    "Beauty"
+  ],
+  "features": [
+    "Storyboard"
+  ],
+  "technology": [
+    "HTML5"
+  ],
+  "adSize": [
+    "300x250",
+    "300x600",
+    "728x90",
+    "160x600",
+    "320x50",
+    "970x250"
+  ],
+  "tags": [],
+  "thumbnails": [
+    "/work/covergirl-total-tease-banner-set/thumb-1.jpg"
+  ],
+  "demo": {
+    "type": "url",
+    "src": "/work/covergirl-total-tease-banner-set/demo/index.html",
+    "frame": "browser",
+    "width": 1280,
+    "height": 808
+  },
+  "date": "2017-01-01",
+  "client": "COVERGIRL"
+}

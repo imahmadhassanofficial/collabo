@@ -3,11 +3,11 @@
 // Cards fall in one by one and stack in the middle while the page loads, then fall away and the loader slides up.
 // Settings: CARDS (images), colours in <style>, timings in the script.
 const CARDS = [
-  // Same demo cards as the home hero marquee (src/components/sections/home/Hero.astro)
-  { src: '/webflow/images/6a6520ef558f120d4036f2b8_pixelate-image-render-effect-1440x900.avif', title: 'Pixelate Image Render Effect' },
-  { src: '/webflow/images/6a6520ef558f120d4036f2b6_directional-list-hover-1440x900.avif', title: 'Directional List Hover' },
-  { src: '/webflow/images/6a6520ef558f120d4036f2ba_flick-cards-slider-1440x900.avif', title: 'Flick Cards Slider' },
-  { src: '/webflow/images/6a6520ef558f120d4036f2bc_face-follow-cursor-1440x900.avif', title: 'Face Follow Cursor (Mascot)' },
+  // Real Work demos (same 4 as the home hero cards in src/components/sections/home/Hero.astro)
+  { src: '/work/discover-newport-fall-swell/thumb-1.jpg', title: 'Discover Newport – Fall Swell' },
+  { src: '/work/florida-lottery-scratch-interstitial/thumb-1.jpg', title: 'Florida Lottery – Scratch-to-Reveal' },
+  { src: '/work/dmv-overlay-endcard/thumb-1.jpg', title: 'California DMV – Overlay + Endcard' },
+  { src: '/work/ctv-video-qr-code/thumb-1.jpg', title: 'CTV Video with Shoppable QR Code' },
 ];
 ---
 <div class="cl-loader" aria-hidden="true">

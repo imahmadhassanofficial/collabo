@@ -1,7 +1,7 @@
 {
   "title": "Madison and Main – VES Campaign – Accordion Unit",
   "summary": "Accordion ad for Madison and Main, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Interactive Ads"
   ],
@@ -24,11 +24,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/mzlba",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/8ca492f0/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "Madison and Main"
+  "client": "Madison and Main",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/mzlba"
 }

@@ -22,11 +22,9 @@
     "/work/snowmass-summer-tourism-15s/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=2221&name=2018+Snowmass+Tourism+Summer+PID+217358440+15s",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=2221&pid=0&test=true"
   },
-  "date": "2018-01-01"
+  "date": "2018-01-01",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=2221&name=2018+Snowmass+Tourism+Summer+PID+217358440+15s"
 }

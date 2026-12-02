@@ -22,12 +22,10 @@
     "/work/natrol-billboard/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=1194&name=Viant%3A+Cognium+Desktop+Retargeting+PID+207085931",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=1194&pid=0&test=true"
   },
   "date": "2025-01-01",
-  "client": "Natrol Billboard"
+  "client": "Natrol Billboard",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=1194&name=Viant%3A+Cognium+Desktop+Retargeting+PID+207085931"
 }

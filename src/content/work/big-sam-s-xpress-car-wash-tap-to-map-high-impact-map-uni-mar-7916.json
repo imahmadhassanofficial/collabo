@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/ukpmh",
+    "src": "https://preview-sandbox.celtra.com/preview/d83cc5b3/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "BIG"
+  "client": "BIG",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/ukpmh"
 }

@@ -20,12 +20,10 @@
     "/work/wyndham-hotels-2020/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=285&name=Collabo+-+Exclusive+-+Vertical+Video+Enhanced+-+Dynamic+Store",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 285
   },
   "date": "2025-01-01",
-  "client": "Wyndham Hotels 2020"
+  "client": "Wyndham Hotels 2020",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=285&name=Collabo+-+Exclusive+-+Vertical+Video+Enhanced+-+Dynamic+Store"
 }

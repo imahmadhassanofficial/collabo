@@ -26,10 +26,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/DigitalRemedy/APEX/CallTheBee/August2026/AugustPromos/Plumbing/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,320x50,300x50,300x250&c=200x250&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL0RpZ2l0YWxSZW1lZHkvQVBFWC9DYWxsVGhlQmVlL0F1Z3VzdDIwMjYvQXVndXN0UHJvbW9zL1BsdW1iaW5nLw",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://clients.collabollc.com/DigitalRemedy/APEX/CallTheBee/August2026/AugustPromos/Plumbing/"
 }

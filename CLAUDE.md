@@ -6,11 +6,13 @@ Astro 5 site (static pages + two Vercel API routes), rebuilt from the Webflow ex
 Read `src/content/work/README.md` first. In short:
 - One demo = one JSON file in `src/content/work/<slug>.json`. Schema: `src/content.config.ts` (the build fails on a wrong field).
 - Pick the demo format from what you're given:
-  - an ad tag (`<div class="celtra-ad-v3">…`, `<script src=…>`) → `"type": "tag"`, paste the tag into `"tag"`, set `width`/`height` from the ad size,
-    and put any platform preview link in `previewUrl`
+  - an ad tag (`<div class="celtra-ad-v3">…`, `<script src=…>`) → `"type": "tag"`, paste the tag into `"tag"`, set `width`/`height` from the ad size
   - a link to a hosted banner `…/index.html` → `"type": "html5"` with its size
   - a Collabo ad-server test link (`sdk.collabollc.com/servlet/testing?id=965…`) or a VAST tag → `"type": "vast"` with
-    `"mid": 965` (or `"src"`: the VAST tag URL); keep the test link as `previewUrl` and add a 16:9 `poster`
+    `"mid": 965` (or `"src"`: the VAST tag URL); add a 16:9 `poster`; a display ad
+    from that test page → `/showcase/ad.html?t=…` (see README 3b)
+  - a Digital Remedy / Marketron banner gallery or a Celtra share link → the clean `/showcase/banners.html` or Celtra
+    frame link from README 3b. Never put agency or ad-server pages on the site; keep the original link in `"sourceUrl"`
   - a link to any other whole demo page → `"type": "url"`, `"frame": "browser"`, `width`/`height` = the page's size
   - an MP4 → `"type": "video"`; a JPG/PNG → `"type": "image"` (put files in `public/work/<slug>/`)
 - Write `title` ("Brand – Format"), `summary` (1–2 lines), `description` (what it is and how to interact), and fill the filter

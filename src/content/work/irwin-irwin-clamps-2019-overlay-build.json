@@ -22,12 +22,11 @@
     "/work/irwin-irwin-clamps-2019-overlay-build/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=4427&name=%5BIrwin+-+Irwin+Clamps+2019+-+Overlay%5D+-+Demo",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=4427&pid=0&test=true",
+    "poster": "/work/irwin-irwin-clamps-2019-overlay-build/poster.jpg"
   },
   "date": "2019-01-01",
-  "client": "[Irwin"
+  "client": "[Irwin",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=4427&name=%5BIrwin+-+Irwin+Clamps+2019+-+Overlay%5D+-+Demo"
 }

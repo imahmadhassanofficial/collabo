@@ -22,7 +22,6 @@
     <div class="wk-m__bar">
       <div class="wk-m__ctrl"></div>
       <div class="wk-m__links">
-        <a class="wk-m__live" href="#" target="_blank" rel="noopener" hidden>Open original preview ↗</a>
         <a class="wk-m__full" href="/work">Full preview <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
@@ -94,9 +93,6 @@
   .wk-m__nav:disabled { opacity: .35; cursor: default; background: #fff; color: #1c3a60; }
   .wk-m__cta { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; text-decoration: none; white-space: nowrap; font: 400 16px/1 'Be Vietnam Pro', sans-serif; }
   .wk-m__cta { background: linear-gradient(90deg, #f78071, #f2a74b); color: #04091a; }
-  .wk-m__live { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 99px; border: 1.5px solid #1c3a60; color: #1c3a60; text-decoration: none; white-space: nowrap; font: 500 15px/1 'Be Vietnam Pro', sans-serif; }
-  .wk-m__live:hover { background: #1c3a60; color: #fff; }
-  .wk-m__live[hidden] { display: none; }
 
   @media (max-width: 899px) {
     .wk-modal { width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; }
@@ -148,9 +144,6 @@
     const d = it.demo;
     if (window.CollaboDemo) player = window.CollaboDemo.mount(stage, it, { controls: $('.wk-m__ctrl'), pad: 20, fullscreen: true });
     if (!d) { note.textContent = 'Live demo coming soon'; note.hidden = false; }
-    const live = $('.wk-m__live');
-    const orig = d && (d.previewUrl || (d.type === 'url' || d.type === 'html5' ? d.src : ''));
-    live.hidden = !orig; if (orig) live.href = orig;
     $('.wk-m__full').href = '/work/' + it.slug;
     const i = order.indexOf(it.slug);
     $('.wk-m__nav.is-prev').disabled = i <= 0;

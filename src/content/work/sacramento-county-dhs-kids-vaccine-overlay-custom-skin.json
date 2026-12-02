@@ -23,12 +23,11 @@
     "/work/sacramento-county-dhs-kids-vaccine-overlay-custom-skin/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=901&auth=6cc16c0f85c5c6c71b4c1283231d76f0",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 901,
+    "poster": "/work/sacramento-county-dhs-kids-vaccine-overlay-custom-skin/poster.jpg"
   },
   "date": "2022-01-01",
-  "client": "Sacramento County DHS"
+  "client": "Sacramento County DHS",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=901&auth=6cc16c0f85c5c6c71b4c1283231d76f0"
 }

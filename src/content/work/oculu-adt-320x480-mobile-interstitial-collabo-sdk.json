@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – ADT – 320x480 mobile interstitial – Collabo SDK",
-  "summary": "Interstitial ad for Oculu, built by Collabo.",
+  "title": "ADT – 320x480 mobile interstitial – Collabo SDK",
+  "summary": "Interstitial ad for ADT, built by Collabo.",
   "device": "Mobile",
   "adType": [
     "Rich Media Ads"
@@ -29,5 +29,5 @@
     "frame": "device"
   },
   "date": "2019-01-01",
-  "client": "Oculu"
+  "client": "ADT"
 }

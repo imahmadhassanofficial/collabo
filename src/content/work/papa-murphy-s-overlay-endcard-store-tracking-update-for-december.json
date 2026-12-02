@@ -23,12 +23,10 @@
     "/work/papa-murphy-s-overlay-endcard-store-tracking-update-for-december/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=861&auth=e1a2772c390779451a8a65feda21b237",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 861
   },
   "date": "2021-01-01",
-  "client": "Papa Murphy's Overlay & Endcard"
+  "client": "Papa Murphy's Overlay & Endcard",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=861&auth=e1a2772c390779451a8a65feda21b237"
 }

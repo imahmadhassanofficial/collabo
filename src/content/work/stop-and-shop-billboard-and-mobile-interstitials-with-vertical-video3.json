@@ -24,9 +24,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=195&name=Oculu+%5BVideo+-+Antelope+Valley%5D+BT+with+medical+condition%2FPPO+insurance+in+Custom+Zips++%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0xOTUmcGlkPTAmdGVzdD10cnVl",
     "frame": "device"
   },
   "date": "2019-01-01",
-  "client": "Stop and Shop"
+  "client": "Stop and Shop",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=195&name=Oculu+%5BVideo+-+Antelope+Valley%5D+BT+with+medical+condition%2FPPO+insurance+in+Custom+Zips++%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29"
 }

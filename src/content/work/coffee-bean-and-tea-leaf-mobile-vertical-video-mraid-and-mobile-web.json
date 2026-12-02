@@ -21,9 +21,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=848&auth=ab36cc6d4365e07b58a0a6f95f5fae35",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD04NDgmcGlkPTAmdGVzdD10cnVl",
     "frame": "device"
   },
   "date": "2022-01-01",
-  "client": "Coffee Bean and Tea Leaf"
+  "client": "Coffee Bean and Tea Leaf",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=848&auth=ab36cc6d4365e07b58a0a6f95f5fae35"
 }

@@ -23,11 +23,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=4184&name=P114TZH_WAL_WE_001_Content_VIANT+INC_NAT%7CDIS%7CCTN%7CMOB%7CBAN%7CMWAP%7CSTD%7CBAN%7CGM%7CEN1%7CCPM%7CPLCM%7CDCM%7C320X50%7CVPMD_Run+of+Network_Demo_F25-49_1+x+1_Standard_NV_NA",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9hZG1pbi52aWFudHN1aXRlLmNvbS9zZXJ2bGV0L3ZpZXcvYmFubmVyL2phdmFzY3JpcHQvbWVkaWE_bWlkPTQxODQmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2021-01-01",
-  "client": "Walgreen"
+  "client": "Walgreen",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=4184&name=P114TZH_WAL_WE_001_Content_VIANT+INC_NAT%7CDIS%7CCTN%7CMOB%7CBAN%7CMWAP%7CSTD%7CBAN%7CGM%7CEN1%7CCPM%7CPLCM%7CDCM%7C320X50%7CVPMD_Run+of+Network_Demo_F25-49_1+x+1_Standard_NV_NA"
 }

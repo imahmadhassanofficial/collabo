@@ -22,11 +22,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/preview/890630c5#",
+    "src": "https://preview-sandbox.celtra.com/preview/890630c5/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
-    "height": 808
+    "height": 720
   },
   "date": "2026-01-01",
-  "client": "Celtra Spot Nearby"
+  "client": "Celtra Spot Nearby",
+  "sourceUrl": "https://digital-remedy.celtra.com/preview/890630c5#"
 }

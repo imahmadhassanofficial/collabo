@@ -23,10 +23,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk2.collabollc.com/servlet/testing?id=1062&auth=60666f5ed35e4cc26e3ce23dbab9b446",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsyLmNvbGxhYm9sbGMuY29tL3NlcnZsZXQvdmlldy9iYW5uZXIvamF2YXNjcmlwdC9tZWRpYT9taWQ9MTA2MiZwaWQ9MCZ0ZXN0PXRydWU",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2025-01-01"
+  "date": "2025-01-01",
+  "sourceUrl": "https://sdk2.collabollc.com/servlet/testing?id=1062&auth=60666f5ed35e4cc26e3ce23dbab9b446"
 }

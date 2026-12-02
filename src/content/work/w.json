@@ -20,12 +20,11 @@
     "/work/w/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=164&name=Easier_Rocket_FEOH_T30_RCLM1000H",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 164,
+    "poster": "/work/w/poster.jpg"
   },
   "date": "2020-01-01",
-  "client": "W"
+  "client": "W",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=164&name=Easier_Rocket_FEOH_T30_RCLM1000H"
 }

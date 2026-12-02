@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/msu-move-your-way-all-versions-feedback/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MoveYourWay/preview/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvTW92ZVlvdXJXYXkvcHJldmlldy8",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "MSU"
+  "client": "MSU",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MoveYourWay/preview/"
 }

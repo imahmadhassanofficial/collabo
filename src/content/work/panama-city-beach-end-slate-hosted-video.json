@@ -24,11 +24,10 @@
     "/work/panama-city-beach-end-slate-hosted-video/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=278&name=Endslate+%7C+Hosted+Video+%7C+Training+Reference",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=278&pid=0&test=true",
+    "poster": "/work/panama-city-beach-end-slate-hosted-video/poster.jpg"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=278&name=Endslate+%7C+Hosted+Video+%7C+Training+Reference"
 }

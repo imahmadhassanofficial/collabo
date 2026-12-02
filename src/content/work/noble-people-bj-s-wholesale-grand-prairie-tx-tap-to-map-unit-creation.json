@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/k9ali1",
+    "src": "https://preview-sandbox.celtra.com/preview/9dc44c92/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Noble People"
+  "client": "Noble People",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/k9ali1"
 }

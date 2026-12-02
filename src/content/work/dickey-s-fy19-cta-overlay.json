@@ -22,12 +22,11 @@
     "/work/dickey-s-fy19-cta-overlay/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=3925&name=Dickey%27s+FY19+-+CTA+Overlay",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=3925&pid=0&test=true",
+    "poster": "/work/dickey-s-fy19-cta-overlay/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Dickey's FY19"
+  "client": "Dickey's FY19",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=3925&name=Dickey%27s+FY19+-+CTA+Overlay"
 }

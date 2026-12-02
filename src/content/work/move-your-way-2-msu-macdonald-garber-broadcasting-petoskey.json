@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/move-your-way-2-msu-macdonald-garber-broadcasting-petoskey/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MoveYourWay/2/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvTW92ZVlvdXJXYXkvMi8",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2024-01-01",
-  "client": "Move Your Way (2)"
+  "client": "Move Your Way (2)",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MoveYourWay/2/"
 }

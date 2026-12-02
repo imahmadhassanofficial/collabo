@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/kqy1s",
+    "src": "https://preview-sandbox.celtra.com/preview/88a5f2da/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Marketwake"
+  "client": "Marketwake",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/kqy1s"
 }

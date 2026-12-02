@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/construction-loans-citizens-national-bank-macdonald-garber-broadcastin/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/CitizensNationalBank/preview/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvQ2l0aXplbnNOYXRpb25hbEJhbmsvcHJldmlldy8",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2024-01-01",
-  "client": "Construction Loans"
+  "client": "Construction Loans",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/CitizensNationalBank/preview/"
 }

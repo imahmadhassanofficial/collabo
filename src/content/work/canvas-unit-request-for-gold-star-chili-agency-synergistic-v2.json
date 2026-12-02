@@ -22,10 +22,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/preview/e238803b",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/e238803b/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
-  "date": "2025-01-01"
+  "date": "2025-01-01",
+  "sourceUrl": "https://digital-remedy.celtra.com/preview/e238803b"
 }

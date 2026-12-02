@@ -1,7 +1,7 @@
 {
   "title": "MNI- Sunsweet Growers | Probiotic & Canister Q2 Campaign – DCo Creative Build",
   "summary": "Interactive ad for MNI- Sunsweet Growers, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Interactive Ads"
   ],
@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/xh90n1",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/ee987a2d/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2025-01-01",
-  "client": "MNI- Sunsweet Growers"
+  "client": "MNI- Sunsweet Growers",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/xh90n1"
 }

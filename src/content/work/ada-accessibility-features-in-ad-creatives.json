@@ -1,7 +1,7 @@
 {
   "title": "ADA Accessibility Features in Ad Creatives",
   "summary": "Video ad, built by Collabo.",
-  "device": "CTV",
+  "device": "Mobile",
   "adType": [
     "Video Ads"
   ],
@@ -22,10 +22,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/qefhg1",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/64153cc0/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/qefhg1"
 }

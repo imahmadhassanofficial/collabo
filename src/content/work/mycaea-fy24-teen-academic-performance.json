@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/mycaea-fy24-teen-academic-performance/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MYCAEA/TeenAcademicPerformance/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvTVlDQUVBL1RlZW5BY2FkZW1pY1BlcmZvcm1hbmNlLw",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "MYCAEA- FY24"
+  "client": "MYCAEA- FY24",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/MYCAEA/TeenAcademicPerformance/"
 }

@@ -16,14 +16,13 @@ One JSON file = one demo. The file name is its link: `florida-lottery-scratch-in
 
 ### 1. Ad tag (Celtra, Collabo ad server, any third-party tag)
 Paste the tag exactly as the platform gives it. It plays live on a sample website in a phone, tablet and desktop
-(the visitor can switch), like the platform's own preview. Add the platform's preview link for the "Open original preview" button.
+(the visitor can switch), like the platform's own preview.
 ```json
 "demo": {
   "type": "tag",
   "tag": "<div class=\"celtra-ad-v3\"> … </div>",
   "width": 300, "height": 600,
-  "devices": ["Mobile", "Tablet", "Desktop"],
-  "previewUrl": "https://digital-remedy.celtra.com/preview/…"
+  "devices": ["Mobile", "Tablet", "Desktop"]
 }
 ```
 Tip: in JSON, every `"` inside the tag must be written as `\"` (Claude does this for you).
@@ -40,16 +39,28 @@ Plays only the ad itself in a real VAST 4 / VPAID 2.0 JS video player (Google IM
 googleads.github.io/googleads-ima-html5/vsi). For our ad server you only need the media id (`mid`) — the tag is
 `https://sdk.collabollc.com/servlet/vast4/media?mid=<mid>`. For another ad server put its VAST tag URL in `src`.
 ```json
-"demo": { "type": "vast", "mid": 965, "poster": "/work/<slug>/poster.jpg", "previewUrl": "https://sdk.collabollc.com/servlet/testing?id=965&auth=…" }
+"demo": { "type": "vast", "mid": 965, "poster": "/work/<slug>/poster.jpg" }
 ```
-`poster` = the still shown before Play (a 16:9 frame of the ad). `previewUrl` = the ad-server test page, for the "Open original preview" button.
+`poster` = the still shown before Play (a 16:9 frame of the ad).
+Any other ad server: `"src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=1184&pid=0&test=true"`.
 
 ### 3b. Demo page (a whole page)
-For pages that already include their own layout or player, e.g. hosted interstitial demos or `sdk.collabollc.com/servlet/testing?id=…`.
 Shown live in a browser window (`"frame": "browser"`) or a device (`"frame": "device"`, uses the card's `device`).
 `width`/`height` = the page size it was built for.
+
+**Never link an agency or ad-server page directly** (Digital Remedy / Marketron galleries, Celtra share links,
+`sdk…/servlet/testing` pages): they show the agency's logo and tools. Use the clean versions instead:
+
+| Source | `src` to use |
+|---|---|
+| Banner gallery on clients.collabollc.com (folder with `banners/<size>/index.html`) | `/showcase/banners.html?z=<folder url, base64url-encoded>&p=160x600&l=728x90,320x50,300x50,300x250&c=200x250` (p = tall, l = wide/medium, c = extra) |
+| Celtra share link / preview | `https://preview-sandbox.celtra.com/preview/<creative id>/frame?rp.standalonePreview=1` (the id is in the preview link) |
+| Ad-server display ad (`servlet/testing?id=<mid>`) | `/showcase/ad.html?z=` + base64url of `https://sdk.collabollc.com/servlet/view/banner/javascript/media?mid=<mid>&pid=0&test=true` |
+| Ad-server video ad | use format 3 (`vast`) with the `mid` |
+
+(`z` keeps agency names out of the address bar; `?b=` / `?t=` with the plain URL also work.) Put the old link in `"sourceUrl"` (kept in the file for reference, never shown on the site).
 ```json
-"demo": { "type": "url", "src": "https://sdk.collabollc.com/servlet/testing?id=965&auth=…", "frame": "browser", "width": 1280, "height": 960 }
+"demo": { "type": "url", "src": "/showcase/banners.html?z=aHR0cHM6Ly9jbGllbnRz…&p=160x600&l=728x90,300x250", "frame": "browser", "width": 1280, "height": 808 }
 ```
 
 ### 4. Video (MP4)

@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/qbhzf",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/4d5943a0/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "Celtra"
+  "client": "Celtra",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/qbhzf"
 }

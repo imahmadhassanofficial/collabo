@@ -23,11 +23,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=1609&name=Rhode+Island+Tourism+970x250",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsudmlhbnRzdWl0ZS5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0xNjA5JnBpZD0wJnRlc3Q9dHJ1ZQ",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "Madison"
+  "client": "Madison",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=1609&name=Rhode+Island+Tourism+970x250"
 }

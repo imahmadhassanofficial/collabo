@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – ICAN – Closed Caption – NTL – VPAIDs – Spanish",
-  "summary": "Video ad for Oculu, built by Collabo.",
+  "title": "ICAN – Closed Caption – NTL – VPAIDs – Spanish",
+  "summary": "Video ad for ICAN, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -20,12 +20,11 @@
     "/work/oculu-ican-closed-caption-ntl-vpaids-spanish/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=72&name=ICAN-NTL-Desktop-Youth16-24-bilingual-Episode4-30sec-3%2F3-3%2F17",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 72,
+    "poster": "/work/oculu-ican-closed-caption-ntl-vpaids-spanish/poster.jpg"
   },
   "date": "2019-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=72&name=ICAN-NTL-Desktop-Youth16-24-bilingual-Episode4-30sec-3%2F3-3%2F17",
+  "client": "ICAN"
 }

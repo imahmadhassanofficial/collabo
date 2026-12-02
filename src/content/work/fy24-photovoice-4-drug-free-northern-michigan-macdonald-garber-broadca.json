@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/fy24-photovoice-4-drug-free-northern-michigan-macdonald-garber-broadca/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/DrugFreeNorthernMichigan/Photovoice4/v1/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvRHJ1Z0ZyZWVOb3J0aGVybk1pY2hpZ2FuL1Bob3Rvdm9pY2U0L3YxLw",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2024-01-01",
-  "client": "FY24 Photovoice (4)"
+  "client": "FY24 Photovoice (4)",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/DrugFreeNorthernMichigan/Photovoice4/v1/"
 }

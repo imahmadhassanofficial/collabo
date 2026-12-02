@@ -1,7 +1,7 @@
 {
   "title": "Tap to Map Build for VI & WinStar Casino Campaign",
   "summary": "Store Locator ad, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Interactive Ads"
   ],
@@ -24,10 +24,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/z5gij",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/bc3a490d/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
-  "date": "2025-01-01"
+  "date": "2025-01-01",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/z5gij"
 }

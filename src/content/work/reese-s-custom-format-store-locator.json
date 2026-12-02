@@ -22,11 +22,10 @@
     "/work/reese-s-custom-format-store-locator/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=338&name=Reeses+Custom+Format+-+Newark",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=338&pid=0&test=true",
+    "poster": "/work/reese-s-custom-format-store-locator/poster.jpg"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=338&name=Reeses+Custom+Format+-+Newark"
 }

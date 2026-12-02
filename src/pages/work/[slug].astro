@@ -23,7 +23,8 @@ export async function getStaticPaths() {
 const { item, next, nextNo } = Astro.props;
 const wfPage = '6a0aac72b53390297518fb4b';
 const d = item.demo;
-const original = d && (d.previewUrl || (d.type === 'url' || d.type === 'html5' ? d.src : ''));
+// Only our own clean demo pages open full screen. Agency / ad-server preview links are never shown to visitors.
+const original = d && (d.type === 'url' || d.type === 'html5') && d.src && d.src.startsWith('/') ? d.src : '';
 const specs = [
   ['Device', [item.device]],
   ['Ad Type', item.adType],
@@ -101,7 +102,6 @@ const schema = JSON.stringify({
         <p class="wd-card__eyebrow">Like what you see?</p>
         <p class="wd-card__title">Let's build an ad like this for your brand.</p>
         <a href="/contact" class="wd-btn is-primary">Start a Conversation</a>
-        {original && <a href={original} target="_blank" rel="noopener" class="wd-btn">Open original preview ↗</a>}
         <a href="/work" class="wd-btn is-ghost">← Back to all work</a>
       </aside>
     </div>

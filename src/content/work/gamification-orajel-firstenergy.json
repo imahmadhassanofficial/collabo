@@ -23,11 +23,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=160&name=First+Energy+Gamification+320x480",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0xNjAmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2021-01-01",
-  "client": "Gamification"
+  "client": "Gamification",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=160&name=First+Energy+Gamification+320x480"
 }

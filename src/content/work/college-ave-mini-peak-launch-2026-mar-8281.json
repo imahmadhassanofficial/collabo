@@ -1,7 +1,7 @@
 {
   "title": "College Ave – Mini Peak Launch 2026",
   "summary": "Rich Media ad for College Ave, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Rich Media Ads"
   ],
@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/z3w9q",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/608e3978/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "College Ave"
+  "client": "College Ave",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/z3w9q"
 }

@@ -27,9 +27,10 @@
     "/work/viiv-apretude-unbranded-vmrec-v-int-rv/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1503&auth=a0a817e057891cccf6ff8601bbdbd6ef&size=360x640",
-    "frame": "device"
+    "type": "vast",
+    "src": "https://sdk.collabollc.com/grindr/servlet/vast3/media?mid=1503&pid=0&test=true",
+    "poster": "/work/viiv-apretude-unbranded-vmrec-v-int-rv/poster.jpg"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1503&auth=a0a817e057891cccf6ff8601bbdbd6ef&size=360x640"
 }

@@ -20,10 +20,11 @@
     "/work/mobile-unit-walgreens-top-priority/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=20&name=California+Avocados",
-    "frame": "device"
+    "type": "vast",
+    "mid": 20,
+    "poster": "/work/mobile-unit-walgreens-top-priority/poster.jpg"
   },
   "date": "2025-01-01",
-  "client": "Mobile Unit"
+  "client": "Mobile Unit",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=20&name=California+Avocados"
 }

@@ -1,6 +1,6 @@
 {
-  "title": "Oculu Gallery – USMC",
-  "summary": "Carousel video ad for Oculu Gallery, built by Collabo.",
+  "title": "USMC – Gallery",
+  "summary": "Carousel video ad for USMC, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -29,5 +29,5 @@
     "height": 808
   },
   "date": "2019-01-01",
-  "client": "Oculu Gallery"
+  "client": "USMC"
 }

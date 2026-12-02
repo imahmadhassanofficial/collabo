@@ -28,9 +28,10 @@
     "/work/hulu-all-s-fair-s2-rewarded-video-v-int/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1541&auth=f6b265301eecc3c3cf78dea2cbcc9bd0&size=360x640",
-    "frame": "device"
+    "type": "vast",
+    "src": "https://sdk.collabollc.com/grindr/servlet/vast3/media?mid=1541&pid=0&test=true",
+    "poster": "/work/hulu-all-s-fair-s2-rewarded-video-v-int/poster.jpg"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1541&auth=f6b265301eecc3c3cf78dea2cbcc9bd0&size=360x640"
 }

@@ -22,11 +22,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/5c0a21",
+    "src": "https://preview-sandbox.celtra.com/preview/d95c9891/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "CNP"
+  "client": "CNP",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/5c0a21"
 }

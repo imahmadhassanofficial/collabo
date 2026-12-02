@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/7nvko",
+    "src": "https://preview-sandbox.celtra.com/preview/000b6d51/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Tap to Map- Postino Vernon Hills"
+  "client": "Tap to Map- Postino Vernon Hills",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/7nvko"
 }

@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – Self Empowered Minds – Overlay + Endslate",
-  "summary": "Overlay + Endcard video ad for Oculu, built by Collabo.",
+  "title": "Self Empowered Minds – Overlay + Endslate",
+  "summary": "Overlay + Endcard video ad for Self Empowered Minds, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -23,12 +23,10 @@
     "/work/oculu-self-empowered-minds-overlay-endslate/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=905&auth=11af781a7581605bf216661db724f5b4",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 905
   },
   "date": "2022-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=905&auth=11af781a7581605bf216661db724f5b4",
+  "client": "Self Empowered Minds"
 }

@@ -46,9 +46,9 @@
       "Mobile",
       "Tablet",
       "Desktop"
-    ],
-    "previewUrl": "https://digital-remedy.celtra.com/preview/3380884c#overrides.deviceInfo.deviceType=Phone&placementWidth=300&placementHeight=600"
+    ]
   },
   "date": "2025-10-01",
-  "draft": false
+  "draft": false,
+  "sourceUrl": "https://digital-remedy.celtra.com/preview/3380884c#overrides.deviceInfo.deviceType=Phone&placementWidth=300&placementHeight=600"
 }

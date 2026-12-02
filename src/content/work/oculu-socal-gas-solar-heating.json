@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – SoCal Gas – Solar Heating",
-  "summary": "Video ad for Oculu, built by Collabo.",
+  "title": "SoCal Gas – Solar Heating",
+  "summary": "Video ad for SoCalGas, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -21,11 +21,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=331&name=Oculu+-+SoCal+Gas+-+Solar+Heating+-+Mobile+interstitial+-+Washing+Machine",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0zMzEmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2021-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=331&name=Oculu+-+SoCal+Gas+-+Solar+Heating+-+Mobile+interstitial+-+Washing+Machine",
+  "client": "SoCalGas"
 }

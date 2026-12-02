@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/h5ckj",
+    "src": "https://preview-sandbox.celtra.com/preview/bb2d9fba/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "General Plumbing Supply"
+  "client": "General Plumbing Supply",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/h5ckj"
 }

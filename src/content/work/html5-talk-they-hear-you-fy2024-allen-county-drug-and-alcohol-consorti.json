@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/html5-talk-they-hear-you-fy2024-allen-county-drug-and-alcohol-consorti/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/TalkTheyHearYou/FY2024/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvVGFsa1RoZXlIZWFyWW91L0ZZMjAyNC8",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2024-01-01",
-  "client": "HTML5"
+  "client": "HTML5",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/TalkTheyHearYou/FY2024/"
 }

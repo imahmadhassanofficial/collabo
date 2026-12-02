@@ -25,11 +25,9 @@
     "/work/acura-ada-end-card-with-map-chicago/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=1184&name=CY18+ADA+Chicago+End+Card+with+Map+Feature",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=1184&pid=0&test=true"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=1184&name=CY18+ADA+Chicago+End+Card+with+Map+Feature"
 }

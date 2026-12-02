@@ -10,6 +10,7 @@ const work = defineCollection({
   // Not loaded: files starting with "_" (templates) and the old placeholder/sample entries listed in REMOVED.
   // Those files can be deleted from src/content/work/ (and public/work/samples/) — they're no longer used.
   loader: glob({ pattern: ['**/[^_]*.json', '!**/sample-*.json', ...REMOVED.map((f) => `!${f}`)], base: './src/content/work' }),
+  // Extra keys in a JSON file (e.g. "sourceUrl" = where the demo came from) are allowed and ignored by the site.
   schema: z.object({
     title: z.string(),                       // card + popup heading, e.g. "DMV – Overlay + Endcard"
     client: z.string().optional(),          // brand name shown in the popup
@@ -44,7 +45,7 @@ const work = defineCollection({
         frame: z.enum(['device', 'browser', 'none']).optional(), // url/video/image: device bezel (from "device"), browser window, or no frame
         poster: z.string().optional(),      // video poster image
         audio: z.boolean().default(false),  // video has sound → show the sound button
-        previewUrl: z.string().optional(),  // the platform's own preview link (e.g. Celtra) → "Open original preview" button
+        previewUrl: z.string().optional(),  // NOT shown on the site (agency/ad-server pages stay private). Kept for old entries only
       })
       .refine((d) => (d.type === 'tag' ? !!d.tag : d.type === 'vast' ? !!(d.src || d.mid) : !!d.src), { message: 'demo needs "tag" (type tag), "mid" or "src" (type vast), otherwise "src"' })
       .optional(),

@@ -30,8 +30,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/ulyo41",
+    "src": "https://preview-sandbox.celtra.com/preview/fbddf84c/frame?rp.standalonePreview=1",
     "frame": "device"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/ulyo41"
 }

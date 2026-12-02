@@ -14,18 +14,24 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "728x90",
+    "320x50",
+    "300x50",
+    "300x250"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/digiroi-direct-4-iphone-17s-promo-html5/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/DigiROI/CellularPlus/Q1-2026/4iPhone17sPromo/English/",
+    "src": "/showcase/banners.html?l=728x90,320x50,300x50,300x250&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL0RpZ2lST0kvQ2VsbHVsYXJQbHVzL1ExLTIwMjYvNGlQaG9uZTE3c1Byb21vL0VuZ2xpc2gv",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "DigiROI Direct"
+  "client": "DigiROI Direct",
+  "sourceUrl": "https://clients.collabollc.com/DigiROI/CellularPlus/Q1-2026/4iPhone17sPromo/English/"
 }

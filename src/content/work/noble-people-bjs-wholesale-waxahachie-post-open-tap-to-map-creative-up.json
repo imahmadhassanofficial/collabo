@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/yitsk",
+    "src": "https://preview-sandbox.celtra.com/preview/da580c18/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Noble People"
+  "client": "Noble People",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/yitsk"
 }

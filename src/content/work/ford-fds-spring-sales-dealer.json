@@ -16,11 +16,10 @@
     "/work/ford-fds-spring-sales-dealer/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=17&name=FDS+-+SpringSales+-+Cedar+Rapids+-+Wayne+Hall+C-J-D%2C+Inc.+-+DLR+CODE+63507",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 17,
+    "poster": "/work/ford-fds-spring-sales-dealer/poster.jpg"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=17&name=FDS+-+SpringSales+-+Cedar+Rapids+-+Wayne+Hall+C-J-D%2C+Inc.+-+DLR+CODE+63507"
 }

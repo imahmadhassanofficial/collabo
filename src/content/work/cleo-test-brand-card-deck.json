@@ -26,8 +26,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "http://digital-remedy.celtra.com/preview/a186888d",
+    "src": "http://preview-sandbox.celtra.com/preview/a186888d/frame?rp.standalonePreview=1",
     "frame": "device"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "http://digital-remedy.celtra.com/preview/a186888d"
 }

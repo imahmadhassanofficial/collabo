@@ -1,7 +1,7 @@
 {
   "title": "Marketwake – Machete – Tappable Video 1.30.26",
   "summary": "Video ad for Marketwake, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Video Ads"
   ],
@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/1os311",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/0cf6a687/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "Marketwake"
+  "client": "Marketwake",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/1os311"
 }

@@ -23,12 +23,11 @@
     "/work/overlay-store-locator-qdoba/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=3604&name=Denver_Viant_Video_Brand_CrossDeviceRetargetingOffCTVExposure_%3A15+PID+238795313",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=3604&pid=0&test=true",
+    "poster": "/work/overlay-store-locator-qdoba/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Overlay/Store Locator"
+  "client": "Overlay/Store Locator",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=3604&name=Denver_Viant_Video_Brand_CrossDeviceRetargetingOffCTVExposure_%3A15+PID+238795313"
 }

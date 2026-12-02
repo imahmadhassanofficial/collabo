@@ -41,9 +41,9 @@
   "demo": {
     "type": "vast",
     "mid": 965,
-    "previewUrl": "https://sdk.collabollc.com/servlet/testing?id=965&auth=a65002ef7120b651ff0de406acc2d8ed",
     "poster": "/work/dmv-overlay-endcard/poster.jpg"
   },
   "date": "2026-05-06",
-  "draft": false
+  "draft": false,
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=965&auth=a65002ef7120b651ff0de406acc2d8ed"
 }

@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/zqkx9",
+    "src": "https://preview-sandbox.celtra.com/preview/46dd976a/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "Roux Advertising"
+  "client": "Roux Advertising",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/zqkx9"
 }

@@ -1,7 +1,7 @@
 {
   "title": "College Ave Student Loans – Conversational Unit (x2)",
   "summary": "Interactive ad for College Ave Student Loans, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Interactive Ads"
   ],
@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/ep2hv",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/2fe3d030/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "College Ave Student Loans"
+  "client": "College Ave Student Loans",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/ep2hv"
 }

@@ -27,8 +27,9 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1480&auth=c3a5725ecb28023b40b6f5017214af6a",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vZ3JpbmRyL3NlcnZsZXQvdmlldy9iYW5uZXIvamF2YXNjcmlwdC9tZWRpYT9taWQ9MTQ4MCZwaWQ9MCZ0ZXN0PXRydWU",
     "frame": "device"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1480&auth=c3a5725ecb28023b40b6f5017214af6a"
 }

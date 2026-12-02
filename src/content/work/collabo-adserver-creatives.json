@@ -1,7 +1,7 @@
 {
   "title": "Collabo Adserver + Creatives",
   "summary": "Rich Media ad for Collabo Adserver + Creatives, built by Collabo.",
-  "device": "Desktop",
+  "device": "Mobile",
   "adType": [
     "Rich Media Ads"
   ],
@@ -22,11 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/u4lte1",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "src": "https://preview-sandbox.celtra.com/preview/e6978475/frame?rp.standalonePreview=1",
+    "frame": "device"
   },
   "date": "2025-01-01",
-  "client": "Collabo Adserver + Creatives"
+  "client": "Collabo Adserver + Creatives",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/u4lte1"
 }

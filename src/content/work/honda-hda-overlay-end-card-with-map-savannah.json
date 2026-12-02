@@ -26,11 +26,9 @@
     "/work/honda-hda-overlay-end-card-with-map-savannah/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=1053&name=CY18+HDA+Savannah+%28Honda%29+Overlay+%2B+End+Card+with+Map+Feature+HKAT7825000H",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://sdk.viantsuite.com/servlet/vast3/media?mid=1053&pid=0&test=true"
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=1053&name=CY18+HDA+Savannah+%28Honda%29+Overlay+%2B+End+Card+with+Map+Feature+HKAT7825000H"
 }

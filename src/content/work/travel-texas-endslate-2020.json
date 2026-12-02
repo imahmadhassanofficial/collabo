@@ -22,12 +22,11 @@
     "/work/travel-texas-endslate-2020/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=4523&auth=7ecf2902549a48f0cbaf89ffcdd405b4",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=4523&pid=0&test=true",
+    "poster": "/work/travel-texas-endslate-2020/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Travel Texas"
+  "client": "Travel Texas",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=4523&auth=7ecf2902549a48f0cbaf89ffcdd405b4"
 }

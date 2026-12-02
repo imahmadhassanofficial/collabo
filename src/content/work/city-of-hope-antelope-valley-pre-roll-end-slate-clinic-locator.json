@@ -26,10 +26,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=257&name=Oculu+%5BVideo+-+Antelope+Valley%5D+CT+Health+%26+Wellness%2FFamilly+Custom+Zips+%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29+6%2F21",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0yNTcmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=257&name=Oculu+%5BVideo+-+Antelope+Valley%5D+CT+Health+%26+Wellness%2FFamilly+Custom+Zips+%3A15+sec+Video+Pre-roll+with+custom+end+slate+%2B+Dynamic+Clinic+Locator+%28Find+Location%29+6%2F21"
 }

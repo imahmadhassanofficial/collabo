@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – SoCal Gas – RES EE Campaign",
-  "summary": "Video ad for Oculu, built by Collabo.",
+  "title": "SoCal Gas – RES EE Campaign",
+  "summary": "Video ad for SoCalGas, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -20,12 +20,11 @@
     "/work/oculu-socal-gas-res-ee-campaign/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=347&name=Oculu+-+SoCal+Gas+-+RES+EE+-+Overlay+%26+Endslate+ENG",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 347,
+    "poster": "/work/oculu-socal-gas-res-ee-campaign/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=347&name=Oculu+-+SoCal+Gas+-+RES+EE+-+Overlay+%26+Endslate+ENG",
+  "client": "SoCalGas"
 }

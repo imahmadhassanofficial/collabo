@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ad demo · Collabo</title>
+<!-- Clean showcase for one ad served from the Collabo / Viant ad server (no ad-server test page around it).
+     /showcase/ad.html?z=<base64url of the ad-server banner JS url (or ?t=<url>), e.g. https://sdk.collabollc.com/servlet/view/banner/javascript/media?mid=939&pid=0&test=true> -->
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:#f3f4f8;overflow:hidden}
+  #ad{display:inline-block;vertical-align:top;transform-origin:0 0}
+  #ad.boxed{position:absolute;box-shadow:0 10px 30px -18px rgba(4,9,26,.45)}
+  #replay{position:fixed;right:14px;bottom:14px;z-index:2147483647;width:40px;height:40px;border:0;border-radius:50%;background:#ed6673;color:#04091a;cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(237,102,115,.9)}
+  #replay:hover{background:#f98670}
+</style>
+</head>
+<body>
+<div id="ad">
+<script>
+// the ad server's test mode reports events to its test page; give it no-op hooks
+window.registerPreviewEvent = window.interceptPreviewEvent = window.previewEvent = function () {};
+(function () {
+  var q = new URLSearchParams(location.search), unz = function (s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; try { return atob(s); } catch (e) { return ''; } };
+  var t = q.get('z') ? unz(q.get('z')) : (q.get('t') || ''); // z = base64url of the tag URL
+  if (!/^https:\/\/[a-z0-9.-]+\.(collabollc|viantsuite)\.com\//.test(t)) return; // only our ad servers
+  t += (t.indexOf('?') < 0 ? '?' : '&') + 'resolution=' + innerWidth + 'x' + innerHeight + '&random=' + Math.floor(89999999 * Math.random() + 10000000) + '&millis=' + Date.now();
+  document.write('<scr' + 'ipt src="' + t.replace(/"/g, '&quot;') + '"></scr' + 'ipt>');
+})();
+</script>
+</div>
+<button id="replay" type="button" aria-label="Replay" title="Replay" onclick="location.reload()">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4.5h4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script>
+(function () {
+  // Fit the ad: big fixed-size creatives (e.g. 1080x1920 full-screen units) are scaled down to the window;
+  // 1x1 tags are takeovers that size themselves to the page.
+  var ad = document.getElementById('ad');
+  function size() {
+    var box = null;
+    for (var c = ad.firstElementChild; c; c = c.nextElementSibling) if (c.tagName !== 'SCRIPT') { box = c; break; }
+    if (!box) return;
+    var w = box.offsetWidth, h = box.offsetHeight;
+    if (w <= 2 && h <= 2) { ad.classList.remove('boxed'); ad.style.transform = ''; return; } // 1x1 = takeover, it places itself
+    var s = Math.min(1, (innerWidth - 24) / w, (innerHeight - 24) / h);
+    if (w >= innerWidth * 0.9 && h >= innerHeight * 0.9) s = Math.min(innerWidth / w, innerHeight / h);
+    ad.classList.add('boxed');
+    ad.style.transform = 'scale(' + s + ')';
+    ad.style.left = Math.round((innerWidth - w * s) / 2) + 'px';
+    ad.style.top = Math.round((innerHeight - h * s) / 2) + 'px';
+  }
+  addEventListener('load', size); addEventListener('resize', size); setTimeout(size, 1500);
+})();
+</script>
+</body>
+</html>

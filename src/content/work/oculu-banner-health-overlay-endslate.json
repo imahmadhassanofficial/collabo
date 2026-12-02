@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – Banner Health – Overlay + Endslate",
-  "summary": "Overlay + Endcard video ad for Oculu, built by Collabo.",
+  "title": "Banner Health – Overlay + Endslate",
+  "summary": "Overlay + Endcard video ad for Banner Health, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -23,12 +23,11 @@
     "/work/oculu-banner-health-overlay-endslate/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=304&name=Banner+Health+-+Overlay+%2B+Endslate",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 304,
+    "poster": "/work/oculu-banner-health-overlay-endslate/poster.jpg"
   },
   "date": "2019-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=304&name=Banner+Health+-+Overlay+%2B+Endslate",
+  "client": "Banner Health"
 }

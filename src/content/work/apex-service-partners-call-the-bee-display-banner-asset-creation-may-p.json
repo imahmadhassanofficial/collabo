@@ -22,11 +22,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/my69m1",
+    "src": "https://preview-sandbox.celtra.com/preview/c599c251/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "APEX Service Partners"
+  "client": "APEX Service Partners",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/my69m1"
 }

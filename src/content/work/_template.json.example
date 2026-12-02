@@ -17,8 +17,7 @@
     "tag": "<div class=\"celtra-ad-v3\"> …paste the full tag here… </div>",
     "width": 300,
     "height": 600,
-    "devices": ["Mobile", "Tablet", "Desktop"],
-    "previewUrl": "https://your-account.celtra.com/preview/xxxxxxxx"
+    "devices": ["Mobile", "Tablet", "Desktop"]
   },
   "date": "2026-11-20",
   "draft": true

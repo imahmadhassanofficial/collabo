@@ -25,9 +25,10 @@
     "/work/honeydew-rewarded-videos/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/grindr/servlet/testing?id=1580&auth=48a8754486cc2e9a75c3355d2cd9e99f&size=360x640",
-    "frame": "device"
+    "type": "vast",
+    "src": "https://sdk.collabollc.com/grindr/servlet/vast3/media?mid=1580&pid=0&test=true",
+    "poster": "/work/honeydew-rewarded-videos/poster.jpg"
   },
-  "date": "2026-01-01"
+  "date": "2026-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1580&auth=48a8754486cc2e9a75c3355d2cd9e99f&size=360x640"
 }

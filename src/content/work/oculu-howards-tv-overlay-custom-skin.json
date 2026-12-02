@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – howards tv – overlay + custom skin",
-  "summary": "Overlay + Takeover video ad for Oculu, built by Collabo.",
+  "title": "howards tv – overlay + custom skin",
+  "summary": "Overlay + Takeover video ad for Howard's TV, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -23,12 +23,11 @@
     "/work/oculu-howards-tv-overlay-custom-skin/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=499&auth=4d3b73e019ad9ed0b32294ec6dfd478f",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 499,
+    "poster": "/work/oculu-howards-tv-overlay-custom-skin/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=499&auth=4d3b73e019ad9ed0b32294ec6dfd478f",
+  "client": "Howard's TV"
 }

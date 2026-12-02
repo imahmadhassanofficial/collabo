@@ -14,18 +14,25 @@
   "technology": [
     "HTML5"
   ],
-  "adSize": [],
+  "adSize": [
+    "160x600",
+    "728x90",
+    "300x250",
+    "320x50",
+    "300x50"
+  ],
   "tags": [],
   "thumbnails": [
     "/work/star-country-spring-2024-win-cash-macdonald-garber-broadcasting-petosk/thumb-1.jpg"
   ],
   "demo": {
     "type": "url",
-    "src": "https://clients.collabollc.com/Marketron/GarberBroadcasting/StarCountry/wincash/preview/",
+    "src": "/showcase/banners.html?p=160x600&l=728x90,300x250,320x50,300x50&z=aHR0cHM6Ly9jbGllbnRzLmNvbGxhYm9sbGMuY29tL01hcmtldHJvbi9HYXJiZXJCcm9hZGNhc3RpbmcvU3RhckNvdW50cnkvd2luY2FzaC9wcmV2aWV3Lw",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2024-01-01",
-  "client": "STAR Country Spring 2024 Win Cash"
+  "client": "STAR Country Spring 2024 Win Cash",
+  "sourceUrl": "https://clients.collabollc.com/Marketron/GarberBroadcasting/StarCountry/wincash/preview/"
 }

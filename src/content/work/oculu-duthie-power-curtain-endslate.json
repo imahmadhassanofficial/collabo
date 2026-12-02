@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – Duthie Power – Curtain + Endslate",
-  "summary": "Endcard video ad for Oculu, built by Collabo.",
+  "title": "Duthie Power – Curtain + Endslate",
+  "summary": "Endcard video ad for Duthie Power, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -22,12 +22,11 @@
     "/work/oculu-duthie-power-curtain-endslate/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=465&name=Oculu+-+Duthie+Power+-+Curtain+%2B+Endslate",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 465,
+    "poster": "/work/oculu-duthie-power-curtain-endslate/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=465&name=Oculu+-+Duthie+Power+-+Curtain+%2B+Endslate",
+  "client": "Duthie Power"
 }

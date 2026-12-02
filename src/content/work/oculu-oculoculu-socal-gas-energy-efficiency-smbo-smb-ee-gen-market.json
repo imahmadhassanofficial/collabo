@@ -1,6 +1,6 @@
 {
-  "title": "Oculu OculOculu – Socal Gas – Energy Efficiency – SMBO/SMB EE (Gen Market)",
-  "summary": "Video ad for Oculu OculOculu, built by Collabo.",
+  "title": "Socal Gas – Energy Efficiency – SMBO/SMB EE (Gen Market)",
+  "summary": "Video ad for SoCalGas, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -20,12 +20,11 @@
     "/work/oculu-oculoculu-socal-gas-energy-efficiency-smbo-smb-ee-gen-market/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=296&name=Socal+Gas+-+Energy+Efficiency+-+Overlay+%26+Endslate+-+DryClean+-+Demo",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 296,
+    "poster": "/work/oculu-oculoculu-socal-gas-energy-efficiency-smbo-smb-ee-gen-market/poster.jpg"
   },
   "date": "2021-01-01",
-  "client": "Oculu OculOculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=296&name=Socal+Gas+-+Energy+Efficiency+-+Overlay+%26+Endslate+-+DryClean+-+Demo",
+  "client": "SoCalGas"
 }

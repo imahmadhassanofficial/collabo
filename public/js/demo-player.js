@@ -225,7 +225,7 @@
     function fail(e) {
       clearInterval(tick);
       console.warn('VAST demo', e && e.getError ? e.getError().toString() : e);
-      show('This ad could not play here.' + (d.previewUrl ? ' Use “Open original preview”.' : ''), true);
+      show('This ad could not play here. Press replay to try again.', true);
     }
     function play() {
       cover.hidden = true;
@@ -371,7 +371,7 @@
         var u = document.createElement('iframe');
         u.title = item.title + ' demo'; u.src = d.src; u.setAttribute('allow', 'autoplay; fullscreen; clipboard-write');
         scr.appendChild(u); loading(u, 300);
-        if (frameKind === 'Desktop') { try { dev.setAttribute('data-url', new URL(d.src, location.href).host); } catch (e) {} }
+        if (frameKind === 'Desktop') dev.setAttribute('data-url', 'collabollc.com/work'); // never show the agency / ad-server host
       } else if (type === 'vast') {
         frameKind = d.frame === 'device' ? (item.device === 'CTV' ? 'CTV' : item.device || 'Desktop') : 'None';
         vw = d.width || 1280; vh = d.height || 720;

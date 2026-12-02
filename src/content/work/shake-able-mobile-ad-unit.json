@@ -22,9 +22,10 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/sfmsf1",
+    "src": "https://preview-sandbox.celtra.com/preview/305b1ee9/frame?rp.standalonePreview=1",
     "frame": "device"
   },
   "date": "2026-01-01",
-  "client": "Shake-able Mobile Ad Unit"
+  "client": "Shake-able Mobile Ad Unit",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/sfmsf1"
 }

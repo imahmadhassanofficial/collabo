@@ -22,11 +22,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/ulgyx",
+    "src": "https://preview-sandbox.celtra.com/preview/2ef3a66b/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Jinx"
+  "client": "Jinx",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/ulgyx"
 }

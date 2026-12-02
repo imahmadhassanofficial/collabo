@@ -22,9 +22,9 @@
     "/work/bayer-3-in-1-weed-feed-mobile/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=28&name=3-In-1+Weed+%26+Feed+Mobile",
-    "frame": "device"
+    "type": "vast",
+    "mid": 28
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=28&name=3-In-1+Weed+%26+Feed+Mobile"
 }

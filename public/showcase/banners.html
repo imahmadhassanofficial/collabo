@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Banner set · Collabo</title>
+<!-- Clean showcase for an HTML5 banner set (no agency header).
+     /showcase/banners.html?z=<base64url of the folder that holds banners/<size>/index.html> (or ?b=<folder>)&p=160x600&l=728x90,300x250&c=200x250
+     p = tall sizes (left column), l = wide/medium sizes (middle), c = extra sizes (right column) -->
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:#f3f4f8;font:500 12px/1 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:#677b94;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  #fit{transform-origin:center center}
+  #set{display:flex;gap:32px;align-items:flex-start;padding:36px}
+  .col{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+  .mid{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;max-width:760px}
+  .mid .ad.w{flex-basis:100%}
+  .ad{display:flex;flex-direction:column;gap:8px}
+  .ad span{letter-spacing:.06em}
+  .ad iframe{display:block;border:0;background:#fff;box-shadow:0 10px 30px -18px rgba(4,9,26,.45)}
+  #replay{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border:0;border-radius:50%;background:#ed6673;color:#04091a;cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(237,102,115,.9);transition:background-color .2s,transform .2s}
+  #replay:hover{background:#f98670;transform:rotate(-30deg)}
+  #replay:focus-visible{outline:2px solid #26aeee;outline-offset:3px}
+</style>
+</head>
+<body>
+<div id="fit"><div id="set"></div></div>
+<button id="replay" type="button" aria-label="Replay all banners" title="Replay">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4.5h4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var unz = function (s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; try { return atob(s); } catch (e) { return ''; } };
+  var base = q.get('z') ? unz(q.get('z')) : (q.get('b') || ''); // z = base64url of the folder (keeps agency names out of the address bar)
+  if (base && base.slice(-1) !== '/') base += '/';
+  var list = function (k) { return (q.get(k) || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean); };
+  var dims = function (s) { var p = s.split('x'); return [parseInt(p[0], 10) || 300, parseInt(p[1], 10) || 250]; };
+  var label = function (s) { var d = dims(s); return d[0] + ' × ' + d[1]; };
+  var set = document.getElementById('set');
+  function ad(size) {
+    var d = dims(size), el = document.createElement('div');
+    el.className = 'ad' + (d[0] >= 600 ? ' w' : '');
+    el.innerHTML = '<span>' + label(size) + '</span>';
+    var f = document.createElement('iframe');
+    f.src = base + 'banners/' + encodeURIComponent(size) + '/index.html';
+    f.width = d[0]; f.height = d[1]; f.style.width = d[0] + 'px'; f.style.height = d[1] + 'px';
+    f.setAttribute('scrolling', 'no'); f.setAttribute('allow', 'autoplay'); f.title = label(size) + ' banner';
+    el.appendChild(f); return el;
+  }
+  function col(sizes, cls) {
+    if (!sizes.length) return;
+    var c = document.createElement('div'); c.className = cls;
+    sizes.forEach(function (s) { c.appendChild(ad(s)); }); set.appendChild(c);
+  }
+  col(list('p'), 'col'); col(list('l'), 'mid'); col(list('c'), 'col');
+
+  // scale the whole set down when the window is smaller than the set
+  var fit = document.getElementById('fit');
+  function size() {
+    fit.style.transform = 'none';
+    var w = set.offsetWidth, h = set.offsetHeight;
+    var s = Math.min(1, innerWidth / w, innerHeight / h);
+    fit.style.transform = 'scale(' + s + ')';
+  }
+  addEventListener('resize', size); size();
+
+  document.getElementById('replay').addEventListener('click', function () {
+    document.querySelectorAll('iframe').forEach(function (f) { var u = f.src; f.src = 'about:blank'; setTimeout(function () { f.src = u; }, 60); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – DMV – Overlay + Endcard",
-  "summary": "Overlay + Endcard video ad for Oculu, built by Collabo.",
+  "title": "DMV – Overlay + Endcard",
+  "summary": "Overlay + Endcard video ad for California DMV, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -23,12 +23,11 @@
     "/work/oculu-dmv-overlay-endcard/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=913&auth=aa09e9720cfbb9968388deccd7361602",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 913,
+    "poster": "/work/oculu-dmv-overlay-endcard/poster.jpg"
   },
   "date": "2023-01-01",
-  "client": "Oculu"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=913&auth=aa09e9720cfbb9968388deccd7361602",
+  "client": "California DMV"
 }

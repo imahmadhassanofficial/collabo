@@ -20,12 +20,11 @@
     "/work/fds-st-louis-pre-roll-november-and-december/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=3006&name=FDS+-+Ram+-+St+Louis+-+WEIR+CHRYSLER+DODGE+JEEP+RAM+-+DLR+CODE+26954+9%2F17",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "src": "https://admin.viantsuite.com/servlet/vast3/media?mid=3006&pid=0&test=true",
+    "poster": "/work/fds-st-louis-pre-roll-november-and-december/poster.jpg"
   },
   "date": "2019-01-01",
-  "client": "FDS"
+  "client": "FDS",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=3006&name=FDS+-+Ram+-+St+Louis+-+WEIR+CHRYSLER+DODGE+JEEP+RAM+-+DLR+CODE+26954+9%2F17"
 }

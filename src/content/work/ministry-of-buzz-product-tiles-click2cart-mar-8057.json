@@ -30,10 +30,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/ch49h",
+    "src": "https://preview-sandbox.celtra.com/preview/e4f6451b/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/ch49h"
 }

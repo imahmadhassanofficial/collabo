@@ -21,11 +21,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=2929&name=Madison+-+Cross-Device_Display_Leisure+Travelers+%28BlueKai%29+-+PID+226297946",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9hZG1pbi52aWFudHN1aXRlLmNvbS9zZXJ2bGV0L3ZpZXcvYmFubmVyL2phdmFzY3JpcHQvbWVkaWE_bWlkPTI5MjkmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2025-01-01",
-  "client": "2019 Madison CVB High Impact Unit"
+  "client": "2019 Madison CVB High Impact Unit",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=2929&name=Madison+-+Cross-Device_Display_Leisure+Travelers+%28BlueKai%29+-+PID+226297946"
 }

@@ -24,11 +24,12 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://digital-remedy.celtra.com/shareablePreview/p2l6g",
+    "src": "https://preview-sandbox.celtra.com/preview/dca7d368/frame?rp.standalonePreview=1",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
   "date": "2026-01-01",
-  "client": "Tap to Map- Postino Westlake"
+  "client": "Tap to Map- Postino Westlake",
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/p2l6g"
 }

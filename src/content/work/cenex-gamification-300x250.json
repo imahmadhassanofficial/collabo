@@ -25,10 +25,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://admin.viantsuite.com/servlet/testing?id=3597&name=Cenex+Gamification+300x250",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9hZG1pbi52aWFudHN1aXRlLmNvbS9zZXJ2bGV0L3ZpZXcvYmFubmVyL2phdmFzY3JpcHQvbWVkaWE_bWlkPTM1OTcmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://admin.viantsuite.com/servlet/testing?id=3597&name=Cenex+Gamification+300x250"
 }

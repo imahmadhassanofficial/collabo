@@ -27,10 +27,11 @@
   ],
   "demo": {
     "type": "url",
-    "src": "https://sdk.viantsuite.com/servlet/testing?id=213&name=Daikin+Webcapture+160x600+Top",
+    "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsudmlhbnRzdWl0ZS5jb20vc2VydmxldC92aWV3L2Jhbm5lci9qYXZhc2NyaXB0L21lZGlhP21pZD0yMTMmcGlkPTAmdGVzdD10cnVl",
     "frame": "browser",
     "width": 1280,
     "height": 808
   },
-  "date": "2020-01-01"
+  "date": "2020-01-01",
+  "sourceUrl": "https://sdk.viantsuite.com/servlet/testing?id=213&name=Daikin+Webcapture+160x600+Top"
 }

@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – CityOfHope – RFP – Overlay and Mobile Interstitial POST Gallery",
-  "summary": "Interstitial + Overlay video ad for [Oculu, built by Collabo.",
+  "title": "CityOfHope – RFP – Overlay and Mobile Interstitial POST Gallery",
+  "summary": "Interstitial + Overlay video ad for City of Hope, built by Collabo.",
   "device": "Mobile",
   "adType": [
     "Video Ads"
@@ -24,10 +24,11 @@
     "/work/oculu-cityofhope-rfp-overlay-and-mobile-interstitial-post-gallery/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=223&name=CityOfHope+-+Hispanic+RFP+-+Overlay%2BEndslate",
-    "frame": "device"
+    "type": "vast",
+    "mid": 223,
+    "poster": "/work/oculu-cityofhope-rfp-overlay-and-mobile-interstitial-post-gallery/poster.jpg"
   },
   "date": "2019-01-01",
-  "client": "[Oculu"
+  "client": "City of Hope",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=223&name=CityOfHope+-+Hispanic+RFP+-+Overlay%2BEndslate"
 }

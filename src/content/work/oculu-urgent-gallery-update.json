@@ -1,6 +1,6 @@
 {
-  "title": "Oculu – Gallery Update",
-  "summary": "Carousel video ad for Oculu, built by Collabo.",
+  "title": "Gallery Update",
+  "summary": "Carousel video ad, built by Collabo.",
   "device": "Desktop",
   "adType": [
     "Video Ads"
@@ -28,6 +28,5 @@
     "width": 1280,
     "height": 808
   },
-  "date": "2019-01-01",
-  "client": "Oculu"
+  "date": "2019-01-01"
 }

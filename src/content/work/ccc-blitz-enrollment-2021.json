@@ -20,12 +20,11 @@
     "/work/ccc-blitz-enrollment-2021/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "https://sdk.collabollc.com/servlet/testing?id=812&auth=df66b3d0e067cd52a7b3c0d8b5c3c0ec",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "vast",
+    "mid": 812,
+    "poster": "/work/ccc-blitz-enrollment-2021/poster.jpg"
   },
   "date": "2022-01-01",
-  "client": "CCC Blitz Enrollment 2021"
+  "client": "CCC Blitz Enrollment 2021",
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=812&auth=df66b3d0e067cd52a7b3c0d8b5c3c0ec"
 }

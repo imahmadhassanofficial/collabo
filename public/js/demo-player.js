@@ -207,6 +207,11 @@
   }
   function vastPlayer(d, item) {
     var box = document.createElement('div'); box.className = 'cd-ima';
+    ['https://sdk.collabollc.com', 'https://videos.advertserve.com', 'https://imasdk.googleapis.com'].forEach(function (h) {
+      if (document.querySelector('link[rel=preconnect][href="' + h + '"]')) return;
+      var l = document.createElement('link'); l.rel = 'preconnect'; l.href = h; l.crossOrigin = ''; document.head.appendChild(l);
+    });
+    loadIma().catch(function () {}); // load the IMA SDK before the visitor presses play
     var poster = d.poster || (item.thumbnails && item.thumbnails[0]) || '';
     box.innerHTML = '<video playsinline muted preload="none"></video><div class="cd-ima__ads"></div><div class="cd-ima__bar"><i></i></div>' +
       '<button type="button" class="cd-ima__cover"' + (poster ? ' style="background-image:url(' + esc(poster) + ')"' : '') + '>' +
@@ -221,13 +226,19 @@
       cover.innerHTML = (again ? '<span class="cd-ima__play"><svg width="40" height="40" viewBox="0 0 16 16" fill="none"><path d="M2.5 8a5.5 5.5 0 1 0 1.7-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M2 1.8v3.4h3.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' : '') +
         '<span class="cd-ima__msg">' + msg + '</span>';
     }
-    function finish() { clearInterval(tick); bar.style.width = '0'; show('That was the full ad. Play it again?', true); }
+    function finish() { clearInterval(tick); clearTimeout(watch); bar.style.width = '0'; show('That was the full ad. Play it again?', true); }
+    var tries = 0, watch = 0, started = false;
     function fail(e) {
-      clearInterval(tick);
-      console.warn('VAST demo', e && e.getError ? e.getError().toString() : e);
+      clearInterval(tick); clearTimeout(watch);
+      var err = e && e.getError ? e.getError() : null, code = err && err.getErrorCode ? err.getErrorCode() : 0;
+      console.warn('VAST demo', err ? err.toString() : e);
+      // the ad server or video host is sometimes slow on the first request: retry once by itself before giving up
+      if (tries < 2 && !started) { show('Loading the ad…'); setTimeout(play, 600); return; }
       show('This ad could not play here. Press replay to try again.', true);
     }
-    function play() {
+    function play(ev) {
+      if (ev && ev.type === 'click') tries = 0;
+      tries++; started = false; clearTimeout(watch);
       cover.hidden = true;
       loadIma().then(function () {
         var ima = google.ima;
@@ -238,11 +249,13 @@
         loader = new ima.AdsLoader(adc);
         loader.addEventListener(ima.AdsManagerLoadedEvent.Type.ADS_MANAGER_LOADED, function (ev) {
           var st = new ima.AdsRenderingSettings(); st.restoreCustomPlaybackStateOnAdBreakComplete = true;
+          st.loadVideoTimeout = 20000; // VPAID creatives load their own video; give slow hosts time
           manager = ev.getAdsManager(video, st);
           manager.addEventListener(ima.AdErrorEvent.Type.AD_ERROR, fail);
           manager.addEventListener(ima.AdEvent.Type.CONTENT_RESUME_REQUESTED, finish);
           manager.addEventListener(ima.AdEvent.Type.ALL_ADS_COMPLETED, finish);
           manager.addEventListener(ima.AdEvent.Type.STARTED, function () {
+            started = true; clearTimeout(watch);
             clearInterval(tick);
             tick = setInterval(function () { try { var ad = manager.getCurrentAd(), dur = ad ? ad.getDuration() : 0, rem = manager.getRemainingTime(); if (dur > 0) bar.style.width = Math.max(0, Math.min(100, (1 - rem / dur) * 100)) + '%'; } catch (x) {} }, 250);
           });
@@ -254,11 +267,14 @@
         req.linearAdSlotWidth = W(); req.linearAdSlotHeight = H();
         req.nonLinearAdSlotWidth = W(); req.nonLinearAdSlotHeight = Math.round(H() / 3);
         req.setAdWillAutoPlay(true); req.setAdWillPlayMuted(false);
+        req.vastLoadTimeout = 15000; // default is 5s; our ad server can be slower on a cold request
         loader.requestAds(req);
+        // if nothing starts within 25s, stop the spinner-less black box and offer a replay
+        watch = setTimeout(function () { if (!started) { try { manager && manager.destroy(); } catch (x) {} manager = null; show('This ad is taking too long to load. Press replay to try again.', true); } }, 25000);
       }).catch(fail);
     }
     cover.addEventListener('click', play);
-    box.__destroy = function () { clearInterval(tick); try { manager && manager.destroy(); } catch (x) {} try { adc && adc.destroy(); } catch (x) {} };
+    box.__destroy = function () { clearInterval(tick); clearTimeout(watch); try { manager && manager.destroy(); } catch (x) {} try { adc && adc.destroy(); } catch (x) {} };
     return box;
   }
 

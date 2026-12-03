@@ -1,0 +1,82 @@
+---
+// Logo-pieces cursor trail. The 7 coloured pieces of the Collabo mark follow the mouse, each at its own speed:
+// standing still they snap together into the logo next to the cursor; moving, they stretch out into a colour trail.
+// Desktop / mouse only. Off for touch screens and for "reduce motion". Grows a little over links and buttons.
+// Settings: SIZE (px of the assembled mark), SPEEDS (one per piece, 0–1, higher = follows tighter), OFFSET.
+const PIECES = [
+  { d: 'M54.9923 43.4299L42.2773 55.3182L27.7148 41.691L40.4299 29.8027L54.9923 43.4299Z', c: '#26AEEE' },
+  { d: 'M68.8186 28.9551L56.1035 40.8388L43.4023 28.9551H68.8186Z', c: '#F98670' },
+  { d: 'M85.3885 42.5085L72.9391 54.1451H68.7038L57.2266 43.4161L71.7937 29.8027L85.3885 42.5085Z', c: '#ED6673' },
+  { d: 'M85.4708 70.1177L71.8805 82.8235L57.168 69.0647L68.3565 58.6035H73.1668L85.4708 70.1177Z', c: '#9B2EC2' },
+  { d: 'M69.03 83.7969H43.1797L56.1072 71.71L69.03 83.7969Z', c: '#864EE3' },
+  { d: 'M55.0557 69.0654L40.3385 82.8289L27.5703 70.8875L42.2829 57.124L55.0557 69.0654Z', c: '#5A4FE0' },
+  { d: 'M39.3698 56.2226L27.2852 67.5174V44.9209L39.3698 56.2226Z', c: '#306BE7' },
+];
+---
+<div class="lc" aria-hidden="true">
+  {PIECES.map((p) => (
+    <svg class="lc__p" width="113" height="113" viewBox="0 0 113 113"><path d={p.d} fill={p.c} /></svg>
+  ))}
+</div>
+
+<style is:global>
+  .lc { position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; opacity: 0; transition: opacity .35s ease; }
+  .lc.is-on { opacity: 1; }
+  .lc__p { position: absolute; left: 0; top: 0; overflow: visible; transform-origin: 56.5px 56.5px; will-change: transform; filter: drop-shadow(0 2px 6px rgba(4, 9, 26, .25)); }
+  @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .lc { display: none; } }
+</style>
+
+<script is:inline>
+  (function () {
+    if (window.__logoCursor) return; window.__logoCursor = true; // survives Barba page swaps (lives outside the container)
+    var mq = window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+    if (!mq.matches) return;
+    var root = document.querySelector('.lc'); if (!root) return;
+    var els = Array.prototype.slice.call(root.querySelectorAll('.lc__p'));
+
+    var SIZE = 30;                                          // assembled mark, px
+    var SPEEDS = [0.42, 0.34, 0.28, 0.23, 0.19, 0.16, 0.13]; // per piece: first follows tightest
+    var OFFSET = { x: 22, y: 22 };                          // mark sits just below-right of the pointer
+
+    var base = SIZE / 113, scale = base, target = base;
+    var mx = -200, my = -200;
+    var pts = els.map(function () { return { x: mx, y: my, vx: 0, vy: 0 }; });
+    var running = false, idle = 0;
+
+    function onMove(e) {
+      mx = e.clientX + OFFSET.x; my = e.clientY + OFFSET.y;
+      if (!root.classList.contains('is-on')) {
+        pts.forEach(function (p) { p.x = mx; p.y = my; });
+        root.classList.add('is-on');
+      }
+      var t = e.target && e.target.closest ? e.target.closest('a, button, [role="button"], input, textarea, select, label, .wk-card') : null;
+      target = t ? base * 1.45 : base;
+      idle = 0;
+      if (!running) { running = true; requestAnimationFrame(tick); }
+    }
+
+    function tick() {
+      scale += (target - scale) * 0.18;
+      var moving = Math.abs(target - scale) > 0.0005;
+      for (var i = 0; i < els.length; i++) {
+        var p = pts[i], k = SPEEDS[i];
+        var dx = mx - p.x, dy = my - p.y;
+        p.x += dx * k; p.y += dy * k;
+        // tilt each piece a little in the direction it is lagging behind
+        var lag = Math.min(1, Math.hypot(dx, dy) / 120);
+        var rot = (dx > 0 ? 1 : -1) * lag * (8 + i * 4);
+        if (Math.abs(dx) > 0.1 || Math.abs(dy) > 0.1) moving = true;
+        els[i].style.transform = 'translate3d(' + (p.x - 56.5) + 'px,' + (p.y - 56.5) + 'px,0) scale(' + scale.toFixed(4) + ') rotate(' + rot.toFixed(2) + 'deg)';
+      }
+      // stop the loop once everything has settled (no work while the mouse is still)
+      if (!moving && ++idle > 10) { running = false; return; }
+      requestAnimationFrame(tick);
+    }
+
+    window.addEventListener('mousemove', onMove, { passive: true });
+    document.addEventListener('mouseleave', function () { root.classList.remove('is-on'); });
+    window.addEventListener('blur', function () { root.classList.remove('is-on'); });
+    // over an embedded demo (iframe) the page stops getting mouse events: hide the mark instead of freezing it
+    document.addEventListener('mouseover', function (e) { if (e.target && e.target.tagName === 'IFRAME') root.classList.remove('is-on'); }, { passive: true });
+  })();
+</script>

@@ -34,9 +34,7 @@
     '.cd-dev[data-frame="Mobile"]::after{content:"";position:absolute;left:50%;top:26px;width:110px;height:30px;margin-left:-55px;border-radius:20px;background:#0d0d12;z-index:2}',
     '.cd-dev[data-frame="Tablet"]{background:#0d0d12;border-radius:44px;padding:22px}',
     '.cd-dev[data-frame="Tablet"] .cd-scr{border-radius:22px}',
-    '.cd-dev[data-frame="Desktop"]{background:#e9ebf0;border-radius:16px;padding:44px 0 0;overflow:hidden}',
-    '.cd-dev[data-frame="Desktop"]::before{content:"";position:absolute;left:18px;top:16px;width:48px;height:12px;background:radial-gradient(circle,#f78071 5px,transparent 5.5px) 0 0/16px 12px repeat-x}',
-    '.cd-dev[data-frame="Desktop"]::after{content:attr(data-url);position:absolute;left:90px;right:90px;top:9px;height:26px;border-radius:13px;background:#fff;color:#677b94;font:400 13px/26px "Be Vietnam Pro",sans-serif;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 14px}',
+    '.cd-dev[data-frame="Desktop"]{border-radius:16px;overflow:hidden}', // no browser bar: show the creative on its own
     '.cd-dev[data-frame="CTV"]{background:#0d0d12;border-radius:14px;padding:14px}',
     '.cd-dev[data-frame="None"]{border-radius:16px;overflow:hidden}',
     /* controls */
@@ -99,7 +97,7 @@
 
   // Viewports in CSS px, as the real devices would render the page
   var VIEW = { Mobile: [390, 844], Tablet: [820, 1180], Desktop: [1440, 900], CTV: [1920, 1080] };
-  var BEZEL = { Mobile: [28, 28], Tablet: [44, 44], Desktop: [0, 44], CTV: [28, 28], None: [0, 0] };
+  var BEZEL = { Mobile: [28, 28], Tablet: [44, 44], Desktop: [0, 0], CTV: [28, 28], None: [0, 0] };
 
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var abs = function (u) { try { return new URL(u, location.href).href; } catch (e) { return u; } };

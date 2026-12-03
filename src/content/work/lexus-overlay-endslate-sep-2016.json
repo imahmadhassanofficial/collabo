@@ -27,11 +27,10 @@
     "/work/lexus-overlay-endslate-sep-2016/thumb-1.jpg"
   ],
   "demo": {
-    "type": "url",
-    "src": "http://creative-preview.vindicotech.com/Lexus/Sep2016/overlay+endslate/build/v1b/index.html",
-    "frame": "browser",
-    "width": 1280,
-    "height": 808
+    "type": "image",
+    "src": "/work/lexus-overlay-endslate-sep-2016/thumb-1.jpg",
+    "frame": "none"
   },
-  "date": "2016-01-01"
+  "date": "2016-01-01",
+  "sourceUrl": "http://creative-preview.vindicotech.com/Lexus/Sep2016/overlay+endslate/build/v1b/index.html"
 }

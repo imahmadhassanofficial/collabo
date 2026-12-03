@@ -293,7 +293,7 @@
     dev.appendChild(scr); fit.appendChild(dev); root.appendChild(fit);
     stage.appendChild(root);
 
-    var vw = 0, vh = 0, frameKind = 'None', frameEl = null, autoRaf = 0;
+    var vw = 0, vh = 0, frameKind = 'None', frameEl = null, autoRaf = 0, maxScale = 0, fitOff = null;
     stage.classList.add('cd-host');
 
     // spinner over the screen until the demo has loaded
@@ -354,13 +354,25 @@
       } else {
         s = Math.min((r.width - pad * 2) / W, (r.height - pad * 2) / H);
       }
+      if (maxScale) s = Math.min(s, maxScale);
       if (!(s > 0)) s = 0.3;
       dev.style.transform = 'scale(' + s + ')';
       fit.style.width = W * s + 'px'; fit.style.height = H * s + 'px';
     }
 
+    // Mobile demos: fit the screen to the creative so there is no empty space under it.
+    // Portrait / full-screen creatives keep the phone, sized to the creative's ratio;
+    // small units (300x250, 320x50) are shown on their own at their real size.
+    function fitMobile(w, h) {
+      if (!(w > 2 && h > 2)) return;
+      var r = h / w;
+      if (r >= 1.3) { frameKind = 'Mobile'; vw = VIEW.Mobile[0]; vh = Math.max(480, Math.min(VIEW.Mobile[1], Math.round(vw * r))); maxScale = 0; }
+      else { frameKind = 'None'; vw = w + 48; vh = h + 48; maxScale = 1.6; }
+      dev.setAttribute('data-frame', frameKind); size();
+    }
     function build() {
-      stopAuto(); frameEl = null;
+      stopAuto(); frameEl = null; maxScale = 0;
+      if (fitOff) { fitOff(); fitOff = null; }
       var old = scr.querySelector('.cd-ima'); if (old && old.__destroy) old.__destroy();
       scr.innerHTML = '';
       dev.removeAttribute('data-url');
@@ -385,6 +397,20 @@
         var u = document.createElement('iframe');
         u.title = item.title + ' demo'; u.src = d.src; u.setAttribute('allow', 'autoplay; fullscreen; clipboard-write');
         scr.appendChild(u); loading(u, 300);
+        if (/\/showcase\/ad\.html/.test(d.src) && d.fit !== false) {
+          var fitted = false;
+          // our clean ad page reports the creative's size once it has rendered; fit the frame to it (no empty space)
+          var onMsg = function (e) {
+            if (e.source !== u.contentWindow || !e.data || !e.data.collaboAd) return;
+            var aw = e.data.collaboAd.w, ah = e.data.collaboAd.h;
+            // fit once, to the first real size: creatives that resize with the window would otherwise loop
+            if (!(aw > 2 && ah > 2) || fitted) return;
+            fitted = true;
+            if (item.device === 'Mobile') fitMobile(aw, ah);
+            else if (aw > 2 && ah > 2 && aw < 1000 && !/expand|pushdown|takeover|curtain|high impact|2-click|gallery/i.test(item.title)) { frameKind = 'None'; vw = aw + 48; vh = ah + 48; maxScale = 1.6; dev.setAttribute('data-frame', frameKind); size(); }
+          };
+          window.addEventListener('message', onMsg); fitOff = function () { window.removeEventListener('message', onMsg); };
+        }
         if (frameKind === 'Desktop') dev.setAttribute('data-url', 'collabollc.com/work'); // never show the agency / ad-server host
       } else if (type === 'vast') {
         frameKind = d.frame === 'device' ? (item.device === 'CTV' ? 'CTV' : item.device || 'Desktop') : 'None';
@@ -395,7 +421,16 @@
         frameKind = d.frame === 'none' ? 'None' : (item.device === 'CTV' ? 'CTV' : item.device || 'Desktop');
         var vv = VIEW[frameKind === 'None' ? 'Desktop' : frameKind]; vw = d.width || vv[0]; vh = d.height || vv[1];
         if (frameKind === 'None' && !d.width) { vw = 1600; vh = 900; }
-        scr.appendChild(videoPlayer(d));
+        var vp = videoPlayer(d); scr.appendChild(vp);
+        if (frameKind === 'Mobile' && !d.width) {
+          var vEl = vp.querySelector('video');
+          vEl.addEventListener('loadedmetadata', function () {
+            var r = vEl.videoHeight / vEl.videoWidth; if (!(r > 0)) return;
+            if (r >= 1.3) { vw = VIEW.Mobile[0]; vh = Math.max(480, Math.min(VIEW.Mobile[1], Math.round(vw * r))); }
+            else { frameKind = 'None'; vw = 1280; vh = Math.round(1280 * r); dev.setAttribute('data-frame', frameKind); } // landscape video: no phone
+            size();
+          }, { once: true });
+        }
       } else if (type === 'image') {
         frameKind = d.frame === 'device' ? (item.device || 'Desktop') : d.frame === 'browser' ? 'Desktop' : 'None';
         var iv = VIEW[frameKind] || [1600, 1000]; vw = d.width || iv[0]; vh = d.height || iv[1];

@@ -29,5 +29,6 @@
     "height": 808
   },
   "date": "2019-01-01",
-  "client": "USMC"
+  "client": "USMC",
+  "draft": true
 }

@@ -1,7 +1,7 @@
 {
-  "title": "Astroglide – V-INT Pride Campaign (Q4)",
+  "title": "Astroglide – Pride Holiday – Video Interstitial",
   "client": "Astroglide",
-  "summary": "Interstitial VAST 4 video ad for Astroglide, built by Collabo.",
+  "summary": "Interstitial VAST 4 video ad for Astroglide.",
   "device": "Mobile",
   "adType": [
     "Video Ads"
@@ -29,7 +29,9 @@
   "demo": {
     "type": "url",
     "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vZ3JpbmRyL3NlcnZsZXQvdmlldy9iYW5uZXIvamF2YXNjcmlwdC9tZWRpYT9taWQ9MTU1NCZwaWQ9MCZ0ZXN0PXRydWU",
-    "frame": "device"
+    "frame": "device",
+    "width": 390,
+    "height": 803
   },
   "date": "2026-01-01",
   "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1554&auth=4f2d59a4ee3741a6569647c08ea030ae"

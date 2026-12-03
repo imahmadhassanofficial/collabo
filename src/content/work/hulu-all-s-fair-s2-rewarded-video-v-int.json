@@ -1,7 +1,7 @@
 {
-  "title": "Hulu – All's Fair S2: Rewarded Video + V-INT",
+  "title": "Hulu – All's Fair Season 2 – Rewarded Video + Interstitial",
   "client": "Hulu",
-  "summary": "Rewarded Video + Interstitial VAST 4 video ad for Hulu, built by Collabo.",
+  "summary": "Rewarded Video + Interstitial VAST 4 video ad for Hulu.",
   "device": "Mobile",
   "adType": [
     "Video Ads"

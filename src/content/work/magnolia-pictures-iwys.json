@@ -1,7 +1,7 @@
 {
-  "title": "Magnolia Pictures – IWYS",
+  "title": "Magnolia Pictures – I Want Your Sex – Video Interstitial",
   "client": "Magnolia Pictures",
-  "summary": "Video VAST 4 video ad for Magnolia Pictures, built by Collabo.",
+  "summary": "Video VAST 4 video ad for Magnolia Pictures.",
   "device": "Mobile",
   "adType": [
     "Video Ads"
@@ -25,7 +25,9 @@
   "demo": {
     "type": "url",
     "src": "/showcase/ad.html?z=aHR0cHM6Ly9zZGsuY29sbGFib2xsYy5jb20vZ3JpbmRyL3NlcnZsZXQvdmlldy9iYW5uZXIvamF2YXNjcmlwdC9tZWRpYT9taWQ9MTQ3MiZwaWQ9MCZ0ZXN0PXRydWU",
-    "frame": "device"
+    "frame": "device",
+    "width": 390,
+    "height": 693
   },
   "date": "2026-01-01",
   "sourceUrl": "https://sdk.collabollc.com/grindr/servlet/testing?id=1472&auth=82ec5d2d9ac2328c5dbf142684fabe45"

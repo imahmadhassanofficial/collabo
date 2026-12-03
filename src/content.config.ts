@@ -45,6 +45,7 @@ const work = defineCollection({
         frame: z.enum(['device', 'browser', 'none']).optional(), // url/video/image: device bezel (from "device"), browser window, or no frame
         poster: z.string().optional(),      // video poster image
         audio: z.boolean().default(false),  // video has sound → show the sound button
+        fit: z.boolean().optional(),        // url (/showcase/ad.html): false = don't auto-fit the frame to the creative's size
         previewUrl: z.string().optional(),  // NOT shown on the site (agency/ad-server pages stay private). Kept for old entries only
       })
       .refine((d) => (d.type === 'tag' ? !!d.tag : d.type === 'vast' ? !!(d.src || d.mid) : !!d.src), { message: 'demo needs "tag" (type tag), "mid" or "src" (type vast), otherwise "src"' })

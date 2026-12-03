@@ -39,20 +39,37 @@ window.registerPreviewEvent = window.interceptPreviewEvent = window.previewEvent
   // Fit the ad: big fixed-size creatives (e.g. 1080x1920 full-screen units) are scaled down to the window;
   // 1x1 tags are takeovers that size themselves to the page.
   var ad = document.getElementById('ad');
+  var SKIP = /^(SCRIPT|STYLE|LINK|META|NOSCRIPT|IMG)$/; // IMG: 1x1 tracking pixels
+  var sent = '';
+  function creative() {
+    // the ad's own box: the biggest visible element the tag wrote (not a <style> or a tracking pixel)
+    var best = null, area = 0;
+    for (var c = ad.firstElementChild; c; c = c.nextElementSibling) {
+      if (SKIP.test(c.tagName)) continue;
+      var a = c.offsetWidth * c.offsetHeight; if (a > area) { area = a; best = c; }
+    }
+    return best;
+  }
   function size() {
-    var box = null;
-    for (var c = ad.firstElementChild; c; c = c.nextElementSibling) if (c.tagName !== 'SCRIPT') { box = c; break; }
+    var box = creative();
     if (!box) return;
     var w = box.offsetWidth, h = box.offsetHeight;
-    if (w <= 2 && h <= 2) { ad.classList.remove('boxed'); ad.style.transform = ''; return; } // 1x1 = takeover, it places itself
+    // 1x1 = takeover, it places itself; a box that fills the window is a responsive unit: leave both as they are
+    if ((w <= 2 && h <= 2) || (Math.abs(w - innerWidth) <= 2 && Math.abs(h - innerHeight) <= 2)) { ad.classList.remove('boxed'); ad.style.transform = ''; ad.style.left = ad.style.top = ''; return; }
     var s = Math.min(1, (innerWidth - 24) / w, (innerHeight - 24) / h);
     if (w >= innerWidth * 0.9 && h >= innerHeight * 0.9) s = Math.min(innerWidth / w, innerHeight / h);
     ad.classList.add('boxed');
     ad.style.transform = 'scale(' + s + ')';
     ad.style.left = Math.round((innerWidth - w * s) / 2) + 'px';
     ad.style.top = Math.round((innerHeight - h * s) / 2) + 'px';
+    report(w, h);
   }
-  addEventListener('load', size); addEventListener('resize', size); setTimeout(size, 1500);
+  // tell the demo player the creative's real size, so it can fit the phone / frame to it (no empty space)
+  function report(w, h) {
+    var k = w + 'x' + h; if (k === sent || parent === window) return; sent = k;
+    try { parent.postMessage({ collaboAd: { w: w, h: h } }, location.origin); } catch (e) {}
+  }
+  addEventListener('load', size); addEventListener('resize', size); setTimeout(size, 600); setTimeout(size, 1500); setTimeout(size, 4000);
 })();
 </script>
 </body>

@@ -7,6 +7,7 @@ import PageTransition from '../components/shared/PageTransition.astro';
 import Loader from '../components/shared/Loader.astro';
 import CookieConsent from '../components/shared/CookieConsent.astro';
 import ChatWidget from '../components/shared/ChatWidget.astro';
+import LogoCursor from '../components/shared/LogoCursor.astro';
 import LeadForms from '../components/shared/LeadForms.astro';
 import BarbaRouter from '../components/shared/BarbaRouter.astro';
 import SiteSchema from '../components/seo/SiteSchema.astro';
@@ -47,6 +48,8 @@ const namespace = Astro.url.pathname.replace(/^\/|\/$/g, '') || 'home';
     <CookieConsent />
     <!-- Claude chat bubble (bottom-right); calls /api/chat and /api/lead -->
     <ChatWidget />
+    <!-- Cursor trail made of the 7 coloured pieces of the logo (desktop mouse only) -->
+    <LogoCursor />
     <!-- Footer + Contact forms → /api/lead -->
     <LeadForms />
     <!-- Barba.js: internal links swap pages with the transition panel and re-run every page animation -->

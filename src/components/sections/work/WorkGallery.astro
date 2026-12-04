@@ -4,7 +4,7 @@
 // Filtering/sorting/search run in the browser.
 import { getCollection } from 'astro:content';
 
-const all = await getCollection('work', ({ data }) => import.meta.env.DEV || !data.draft);
+const all = await getCollection('work', ({ data }) => !data.draft);
 const items = all
   .map(({ id, data }) => ({ slug: id, ...data, date: data.date.toISOString() }))
   .sort((a, b) => b.date.localeCompare(a.date));

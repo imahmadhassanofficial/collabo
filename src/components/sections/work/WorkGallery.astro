@@ -9,6 +9,19 @@ const items = all
   .map(({ id, data }) => ({ slug: id, ...data, date: data.date.toISOString() }))
   .sort((a, b) => b.date.localeCompare(a.date));
 
+// Near-duplicate grouping: the same advertiser + the same kind of unit (e.g. 8 "Superior Comfort … HTML5 Banners" sets,
+// 12 Postino "Tap to Map" builds) show as ONE card with a "+N versions" button that expands the rest.
+// Key = advertiser (title before the first " – ") + the last two words of the media type (title after the last " – ").
+const groupKey = (t = '') => {
+  const parts = t.split(' – ').map((x) => x.trim());
+  if (parts.length < 2) return '';
+  const media = parts[parts.length - 1].toLowerCase().split(/\s+/).slice(-2).join(' ');
+  return (parts[0] + '|' + media).toLowerCase().replace(/[^a-z0-9|]+/g, '-');
+};
+const groupSize = {};
+items.forEach((it) => { it.group = groupKey(it.title); if (it.group) groupSize[it.group] = (groupSize[it.group] || 0) + 1; });
+items.forEach((it) => { if (!it.group || groupSize[it.group] < 2) it.group = ''; });
+
 const uniq = (key) => [...new Set(items.flatMap((i) => (Array.isArray(i[key]) ? i[key] : [i[key]])))].filter(Boolean).sort();
 const filters = [
   { key: 'adType', label: 'Ad Type' },
@@ -89,6 +102,7 @@ const sorts = [
         class="wk-card"
         id={`work-${it.slug}`}
         data-slug={it.slug}
+        data-group={it.group || undefined}
         data-title={it.title}
         data-date={it.date}
         data-search={[it.title, it.client, it.summary, it.device, ...it.adType, ...it.platform, ...it.industry, ...it.features, ...it.technology, ...it.adSize, ...it.tags].filter(Boolean).join(' ').toLowerCase()}
@@ -119,6 +133,7 @@ const sorts = [
               </div>
             )}
             {it.demo && <span class="wk-card__format"><i></i>{FORMAT[it.demo.type]}</span>}
+            {it.group && <button type="button" class="wk-card__versions" hidden></button>}
             {it.draft && !it.slug.startsWith('sample-') && <span class="wk-card__draft">Draft</span>}
           </div>
           <div class="wk-card__head">
@@ -258,6 +273,10 @@ const sorts = [
   .wk-card__format { position: absolute; top: 12px; left: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 99px; background: rgba(4, 9, 26, .62); backdrop-filter: blur(8px); color: #fff; font: 500 11.5px/1 'Be Vietnam Pro', sans-serif; letter-spacing: .02em; }
   .wk-card__format i { width: 7px; height: 7px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 0 rgba(61, 220, 132, .6); animation: wk-live 2s infinite; }
   @keyframes wk-live { 70% { box-shadow: 0 0 0 7px rgba(61, 220, 132, 0); } 100% { box-shadow: 0 0 0 0 rgba(61, 220, 132, 0); } }
+  .wk-card__versions { position: absolute; right: 12px; bottom: 12px; z-index: 3; border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 99px; background: #f78071; color: #04091a; font: 600 12px/1 'Be Vietnam Pro', sans-serif; box-shadow: 0 8px 18px -8px rgba(4, 9, 26, .55); transition: transform .2s, background-color .2s; }
+  .wk-card__versions:hover { transform: translateY(-1px); background: #f98670; }
+  .wk-card__versions[hidden] { display: none; }
+  .wk-card.is-version { outline: 2px dashed rgba(247, 128, 113, .55); outline-offset: -2px; }
   .wk-card__draft { position: absolute; top: 12px; right: 12px; background: #f78071; color: #000; font: 600 11px/1 'Be Vietnam Pro', sans-serif; padding: 5px 8px; border-radius: 99px; }
   .wk-card__nav { position: absolute; left: 12.5px; right: 12.5px; bottom: 12.5px; display: flex; align-items: center; justify-content: space-between; opacity: 0; transition: opacity .25s; }
   .wk-card:hover .wk-card__nav, .wk-card:focus-within .wk-card__nav { opacity: 1; }
@@ -341,19 +360,27 @@ const sorts = [
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const PAGE = 24; // cards shown at once; "Show more" adds another page (keeps the page fast with hundreds of demos)
   const state = { q: '', sort: 'newest', sel: {}, limit: PAGE };
+  const expanded = new Set(); // near-duplicate groups the visitor opened
+  grid.addEventListener('click', (e) => {
+    const b = e.target.closest('.wk-card__versions'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const g = b.closest('.wk-card').dataset.group; expanded.has(g) ? expanded.delete(g) : expanded.add(g);
+    apply({ keepLimit: true });
+  }, true);
   const keys = ['adType', 'platform', 'industry', 'features', 'technology', 'device', 'adSize'];
   keys.forEach((k) => (state.sel[k] = new Set()));
   const parsed = new Map(cards.map((c) => [c, Object.fromEntries(keys.map((k) => [k, JSON.parse(c.dataset[k] || c.getAttribute('data-' + k.toLowerCase()) || '[]')]))]));
 
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const EASE = 'cubic-bezier(.2,.8,.2,1)';
-  let shownNow = cards.length, runId = 0;
+  const units = new Set(cards.map((c) => c.dataset.group || c.dataset.slug)).size; // a group of near-duplicates counts once
+  let shownNow = units, runId = 0;
 
   // count ticks up/down to the new number
   function setCount(to) {
     const el = $('.wk-count'); if (!cards.length) { el.textContent = ''; return; }
     const from = shownNow; shownNow = to;
-    const label = (n) => `${n} of ${cards.length} ${cards.length === 1 ? 'demo' : 'demos'}`;
+    const label = (n) => `${n} of ${units} ${units === 1 ? 'demo' : 'demos'}`;
     if (reduceMotion || from === to) { el.textContent = label(to); return; }
     const t0 = performance.now(), dur = 420;
     const tick = (t) => { const k = Math.min(1, (t - t0) / dur); el.textContent = label(Math.round(from + (to - from) * k)); if (k < 1) requestAnimationFrame(tick); };
@@ -371,7 +398,7 @@ const sorts = [
   }
 
   function apply(opts = {}) {
-    if (!opts.more) state.limit = PAGE;
+    if (!opts.more && !opts.keepLimit) state.limit = PAGE;
     const q = state.q.trim().toLowerCase();
     const next = new Map();
     let shown = 0;
@@ -387,6 +414,31 @@ const sorts = [
       if (state.sort === 'za') return b.dataset.title.localeCompare(a.dataset.title);
       if (state.sort === 'oldest') return a.dataset.date.localeCompare(b.dataset.date);
       return b.dataset.date.localeCompare(a.dataset.date);
+    });
+
+    // an opened group's versions sit right after its first card
+    if (expanded.size) {
+      const placed = new Set(), out = [];
+      sorted.forEach((c) => {
+        if (placed.has(c)) return;
+        out.push(c); placed.add(c);
+        const g = c.dataset.group;
+        if (g && expanded.has(g)) sorted.forEach((o) => { if (o !== c && o.dataset.group === g && !placed.has(o)) { out.push(o); placed.add(o); } });
+      });
+      sorted.splice(0, sorted.length, ...out);
+    }
+    // near-duplicates: show only the first matching card of each group (+N button), unless that group is expanded
+    const seen = new Map();
+    sorted.forEach((c) => {
+      const g = c.dataset.group; if (!g || !next.get(c)) return;
+      if (!seen.has(g)) { seen.set(g, { lead: c, n: 0 }); c.classList.remove('is-version'); return; }
+      seen.get(g).n++;
+      if (expanded.has(g)) c.classList.add('is-version'); else { next.set(c, false); shown--; }
+    });
+    cards.forEach((c) => { const b = c.querySelector('.wk-card__versions'); if (!b) return;
+      const info = seen.get(c.dataset.group);
+      if (info && info.lead === c && info.n > 0) { b.hidden = false; b.textContent = expanded.has(c.dataset.group) ? 'Show less' : `+${info.n} version${info.n > 1 ? 's' : ''}`; b.setAttribute('aria-expanded', String(expanded.has(c.dataset.group))); }
+      else b.hidden = true;
     });
 
     // only the first `limit` matches are shown; the rest wait behind "Show more"

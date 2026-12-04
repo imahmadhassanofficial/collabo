@@ -29,5 +29,6 @@
   },
   "date": "2025-01-01",
   "client": "MNI",
-  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/v1dy9"
+  "sourceUrl": "https://digital-remedy.celtra.com/shareablePreview/v1dy9",
+  "draft": true
 }

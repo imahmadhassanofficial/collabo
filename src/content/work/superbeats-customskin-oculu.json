@@ -23,10 +23,10 @@
   ],
   "demo": {
     "type": "vast",
-    "mid": 402,
+    "mid": 844,
     "poster": "/work/superbeats-customskin-oculu/poster.jpg"
   },
   "date": "2022-01-01",
   "client": "SuperBeats",
-  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=402&name=Oculu+-+Nancy+Drew+-+OverlayMidslate+-+Sep2019+-+Demo"
+  "sourceUrl": "https://sdk.collabollc.com/servlet/testing?id=844&auth=4c1476498cf36e28fada5a1e20f8d5ef"
 }

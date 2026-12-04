@@ -8,4 +8,8 @@
   .brand_logo { display: block; flex: none; width: var(--w); height: auto; max-height: 4.2vw; object-fit: contain; filter: grayscale(1); opacity: .72; transition: filter .3s, opacity .3s; }
   .brand_logo:hover { filter: none; opacity: 1; }
   @media (max-width: 767px) { .brand_logo { width: var(--m); max-height: 52px; } }
+  /* the ticker repeats the logo row: give the seam between the last and first logo the same space as the other logos */
+  html body .carousal_container-2:not(#_z) { gap: 0; }
+  .carousal_container-2 > .logo_inner_container:not(#_z) { padding-right: 5vw; }
+  @media screen and (max-width: 991px) { html body .carousal_container-2 > .logo_inner_container:not(#_z) { padding-right: 16px; } }
 </style>
